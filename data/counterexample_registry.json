@@ -1587,6 +1587,428 @@
       ],
       "threat_level": "requires_narrowing",
       "what_it_breaks": "By profiling >6,000 time-series features across human, macaque, marmoset, mouse, zebrafish, AND nematode (PMID:42811119, Nature Neuroscience Dec 2026), Luppi et al. establish that the conserved phylogenetic endpoint of anesthesia is SHORTER local intrinsic timescales and dampened inter-regional synchrony ('spatiotemporal isolation'), covarying with conserved excitatory/inhibitory neurotransmission transcripts and mechanistically reproduced by classical synaptic E/I timescale models. Although centromedian thalamic DBS reverses this profile in macaques (consistent with M025/Tasserie 2022), the fact that anesthetics converge on the exact same dynamical phenotype in a 302-neuron nematode narrows any primate-specific frontoparietal/workspace claim and directly favors classical synaptic-kinetics mechanisms over speculative quantum-MT theories."
+    },
+    {
+      "citation": {
+        "authors": "Whitham EM, Pope KJ, Fitzgibbon SP, Lewis T, Clark CR, Loveless S, Broberg M, Wallace A, DeLosAngeles D, Lillie P, Hardy A, Fronsko R, Pulbrook A, Willoughby JO",
+        "identifier": "PMID:17574912",
+        "source_db": "pubmed",
+        "title": "Scalp electrical recording during paralysis: quantitative evidence that EEG frequencies above 20 Hz are contaminated by EMG.",
+        "year": 2007
+      },
+      "counterexample_name": "Complete Neuromuscular Blockade Reduces Scalp EEG Power >20 Hz by 10- to 200-Fold (Exposing Cranial EMG Contamination in M032)",
+      "domain": "pharmacological_clinical",
+      "id": "C059",
+      "recommended_revision": "Quarantine M032's 25-42 Hz gamma amplitude, phase-synchrony, and gamma/slow ratio claims from cross-domain corroboration unless replicated under neuromuscular blockade or with verified EMG/neck-muscle subtraction and source-space cortical localization (cf. M027's own exclusion of >20 Hz).",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in either M032 or Whitham et al. (2007).",
+        "global_integration_bottleneck": "Invalidates scalp-level >20 Hz phase-synchrony and widespread frontoparietal gamma/slow ratio elevation as unambiguous proxies for cortical global integration—tonic/phasic cranial EMG spans the full 20-300 Hz band (Muthukumaraswamy 2013, 10.3389/fnhum.2013.00138, PMID:23596409).",
+        "recurrence_feedback_density": "Demonstrates that scalp power above 20 Hz—including M032's 25-42 Hz band—drops 10- to 200-fold during complete neuromuscular blockade, decoupling scalp high-frequency power from recurrent cortical feedback density.",
+        "transition_signature": "Meditation-vs-baseline gamma surges and post-meditation persistence in M032 can reflect sustained shifts in facial, scalp, or cervical muscle tone rather than neural state transitions."
+      },
+      "target_claim": "M032 (Lutz et al. 2004): Long-term meditators self-induce sustained high-amplitude 25-42 Hz gamma oscillations, lateral frontoparietal phase-synchrony, and elevated gamma/slow (4-13 Hz) power ratio reflecting temporal neural integration.",
+      "target_mechanism_ids": [
+        "M032",
+        "M027"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Recording scalp EEG on two human subjects with and without complete neuromuscular blockade (sparing the dominant arm) during rest and cognitive tasks, Whitham et al. (2007, PMID:17574912) demonstrate 10- to 200-fold differences in scalp EEG power above 20 Hz under paralysis, concluding that most unparalyzed scalp EEG above 20 Hz is of EMG origin. Because M032's exact EMG/muscle-rejection pipeline is unverified (non-OA PDF; zero paralysis or neck-EMG controls) and M027 (van Lutterveld et al. 2024) explicitly excluded >20 Hz for this exact reason, M032's 25-42 Hz gamma synchrony cannot serve as reliable evidence of cortical integration or heightened conscious processing. Note that even ICA-based gamma reports such as Braboszcz et al. (2017, 10.1371/journal.pone.0170647, PMID:28118405) do not substitute for neuromuscular blockade."
+    },
+    {
+      "citation": {
+        "authors": "Yuval-Greenberg S, Tomer O, Keren AS, Nelken I, Deouell LY",
+        "identifier": "10.1016/j.neuron.2008.03.027",
+        "source_db": "pubmed",
+        "title": "Transient induced gamma-band response in EEG as a manifestation of miniature saccades.",
+        "year": 2008
+      },
+      "counterexample_name": "Scalp Induced Gamma-Band EEG Responses Track Miniature Saccadic Spike Potentials Rather Than Cortical Synchrony",
+      "domain": "pharmacological_clinical",
+      "id": "C060",
+      "recommended_revision": "Require simultaneous high-rate infrared eye-tracking and saccadic-spike-potential regression (plus cranial EMG control per C059) before scoring any scalp EEG gamma-band power or synchrony as neural integration in contemplative or altered-state paradigms.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured (oculomotor efference confounding rather than self-model processing).",
+        "global_integration_bottleneck": "Shows that broadband transient gamma-band responses (iGBR) recorded across scalp electrodes can be tightly time-locked to involuntary miniature eye movements rather than distributed cortical binding/workspace ignition.",
+        "recurrence_feedback_density": "Decouples scalp-level induced gamma power (~200-300 ms transient increases) from intracortical recurrent oscillation, demonstrating a non-neural extraocular spike-potential source.",
+        "transition_signature": "Task- and state-dependent shifts in microsaccade rate (e.g., eyes-closed vs. eyes-open or focused visual/attentional meditation vs. rest) generate sharp apparent gamma transitions without changing cortical recurrence."
+      },
+      "target_claim": "M032 (Lutz et al. 2004): High-amplitude 25-42 Hz scalp EEG gamma oscillations and synchrony during compassion meditation index genuine cortical temporal-integrative mechanisms.",
+      "target_mechanism_ids": [
+        "M032"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Using concomitant single-trial scalp EEG and eye tracking, Yuval-Greenberg et al. (2008, PMID:18466752) prove that the classic broadband transient induced gamma-band EEG response (iGBR) reflects the spike potential of involuntary miniature saccades following post-stimulus saccadic inhibition rather than synchronous neuronal oscillations. Alongside C059 (Whitham et al. 2007) and Muthukumaraswamy (2013, 10.3389/fnhum.2013.00138, PMID:23596409), this establishes dual peripheral contamination (EMG + microsaccades) across M032's unverified 128-ch scalp EEG gamma pipeline."
+    },
+    {
+      "citation": {
+        "authors": "Saxena N, Muthukumaraswamy SD, Diukova A, Singh K, Hall J, Wise R",
+        "identifier": "10.1371/journal.pone.0057685",
+        "source_db": "pubmed",
+        "title": "Enhanced stimulus-induced gamma activity in humans during propofol-induced sedation.",
+        "year": 2013
+      },
+      "counterexample_name": "Human Propofol Sedation *Increases* MEG Visual Gamma Amplitude by 60% and Alpha Suppression by 94%",
+      "domain": "pharmacological_clinical",
+      "id": "C061",
+      "recommended_revision": "Explicitly reject elevated gamma amplitude and alpha suppression—even in MEG—as monotonic markers of heightened waking awareness, contemplative integration, or consciousness level; require causal perturbational validation (PCI) and drug/state controls.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured; sedated humans show degraded executive/agency responsiveness alongside boosted gamma amplitude and alpha suppression.",
+        "global_integration_bottleneck": "Directly breaks the inverse assumption linking higher gamma / lower alpha directly to superior unified conscious access: under GABA_A agonist propofol sedation, stimulus-induced visual gamma surges +60% while alpha suppression strengthens +94% even as pattern-onset evoked responses shrink.",
+        "recurrence_feedback_density": "Demonstrates that cortical local/GABAergic interneuron kinetics can elevate stimulus-induced 30-80 Hz gamma oscillations precisely as sedation impairs global cortical responsiveness—extending C039's rodent sevoflurane double dissociation directly into humans.",
+        "transition_signature": "Flips the assumed directional sign of the gamma/slow ratio (M032) across the wake-to-sedation transition, proving opposite sign behavior relative to M003's PCI collapse."
+      },
+      "target_claim": "M032 / M027 cross-study framing: High-amplitude gamma (25-42 Hz) oscillations and suppressed alpha (8-13 Hz) power distinguish heightened integrative meditative awareness from dimmed/sedated states.",
+      "target_mechanism_ids": [
+        "M032",
+        "M027",
+        "M003"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "In n = 15 healthy humans recorded with MEG (avoiding C059's worst scalp-EMG bias) during visual grating stimulation, Saxena et al. (2013, PMID:23483920) show that GABA_A-agonist propofol sedation produces a significant 60% INCREASE in stimulus-induced 30-80 Hz gamma amplitude AND a 94% ENHANCEMENT of stimulus-induced alpha suppression alongside reduced pattern-onset evoked responses. Even setting aside EMG/microsaccade artifacts (C059, C060), elevated gamma amplitude combined with alpha suppression moves in the SAME direction during propofol sedation as claimed during advanced meditation (M032), fatally refuting any monotonic gamma/alpha-suppression index of waking consciousness."
+    },
+    {
+      "citation": {
+        "authors": "Murphy K, Birn RM, Handwerker DA, Jones TB, Bandettini PA",
+        "identifier": "10.1016/j.neuroimage.2008.09.036",
+        "source_db": "pubmed",
+        "title": "The impact of global signal regression on resting state correlations: are anti-correlated networks introduced?",
+        "year": 2009
+      },
+      "counterexample_name": "Global Signal Regression Mathematically Forces Negative Seed-Voxel Correlations (Confounding M031's FA vs. NDA Anti-Correlation Shift)",
+      "domain": "pharmacological_clinical",
+      "id": "C062",
+      "recommended_revision": "Downgrade M031's r = -0.58 vs. -0.41 vs. -0.22 anti-correlation claim to provisional/unverified pending non-GSR reanalysis with explicit physiological/CO2 regression (matching M028's no-GSR standard); audit M030's full-text nuisance pipeline for GSR before pooling with M028/M029.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in either M031 or Murphy et al. (2009).",
+        "global_integration_bottleneck": "Proves that GSR mathematically constrains seed-voxel correlation distributions to sum to a negative value and centers them around zero, converting benign phase lags or global-signal variance shifts into apparent DMN-TPN anti-correlations—weakening M031's claim of bidirectional workspace anti-correlation tuning.",
+        "recurrence_feedback_density": "Zero-lag Pearson BOLD correlations after 2-component GSR (GM + WM/subcortical in M031) plus 8-s FWHM temporal smoothing cannot distinguish genuine antagonistic recurrent inhibition from mathematical regression artifacts or global arousal/respiratory phase shifts.",
+        "transition_signature": "In M031, global-component variance was explicitly LARGEST in NDA (p > 0.25)—precisely the condition where anti-correlation 'collapsed' (-0.22)—mirroring the variance-dependent distortion demonstrated by Murphy et al.'s breath-hold/visual phase-offset tests."
+      },
+      "target_claim": "M031 (Josipovic et al. 2011) & M030 (Brewer et al. 2011): Bidirectional tuning of extrinsic-intrinsic (TPN-DMN) anti-correlation (FA r=-0.58 vs. Fixation r=-0.41 vs. NDA r=-0.22) proves canonical network antagonism is flexibly modulated by meditative state rather than anatomically fixed.",
+      "target_mechanism_ids": [
+        "M031",
+        "M030"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Combining mathematical proof, simulations, and an experimental breath-hold/visual fMRI paradigm, Murphy et al. (2009, PMID:18976716) prove that after global signal regression (GSR), correlations to a seed voxel MUST sum to a negative value and small regional phase differences produce spurious negative correlations. M031 explicitly applied 2-component GSR (cortical gray-matter mean + WM/subcortical mean) while collecting zero pulse/respiratory/CO2 belts, and reported that global-component variance was numerically largest in NDA (the exact state where r shifted from -0.41 to -0.22)—directly contaminating M031's headline anti-correlation dissociation. M030's full GSR status remains unaudited (non-OA XML)."
+    },
+    {
+      "citation": {
+        "authors": "Wise RG, Ide K, Poulin MJ, Tracey I",
+        "identifier": "PMID:15050588",
+        "source_db": "pubmed",
+        "title": "Resting fluctuations in arterial carbon dioxide induce significant low frequency variations in BOLD signal.",
+        "year": 2004
+      },
+      "counterexample_name": "Unmeasured End-Tidal CO2 (PetCO2) Fluctuations Drive Low-Frequency (0-0.05 Hz) BOLD & DMN-Like Vascular Artifacts Across All R5 fMRI Studies",
+      "domain": "pharmacological_clinical",
+      "id": "C063",
+      "recommended_revision": "Require continuous end-tidal CO2 (PetCO2) capnography and cerebrovascular-reactivity (CVR) calibration in all slow-breathing/meditative fMRI studies (M028-M031) before attributing ReHo, DMN deactivation, or brainstem/thalamic BOLD shifts to neuronal gating of consciousness.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured; respiratory slowing and voluntary breath-control alter interoceptive autonomic loops and vascular tone simultaneously.",
+        "global_integration_bottleneck": "Compromises fMRI DMN and cortical-hub integration claims (M028-M031): complementary evidence from Birn et al. (2006, PMID:16632379) shows ~0.03 Hz respiration-volume variations specifically mimic the canonical Default Mode Network topography, and Keating et al. (2025, 10.1073/pnas.2504961122, PMID:41337476) show FA meditation directly alters aqueduct CSF flow (4.60 to 4.17 mL/min, p=0.005) and 0.0614-0.0887 Hz CSF-GM BOLD anti-correlation.",
+        "recurrence_feedback_density": "Low-frequency (0-0.05 Hz) PetCO2 changes of only +/-1.1 mm Hg generate 0.110 +/- 0.033% BOLD change/mm Hg in gray matter and 0.049 +/- 0.022%/mm Hg in white matter (6.3 +/- 1.2 s lag), directly contaminating M028's 0.01-0.1 Hz ReHo, M029's TR=2.9 s DFC, and M031's 0.006 Hz HPF connectivity.",
+        "transition_signature": "Regional heterogeneity in vascular CO2 reactivity (CVR) causes unimodal vs. transmodal and brainstem BOLD amplitudes to shift asymmetrically during changes in breathing depth/rate—potentially mimicking M028's unimodal-vs-transmodal ReHo split without neural decoupling."
+      },
+      "target_claim": "M028-M031 (all Round 5 fMRI meditation studies): Altered ReHo, brainstem/thalamic activation, DMN deactivation, and TPN-DMN anti-correlations reflect neural reorganization of consciousness/attention networks.",
+      "target_mechanism_ids": [
+        "M028",
+        "M029",
+        "M030",
+        "M031"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Using 3T fMRI and transcranial Doppler ultrasound, Wise et al. (2004, PMID:15050588) show spontaneous resting PetCO2 swings of just +/-1.1 mm Hg (0-0.05 Hz) drive widespread gray-matter (0.110 +/- 0.033%/mm Hg) and white-matter (0.049 +/- 0.022%/mm Hg) BOLD fluctuations mediated by cerebral blood flow (6.3 +/- 1.2 s lag) with region-specific vascular responsiveness. Critically, ZERO Round 5 fMRI studies (M028-M031) recorded end-tidal CO2 capnography—and M030/M031 lack even respiratory bellows/RETROICOR verification. Combined with Birn et al. (2006, PMID:16632379; respiratory volume variations mimic DMN) and Melnychuk et al. (2018, 10.1111/psyp.13091, PMID:29682753; CO2-sensitive LC-respiration coupling), vascular CO2/neurofluid confounding (Keating et al. 2025, PMID:41337476) remains completely uncontrolled in Round 5's fMRI cluster."
+    },
+    {
+      "citation": {
+        "authors": "Tagliazucchi E, Laufs H",
+        "identifier": "10.1016/j.neuron.2014.03.020",
+        "source_db": "pubmed",
+        "title": "Decoding wakefulness levels from typical fMRI resting-state data reveals reliable drifts between wakefulness and sleep.",
+        "year": 2014
+      },
+      "counterexample_name": "One-Third of Healthy Participants Drift Into Sleep Within 3 Min of Unmonitored Resting fMRI (Exposing Absent PSG Staging Across All R5 Studies)",
+      "domain": "pharmacological_clinical",
+      "id": "C064",
+      "recommended_revision": "Bar eyes-closed meditation studies lacking concurrent PSG/EOG/EEG sleep staging (M027-M030, M032) from claiming verified wakeful endogenous consciousness suspension; mandate simultaneous PSG and objective vigilance probing in all future contemplative protocols.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured; unmonitored micro-sleep/N1 transitions disrupt both metacognitive monitoring and retrospective self-grading (especially problematic given 2/3 delayed questionnaires in M028).",
+        "global_integration_bottleneck": "Sleep onset profoundly reorganizes functional network anatomy across cortex and thalamus within 3 min—confounding M028's 15-min EC runs (performed at the END of long MRI visits!), M029's 27 eyes-closed runs (mean 512 s), and M027's 426-3,653 s runs.",
+        "recurrence_feedback_density": "Intracranial sleep/anesthesia recordings (Banks et al. 2020, 10.1016/j.neuroimage.2020.116627, PMID:32045640) confirm alpha-band wPLI shifts dramatically from temporal to prefrontal dominance during N2/N3 sleep and propofol unresponsiveness—meaning unmonitored sleep drifts directly modulate alpha phase-lag topology (M027).",
+        "transition_signature": "Spontaneous wake-to-N1 transitions produce gradual alpha attenuation followed by recovery upon arousal/micro-awakening—closely mimicking M027's linear ~21.5 s pre-cessation decline and ~36.9 s recovery ramp across its unmonitored 6.2 s blink-omitted onset window."
+      },
+      "target_claim": "M027-M031: Reported cessation, jhana absorption, and DMN/connectivity changes occur exclusively during wakeful volitional meditative states distinct from drowsiness or light sleep.",
+      "target_mechanism_ids": [
+        "M027",
+        "M028",
+        "M029",
+        "M030",
+        "M031"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Analyzing 1,147 resting-state fMRI datasets, Tagliazucchi & Laufs (2014, PMID:24811386) prove that a third of healthy adults reliably lose wakefulness and drift into sleep within just 3 minutes of unmonitored scanning, triggering fundamental reorganization of functional neuroanatomy. Yet ZERO Round 5 studies (M027-M032) acquired polysomnography (PSG) staging (EOG/EMG/N1 vertex-wave/spindle scoring): M028 even ran three consecutive 15-min EC blocks at the END of fatiguing 7T MRI visits, M029 ran 27 eyes-closed runs, and M031 explicitly had to discard 2 of 24 OPEN-eye subjects for falling asleep. Without PSG exclusion, sleep-drift contamination cannot be ruled out in any Round 5 dataset (cf. Britton et al. 2014, 10.1111/nyas.12279, PMID:24372471)."
+    },
+    {
+      "citation": {
+        "authors": "Andrillon T, Burns A, Mackay T, Windt J, Tsuchiya N",
+        "identifier": "10.1038/s41467-021-23890-7",
+        "source_db": "pubmed",
+        "title": "Predicting lapses of attention with sleep-like slow waves.",
+        "year": 2021
+      },
+      "counterexample_name": "Ordinary Non-Meditative Mind-Blanking Is Preceded by Localized Sleep-Like Slow Waves Without Advanced Cessation Training",
+      "domain": "pharmacological_clinical",
+      "id": "C065",
+      "recommended_revision": "Require an active non-meditative spontaneous mind-blanking control condition (and local slow-wave detection across high-density wet EEG) in M027/M028 before attributing nirodha/EC reports to a uniquely non-sleep meditative endpoint.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Experience-sampling reports confirm ordinary adults spontaneously halt reportable mental content (mind-blanking) without contemplative training—decoupling absent phenomenal content reports from trained self-transcendence or ego-dissolution frameworks.",
+        "global_integration_bottleneck": "Region-specific local slow waves selectively distinguish mind-blanking from mind-wandering and predict sluggish vs. impulsive behavioral lapses, challenging claims that halted reportable experience requires either global suppression or esoteric meditative mechanisms.",
+        "recurrence_feedback_density": "Demonstrates spatially and temporally localized slow-wave intrusions during nominal wakefulness—which low-density 19-ch dry EEG (M027) and slow TR=2.9 s fMRI ReHo (M028) are poorly positioned to rule out—undermining M027's assertion that absence of whole-brain delta PLI excludes slow-wave mechanisms.",
+        "transition_signature": "Pre-report slow waves precede unreportable mind-blanking epochs in awake task-performing adults (N = 26), providing a mundane physiological baseline for pre-event neural precursors like M027's -21.5 s trend or -11.3 s DFA changepoint."
+      },
+      "target_claim": "M027 (van Lutterveld et al. 2024) & M028 (Yang et al. 2026): Voluntary absence of reportable phenomenal content ('nirodha' / EC) without global delta collapse constitutes a unique advanced meditative cessation signature.",
+      "target_mechanism_ids": [
+        "M027",
+        "M028"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Using high-density EEG and random experience-sampling in N = 26 healthy adults performing undemanding Go/NoGo tasks, Andrillon et al. (2021, PMID:34188023) demonstrate that ordinary mind-blanking—where the stream of reportable consciousness halts—is preceded by spatially and temporally localized sleep-like slow waves whose topography distinguishes mind-blanking from mind-wandering and predicts behavioral lapses. Neither M027 (19-ch dry EEG, whole-brain averaged PLI, zero mind-blanking control, n=1 co-author/donor DMI) nor M028 (no concurrent EEG, memory/counting controls only, N=3) controlled for local sleep-like slow waves or matched ordinary mind-blanking."
+    },
+    {
+      "citation": {
+        "authors": "Mortaheb S, Van Calster L, Raimondo F, Klados MA, Boulakis PA, Georgoula K, Majerus S, Van De Ville D, Demertzi A",
+        "identifier": "10.1073/pnas.2200511119",
+        "source_db": "pubmed",
+        "title": "Mind blanking is a distinct mental state linked to a recurrent brain profile of globally positive connectivity during ongoing mentation.",
+        "year": 2022
+      },
+      "counterexample_name": "Spontaneous Mind-Blanking Shows *Globally Positive Phase Coherence* & Higher Global Signal (Plus Instruction-Induced Frontal Artifacts)",
+      "domain": "pharmacological_clinical",
+      "id": "C066",
+      "recommended_revision": "Narrow M027/M028/M031 interpretations to explicitly contrast *voluntarily instructed* cessation/NDA against *uninduced spontaneous* mind-blanking, control for global signal amplitude and autonomic arousal (sleep deprivation/exercise), and forbid pooling induced vs. spontaneous contentless states.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Shows that intentional 'mind-emptying' instructions drive prefrontal metacognitive activations completely absent during uninduced mind-blanking (Boulakis et al. 2023, 10.1523/JNEUROSCI.0696-23.2023, PMID:37643862, N=31), exposing an instruction/self-monitoring confound in voluntary cessation (M027/M028) and NDA (M031).",
+        "global_integration_bottleneck": "Reveals a third non-suppressive route to unreportable mental states: globally positive phase coherence (rigid hyper-synchronization that blocks signal differentiation) with HIGHER global signal amplitude—directly contrasting with M027's invariant MST diameter and questioning M031's GSR removal of global signal (which was largest in NDA).",
+        "recurrence_feedback_density": "Demonstrates high global phase coherence alongside absent reportable content, proving that neither low connectivity nor global neural silence is necessary for contentless states—and showing autonomic arousal modulates reportability (Boulakis et al. 2025, 10.1038/s41598-024-81618-1, PMID:39929867, N=26).",
+        "transition_signature": "Mind-blanking reports exhibit fewer transitions and lower transitional dynamics than other ongoing states, showing that 'loss of content' spans distinct dynamical profiles (hyper-coherent global-signal spikes in spontaneous MB vs. slow alpha PLI ramps in M027 vs. regional ReHo decoupling in M028)."
+      },
+      "target_claim": "M027, M028, & M031: Absence of global neural collapse during voluntary cessation (nirodha/EC) or non-dual awareness reflects a unique meditative mechanism of selective decoupling rather than instruction-driven metacognition or global-arousal mind-blanking.",
+      "target_mechanism_ids": [
+        "M027",
+        "M028",
+        "M031"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Using fMRI experience sampling, Mortaheb et al. (2022, PMID:36194631) show spontaneous mind-blanking (MB) produces HIGHER global signal amplitude and a recurrent profile of globally positive phase coherence interpreted as a rigid architecture preventing signal differentiation. Critically, follow-up fMRI (Boulakis et al. 2023, 10.1523/JNEUROSCI.0696-23.2023, PMID:37643862, N=31) shows uninduced MB *deactivates* frontal, parietal, occipital, and thalamic regions (including left angular gyrus)—whereas *instructed* 'empty your mind' paradigms spuriously *activate* prefrontal metacognitive regions! Furthermore, autonomic arousal shifts directly mediate MB reportability (Boulakis et al. 2025, 10.1038/s41598-024-81618-1, PMID:39929867). Thus M027/M028/M031 conflate voluntary top-down instruction, autonomic arousal, and GSR-sensitive global-signal fluctuations with genuine contentless awareness."
+    },
+    {
+      "citation": {
+        "authors": "Marek S, Tervo-Clemmens B, Calabro FJ, Montez DF, Kay BP, Hatoum AS, Donohue MR, Foran W, Miller RL, Hendrickson TJ, Malone SM, Kandala S, Feczko E, Miranda-Dominguez O, Graham AM, Earl EA, Perrone AJ, Cordova M, Doyle O, Moore LA, Conan GM, Uriarte J, Snider K, Lynch BJ, Wilgenbusch JC, Pengo T, Tam A, Chen J, Newbold DJ, Zheng A, Seider NA, Van AN, Metoki A, Chauvin RJ, Laumann TO, Greene DJ, Petersen SE, Garavan H, Thompson WK, Nichols TE, Yeo BTT, Barch DM, Luna B, Fair DA, Dosenbach NUF",
+        "identifier": "10.1038/s41586-022-04492-9",
+        "source_db": "pubmed",
+        "title": "Reproducible brain-wide association studies require thousands of individuals.",
+        "year": 2022
+      },
+      "counterexample_name": "Severe Small-N Effect-Size Inflation & Non-Reproducibility Across Group/Trait Comparisons (N=1-25 in M027-M032)",
+      "domain": "pharmacological_clinical",
+      "id": "C067",
+      "recommended_revision": "Flag all cross-subject trait/experience-hours correlations and between-group contrasts in M027-M032 (n=1, N=3, n=8 vs 10, n=12 vs 13) as exploratory/non-reproducible BWAS; restrict Round 5 inferences strictly to replicated within-person contrasts validated in independent cohorts (cf. Van Dam et al. 2018, 10.1177/1745691617709589, PMID:29016274).",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Does not test Axis 3 directly, but highlights why cross-subject trait associations between practice hours (e.g., 9,000-50,000 h) and retrospective phenomenology/self-dissolution cannot generalize from N=1-12 samples.",
+        "global_integration_bottleneck": "Quantifies across ~50,000 MRI datasets that typical neuroimaging cohorts (median n~25) yield massively inflated effect sizes and widespread replication failures for inter-individual brain-phenotype associations—directly disqualifying M032 (n=8 vs 10), M030 (n=12 vs 13), and M028's Subject C reversal (N=3) as population-level invariants.",
+        "recurrence_feedback_density": "Shows that functional-connectivity brain-behavior correlations require thousands of individuals for stability, undercutting cross-subject claims linking meditation expertise to trait gamma/slow ratios (M032) or baseline DMN-CEN coupling (M030).",
+        "transition_signature": "Explains why dense within-subject designs (M027/M029) can detect real idiosyncratic within-person trajectories while failing completely to establish population-invariant transition signatures—compounded in M027 by co-author/donor COI and practice-hour inconsistencies (>6,000 h retreat vs. 23,110 h total)."
+      },
+      "target_claim": "Round 5 emerging pattern (M027-M032): Small-N adept-meditator cohorts (n=1 in M027/M029, N=3 in M028, n=8 vs. 10 in M032, n=12 vs. 13 in M030) establish generalizable trait and state signatures of volitional consciousness modulation.",
+      "target_mechanism_ids": [
+        "M027",
+        "M028",
+        "M029",
+        "M030",
+        "M032"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Analyzing three mega-datasets totaling ~50,000 individuals, Marek et al. (2022, PMID:35296861) establish that inter-individual brain-wide association studies (BWAS) have much smaller true effect sizes than previously assumed, causing severe effect-size inflation and replication failures at typical neuroimaging sample sizes (median n~25)—requiring thousands of individuals for reproducible cross-subject effects (in contrast to large-effect within-person designs). Every Round 5 study falls far below even n=25: M027 (n=1 reused co-author/donor DMI across C025/M027/van Lutterveld 2026), M029 (n=1 reused across Yang 2024/Ganesan 2024/Treves 2025), M028 (N=3 with Subject C reversing subcortical/transmodal direction!), M032 (n=8 vs. 10 age-disparate groups), and M030 (n=12 vs. 13)—amplifying publication bias and hype concerns documented in contemplative science (Van Dam et al. 2018, PMID:29016274)."
+    },
+    {
+      "citation": {
+        "authors": "Kral TRA, Davis K, Korponay C, Hirshberg MJ, Hoel R, Tello LY, Goldman RI, Rosenkranz MA, Lutz A, Davidson RJ",
+        "identifier": "10.1126/sciadv.abk3316",
+        "source_db": "pubmed",
+        "title": "Absence of structural brain changes from mindfulness-based stress reduction: Two combined randomized controlled trials.",
+        "year": 2022
+      },
+      "counterexample_name": "Largest Combined Mindfulness RCT (n=218) Fails to Replicate Prior Structural Brain Changes (Plus Functional DMN Sign Reversal in Bauer 2019)",
+      "domain": "pharmacological_clinical",
+      "id": "C068",
+      "recommended_revision": "Remove any implication that meditation builds durable anatomical substrate rewiring or universally suppresses DMN activity/FC across state-to-trait timescales; keep M030/M031/M032 strictly classified as cross-sectional correlates vulnerable to self-selection and state-vs-trait sign reversals.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured directly; challenges causal narratives equating mindfulness training duration with neuroplastic remodeling of self-referential circuits.",
+        "global_integration_bottleneck": "Demonstrates null anatomical plasticity in the largest RCT (n=218 vs. active control & waitlist), while functional longitudinal/state-to-trait fMRI (Bauer et al. 2019, 10.1523/ENEURO.0335-18.2019, PMID:31694816) reports OPPOSITE directions between trait (reduced DMN FC, increased DMN-CEN anti-correlation ONLY in limited-practice meditators) and state/post-state (*increased* DMN activity & FC!).",
+        "recurrence_feedback_density": "Decouples short-term 8-week mindfulness training from persistent structural remodeling (volume, density, cortical thickness), challenging cross-sectional trait extrapolations in M030/M032 without longitudinal active-control RCTs (note Zeidan et al. 2015, 10.1523/JNEUROSCI.2542-15.2015, PMID:26586819: sham mindfulness effects tracked respiration reductions rather than neural signatures).",
+        "transition_signature": "Reveals sharp non-monotonicity and practice-dose reversal between state, state-to-trait, and baseline DMN-CEN coupling (Bauer et al. 2019)—preventing linear extrapolation from novices to 10,000-35,000 h adepts."
+      },
+      "target_claim": "M029, M030, & M032: Long-term meditation training reliably induces cumulative neuroplastic changes and uniform DMN deactivation/re-coupling signatures supporting altered conscious integration.",
+      "target_mechanism_ids": [
+        "M029",
+        "M030",
+        "M032"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "From Davidson and Lutz's own laboratory (co-authors of M032!), two combined three-arm RCTs (n=218 meditation-naive adults: MBSR n=75, matched active control n=73, waitlist n=70) found NO evidence of structural brain changes (gray matter volume, gray matter density, or cortical thickness) at either whole-brain or prior-ROI levels (Kral et al. 2022, PMID:35594344). While structural MRI does not directly refute acute functional BOLD shifts (cf. Garrison et al. 2015, 10.3758/s13415-015-0358-3, PMID:25904238), it collapses earlier claims of robust training-induced structural neuroplasticity—and companion functional fMRI (Bauer et al. 2019, PMID:31694816) reverses the sign of DMN activity/FC between baseline trait (reduced) and active meditation/post-meditation state (*increased*), with DMN-CEN anticorrelations vanishing in more experienced practitioners!"
+    },
+    {
+      "citation": {
+        "authors": "Fischer DB, Boes AD, Demertzi A, Evrard HC, Laureys S, Edlow BL, Liu H, Saper CB, Pascual-Leone A, Fox MD, Geerling JC",
+        "identifier": "PMID:27815400",
+        "source_db": "pubmed",
+        "title": "A human brain network derived from coma-causing brainstem lesions.",
+        "year": 2016
+      },
+      "counterexample_name": "Human Coma-Causing Brainstem Lesions Localize to Rostral Dorsolateral Pontine Tegmentum Connected to AI/pACC (Extending C050 & Qualifying M028/M029)",
+      "domain": "pharmacological_clinical",
+      "id": "C069",
+      "recommended_revision": "Re-anchor Round 4-5 arousal-gating discussions around the pontine-tegmentum/parabrachial-AI-pACC network rather than CL thalamus alone (M025), and explicitly downgrade M028/M029 brainstem ReHo interpretations until 7T physiological/CO2-controlled studies achieve ICC >= 0.75 in brainstem nuclei (Ganesan et al. 2024).",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Connects the coma-specific pontine site directly to ventral anterior insula (AI) and pregenual ACC (pACC)—von Economo neuron hubs implicated in interoception and salience—confounding cortical 'self'/insula changes (M028) with raw brainstem arousal gating.",
+        "global_integration_bottleneck": "Demonstrates that a focal rostral dorsolateral pontine tegmental lesion (NOT intralaminar CL thalamus) predicts human coma, and AI-pACC functional connectivity is disrupted in DoC to a greater degree than canonical resting-state networks (DMN/FPCN).",
+        "recurrence_feedback_density": "Directly extends C050 (Hindman et al. 2018): intact pontine-AI-pACC arousal tone is a prerequisite gate for cortical integration, yet Ganesan et al. (2024, 10.1002/hbm.26666, PMID:38726831, OA full text) verified that brainstem and cerebellum failed ICC >= 0.75 reliability in EVERY jhana state in M029.",
+        "transition_signature": "Shows structural brainstem damage produces an abrupt clinical coma transition outside the cortex and thalamus—exposing why cortical-only (M030-M032) and low-reliability 7T brainstem fMRI (M028/M029) models omit the primary human arousal switch."
+      },
+      "target_claim": "M025 (CL-thalamic hub exclusivity) and M028/M029 (7T fMRI attributing brainstem/insula ReHo shifts during EC and jhana to volitional consciousness deconstruction).",
+      "target_mechanism_ids": [
+        "M025",
+        "M028",
+        "M029"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Comparing 12 coma-causing vs. 24 control human brainstem lesions via voxel-based lesion-symptom mapping, Fischer et al. (2016, PMID:27815400) pinpoint a small locus in the rostral dorsolateral pontine tegmentum (parabrachial-adjacent; cf. rodent PBN arousal literature) uniquely linked to coma, functionally coupled to ventral anterior insula (AI) and pregenual ACC (pACC)—a network disrupted in disorders of consciousness more severely than other brain networks. This directly extends C050 (Hindman et al. 2018) against CL-thalamic exclusivity (M025) and shows that M028's decreased left-insula & arousal-brainstem ReHo reflects the exact human arousal-coma axis rather than a cortex-autonomous cessation switch—while Ganesan et al. (2024, PMID:38726831) confirms brainstem/cerebellum failed ICC >= 0.75 reliability across all 8 jhanas in M029's own dataset."
+    },
+    {
+      "citation": {
+        "authors": "Rocchi L, Di Santo A, Brown K, Ibáñez J, Casula E, Rawji V, Di Lazzaro V, Koch G, Rothwell J",
+        "identifier": "10.1016/j.brs.2020.10.011",
+        "source_db": "pubmed",
+        "title": "Disentangling EEG responses to TMS due to cortical and peripheral activations.",
+        "year": 2021
+      },
+      "counterexample_name": "Auditory AND Somatosensory Scalp Activations Independently Generate Late (100-200 ms) Vertex TEPs — Confirming Uncontrolled Floor in M024 (Ort 2023 OA Audit)",
+      "domain": "pharmacological_clinical",
+      "id": "C070",
+      "recommended_revision": "Require dual auditory-masking + realistic scalp-electrical somatosensory sham subtraction in psychedelic/ketamine TMS-EEG (M024/M011) before treating unaltered PCI/PCI-ST (F=0.31, p=0.73) as pure cortical causal-complexity invariance; disclose missing Table S1 per-site PCI margins against Casarotto's 0.31 cutoff (C002).",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured; heightened sensory salience under psilocybin (10/11 11D-ASC dimensions) can differentially amplify late saliency-driven vertex potentials unless somatosensory sham is subtracted.",
+        "global_integration_bottleneck": "Proves that even over primary motor cortex (M1), non-specific late (100-200 ms) vertex potentials arise from BOTH auditory click AND scalp electrical stimulation—contributing a shared multisensory component to apparent long-range evoked propagation in TMS-EEG.",
+        "recurrence_feedback_density": "OA full-text audit of M024 (Ort et al. 2023, PMID:37138774, PMC10148070) confirms ZERO sham-coil hits ('sham' = 0 occurrences in full text); M024 used noise-canceling earphones with randomized TMS click recordings ONLY (no scalp-somatosensory sham!), leaving the somatosensory peripheral component unsubtracted.",
+        "transition_signature": "M024 reports unchanged PCI (SS=0.003, df=2, F=0.31, p=0.73), PCI(t) (50 ms bins, all p>0.1), and PCI-ST under psilocybin vs. placebo, yet without realistic multisensory sham control and open Table S1 site-level values, drug-by-salience shifts in peripheral TEPs could mask subtle true cortical PCI changes."
+      },
+      "target_claim": "M024 (Ort et al. 2023) & M003/M011: Noise-masked TMS-EEG PCI/PCI-ST cleanly isolates pure cortical causal complexity without requiring realistic multisensory (auditory + somatosensory) sham subtraction.",
+      "target_mechanism_ids": [
+        "M024",
+        "M003",
+        "M011"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Across 7 EEG blocks in 19 healthy adults separating cortical TMS, auditory clicks (with/without time-varying noise masking), and scalp electrical stimulation, Rocchi et al. (2021, PMID:33127580) demonstrate that while appropriate noise masking suppresses auditory evoked potentials, scalp somatosensory stimulation ALONE reproduces indistinguishable non-specific late (100-200 ms) vertex potentials linked to stimulus saliency. Direct full-text OA verification of M024 (Ort et al. 2023, PMID:37138774) confirms ZERO sham-coil or somatosensory control ('sham' appears 0 times)—relying strictly on auditory earphone masking. Extending C048 (Conde et al. 2019), M024's null PCI result (F=0.31, p=0.73) cannot rule out altered cortical-vs-peripheral TEP balance under psychedelic sensory amplification."
+    },
+    {
+      "citation": {
+        "authors": "Troyas C, Ostertag J, Schneider G, García PS, Sleigh JW, Kreuzer M",
+        "identifier": "10.1097/ALN.0000000000005241",
+        "source_db": "pubmed",
+        "title": "Changes in Intra- and Cross-hemispheric Directed Functional Connectivity in the Electroencephalographic Signals during Propofol-induced Loss of Consciousness.",
+        "year": 2025
+      },
+      "counterexample_name": "Fresh Non-Sarasso Propofol Cohort (N=29): Delayed *Surge* in Cross-Hemispheric Gamma/Beta Feedback & Feedforward GC (Plus Dexmedetomidine Preserves Feedback in N=60 Liu 2026)",
+      "domain": "pharmacological_clinical",
+      "id": "C071",
+      "recommended_revision": "Narrow directed-connectivity anesthesia invariants (M014/M003/M004/M027) to explicitly specify frequency band, infusion kinetics, and post-induction time lag; mandate LCMV+PCA+TRGC/MIM pipelines (Pellegrini et al. 2023) on fresh N>=40 non-Sarasso datasets to resolve C049/C021 before elevating directed GC or dPTE as a universal invariant.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in Troyas et al. (2025) or Liu et al. (2026).",
+        "global_integration_bottleneck": "Breaks uniform 'frontoparietal breakdown = LOC' narratives: in N=29 surgical patients, delta-band GC drops 31-51.5% at LOC (local frontal 0.14 to 0.08, p=0.02), yet minutes later gamma/beta GC SURGES across local frontal (0.03 to 0.09, p<0.001) and cross-hemispheric frontoparietal feedback (0.02 to 0.07, p<0.001) and feedforward (0.02 to 0.03, p=0.01) paths—while alpha coherence drops (<12 Hz) with zero beta/gamma coherence rise!",
+        "recurrence_feedback_density": "Directly contradicts M014's simple directional feedback-collapse law across drugs: Liu et al. (2026, 10.1016/j.clinph.2025.2111411, PMID:41197532, N=60 constant-rate infusion) finds propofol and ketamine inhibit feedback dPTE during LOR whereas DEXMEDETOMIDINE DOES NOT—and Chen et al. (2022, 10.1016/j.clinph.2022.08.003, PMID:36067595, N=14 source-space dPTE) reports alpha *feedforward* (parietal/occipital-to-frontal) loss instead! Moreover, none of these use TRGC (Haufe et al. 2013, PMID:23006806; Pellegrini et al. 2023, PMID:37307866).",
+        "transition_signature": "Demonstrates multiphasic, administration-dependent post-LOC evolution (delta drop at LOC followed minutes later by gamma/beta cross-hemispheric GC surge; loss of propofol 'alpha anteriorization' under constant-rate infusion in Liu 2026)—confirming induction kinetics confound transition curves (cf. C016)."
+      },
+      "target_claim": "M014 / M003 / M004 / M027 & Round 4 TRGC query: Propofol/anesthetic LOC universally collapses directed frontoparietal feedback connectivity across frequencies and administration protocols.",
+      "target_mechanism_ids": [
+        "M014",
+        "M003",
+        "M004",
+        "M017",
+        "M027"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "In a fresh non-Sarasso cohort of 29 adult surgical patients undergoing propofol induction, Troyas et al. (2025, PMID:39312635) show bivariate frequency-domain GC drops 31%-51.5% in delta at LOC—yet minutes later INCREASES markedly in beta/gamma for local frontal (0.03 to 0.09, p<0.001) and long-distance cross-hemispheric frontoparietal feedback (0.02 to 0.07, p<0.001) AND feedforward (0.02 to 0.03, p=0.01) directions! Cross-checking three fresh non-Sarasso datasets exposes severe drug-, band-, direction-, and method-dependence: Liu et al. (2026, PMID:41197532, N=60) show constant-rate propofol lacks 'alpha anteriorization' and dexmedetomidine preserves feedback dPTE; Chen et al. (2022, PMID:36067595, N=14) find alpha *feedforward* (posterior-to-frontal) dPTE loss; and NONE apply time-reversed Granger causality (TRGC) or nonlinear PhiID recommended by Haufe et al. (2013, PMID:23006806) and Pellegrini et al. (2023, PMID:37307866), leaving C049's fresh-cohort nonlinear gap STILL OPEN."
+    },
+    {
+      "citation": {
+        "authors": "Kayser EB, Suthammarak W, Morgan PG, Sedensky MM",
+        "identifier": "10.1213/ANE.0b013e3182121d37",
+        "source_db": "pubmed",
+        "title": "Isoflurane selectively inhibits distal mitochondrial complex I in Caenorhabditis elegans.",
+        "year": 2011
+      },
+      "counterexample_name": "Volatile Anesthetics Directly Inhibit Distal Mitochondrial Complex I in C. elegans (Bioenergetic Confound Auditing C058's Cross-Phylogeny Timescale Floor)",
+      "domain": "minimal_biological",
+      "id": "C072",
+      "recommended_revision": "Audit C058 (Luppi et al. 2026, PMID:42811119) by separating synaptic E/I kinetics from direct mitochondrial complex-I/bioenergetic inhibition, oxidative stress, and oxygen/temperature covariates in C. elegans and zebrafish before generalizing local intrinsic-timescale shortening as a purely neural consciousness floor.",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured; bioenergetic complex-I inhibition affects non-neural somatic tissues and cilia/muscle alike, not self-boundarying circuitry.",
+        "global_integration_bottleneck": "Demonstrates that C. elegans anesthetic sensitivity tracks distal mitochondrial complex I dysfunction (extending gas-1 mutant findings, Kayser et al. 2004, PMID:15277919, in both worms AND humans)—meaning cross-species anesthetic convergence may partly index shared metabolic/ETC drug sensitivity rather than exclusively neural network isolation.",
+        "recurrence_feedback_density": "Forces mechanistic caveat on C058's claim that intrinsic-timescale shortening maps strictly onto classical synaptic E/I neurotransmission transcripts: volatile anesthetics simultaneously perturb mitochondrial electron transport, which indirectly degrades sustained neuronal spiking and timescales without requiring selective frontoparietal or synaptic-only targeting.",
+        "transition_signature": "Shows isoflurane exhibits graded inhibition of distal complex I without simple ubiquinone-site competition, and absolute in vitro complex I rate alone does not predict immobility—indicating multiple converging cellular mechanisms (synaptic + bioenergetic) shape C. elegans anesthetic transitions."
+      },
+      "target_claim": "C058 (Luppi et al. 2026, Nature Neuroscience) & M003/M004/M019: Conserved nematode-to-human intrinsic-timescale shortening under anesthesia maps purely onto synaptic E/I neurotransmission kinetics.",
+      "target_mechanism_ids": [
+        "M003",
+        "M004",
+        "M019"
+      ],
+      "threat_level": "boundary_condition",
+      "what_it_breaks": "Auditing C058 (Luppi et al. 2026, 10.1038/s41593-026-02460-4, PMID:42811119) as requested by Round 4 Synthesizer, Kayser et al. (2011, PMID:21467554) establish that isoflurane directly and selectively inhibits the distal portion of mitochondrial complex I in C. elegans (independent of the proximal flavoprotein subcomplex and ubiquinone-site competition). Coupled with prior genetic evidence that complex I subunit mutation (gas-1) causes volatile-anesthetic hypersensitivity, ATP drop under halothane, oxygen-tension shifts, and oxidative damage (Kayser et al. 2004, PMID:15277919)—and noting C. elegans lacks mammalian thalamocortical architecture—C058 must control for conserved mitochondrial/bioenergetic toxicity (plus temperature/paralysis) before treating nematode timescale shortening as purely a synaptic E/I consciousness-floor invariant."
+    },
+    {
+      "citation": {
+        "authors": "Xu J, Jarocha LE, Zollitsch T, Konowalczyk M, Henbest KB, Richert S, Golesworthy MJ, Schmidt J, Déjean V, Sowood DJC, Bassetto M, Luo J, Walton JR, Fleming J, Wei Y, Pitcher TL, Moise G, Herrmann M, Yin H, Wu H, Bartölke R, Käsehagen SJ, Horst S, Dautaj G, Murton PDF, Gehrckens AS, Chelliah Y, Takahashi JS, Koch KW, Weber S, Solov'yov IA, Xie C, Mackenzie SR, Timmel CR, Mouritsen H, Hore PJ",
+        "identifier": "10.1038/s41586-021-03618-9",
+        "source_db": "pubmed",
+        "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird.",
+        "year": 2021
+      },
+      "counterexample_name": "Positive-Control Quantum-Spin Benchmark (ErCRY4 Radical Pairs) Exposes the Total Evidentiary Vacuum in Mammalian Anesthesia Quantum Claims",
+      "domain": "minimal_biological",
+      "id": "C073",
+      "recommended_revision": "Use Xu et al. (2021) as the evidentiary bar for any future non-classical/quantum-information claim in consciousness studies: require purified molecular mechanism, species-contrast specificity, and site-directed mutational decoupling of sensing from signaling—alongside replicated in vivo isotope tests (currently absent in PubMed for deuterated volatile anesthetics).",
+      "round": 5,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not applicable (sensory compass photochemistry, not self-model or awareness).",
+        "global_integration_bottleneck": "Illustrates how a genuine biological quantum-spin mechanism executes a localized physical transduction step (retinal flavin-tryptophan radical pair) feeding downstream classical neural integration—never substituting quantum coherence for macroscopic global workspace or consciousness itself.",
+        "recurrence_feedback_density": "Zero claim of neural recurrence mediated by quantum entanglement; starkly contrasts with mammalian Orch-OR/Posner/xenon-spin claims (C028, C054, C055), which lack purified-protein magnetic/spin-resonance proof, site-specific mutation controls, and replicated in vivo isotope pharmacology.",
+        "transition_signature": "Establishes molecular-level site-specific mutation control (four sequential flavin-tryptophan radical pairs in migratory ErCRY4 vs. non-migratory chicken/pigeon CRY4) as the required standard before invoking non-classical physics in warm wet biology."
+      },
+      "target_claim": "Residual non-classical / quantum-spin hypotheses regarding mammalian anesthesia, xenon nuclear spin, or microtubule coherence (targeted in M003, M004, M012 & Round 4 isotope/quantum queries).",
+      "target_mechanism_ids": [
+        "M003",
+        "M004",
+        "M012"
+      ],
+      "threat_level": "boundary_condition",
+      "what_it_breaks": "Fulfilling Round 4 Synthesizer's positive-control and deuterated-anesthetic audit: Xu et al. (2021, PMID:34163056) demonstrate what rigorous biological quantum-spin evidence actually looks like—purified cryptochrome 4 (ErCRY4) from a night-migratory robin displays measurably greater magnetic sensitivity in vitro than CRY4 from non-migratory chicken or pigeon, mechanistically mapped via site-specific mutations across four successive flavin-tryptophan radical pairs. By stark contrast, PubMed search for deuterated volatile anesthetics yielded ZERO in vivo consciousness/MAC/LORR isotope-substitution studies (only SRS imaging protocol for deuterated propofol, PMID:37060560, and synthetic/equine assays)—reinforcing C028/C054/C055 that quantum-anesthesia claims sit orders of magnitude below the evidentiary standard achieved in avian magnetoreception."
     }
   ]
 }

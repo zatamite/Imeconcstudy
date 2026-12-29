@@ -1505,6 +1505,364 @@
       },
       "species_or_population": "Gnathonemus petersii (mormyrid weakly electric fish, 15-22 cm; LFP n = 37-40, Type 1 n = 9, Type 2 n = 26, E-type n = 21, I-type n = 27)",
       "what_disappeared_or_appeared": "When receptive-field reafference was turned off during Probe trials, ELL output neurons expressed an internal predictive 'negative image' of the paired reafference—and toggling a single remote body-state cue caused the exact same EOD motor command to immediately flip the prediction to the opposite polarity, while an unpaired control cue produced no prediction."
+    },
+    {
+      "case_name": "Voluntary Meditative Cessation ('Nirodha') Alpha Phase-Lag Connectivity & Invariant MST Network Integration (Companion to C025)",
+      "citation": {
+        "authors": "van Lutterveld R, Chowdhury A, Ingram DM, Sacchet MD",
+        "identifier": "10.1007/s10548-024-01052-4",
+        "source_db": "europepmc",
+        "title": "Neurophenomenological Investigation of Mindfulness Meditation \"Cessation\" Experiences Using EEG Network Analysis in an Intensively Sampled Adept Meditator.",
+        "year": 2024
+      },
+      "claim_about_unified_awareness": "Extends C025 (Chowdhury et al. 2023 spectral power on the exact same 37 events; NOT duplicated as a new cohort) by showing that voluntary discontinuation of subjective experience is preceded by a linear ~21.5 s drop and followed by a linear ~36.9 s return in whole-brain alpha-band (8-13 Hz) phase-lag index (PLI) connectivity—WITHOUT altering global MST network integration (diameter p=0.954) or delta/theta/beta PLI. Companion DFA study (van Lutterveld et al. 2026, 10.1016/j.ibneur.2026.07.011, PMID:42571339, PMC13452153) reports a pre-cessation DFA spike at -11.3 s, transient onset dip, and 1.0-3.1 s post-onset peak entering supercritical territory (F3, P7, P3). Contextualized by Laukkonen, Sacchet et al. (2023, 10.1016/bs.pbr.2022.12.007, PMID:37714573) nirodha samapatti active-inference framework.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "C025",
+        "M003",
+        "M004",
+        "M005",
+        "M012",
+        "M028",
+        "M032"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if a multi-participant (N>=10) study using high-density (>=64-ch) wet EEG, PSG micro-sleep/EOG staging, non-author blind event verification, and causal TMS-EEG PCI shows either (a) no pre-cessation alpha PLI decline relative to non-meditative rest/mind-blanking controls, or (b) micro-sleep N1/N2 theta/vertex-wave intrusion explaining the cessation epochs.",
+      "id": "M027",
+      "key_evidence_metric": "19-ch dry-electrode EEG (500 Hz, Cognionics Quick-20) whole-brain Phase-Lag Index (PLI) and Minimum Spanning Tree (MST) diameter across 37 Grade-A cessations vs. 27 temporal control markers (>=160 s away) in 29 sessions (16 Vipassana, 13 fire kasina); PMC11393101, PMID:38703334 (https://europepmc.org/article/PMC/PMC11393101). Artifact controls: frequencies >20 Hz explicitly EXCLUDED due to muscle contamination (citing Whitham et al. 2007; Yuval-Greenberg et al. 2008); involuntary eye-blink cessation segments omitted (no ICA); NO PSG/micro-sleep exclusion; NO respiration/CO2/HRV; NO external probe/PCI. Note COI: case-study subject DMI is co-author & Emergence Benefactors donor; practice hours discrepancy: >6,000 h retreat hours (here) vs. 23,110 h total lifetime (C025/van Lutterveld 2026).",
+      "level": "effective_topology",
+      "paradigm": "Intensive single-case (n=1, male adept DMI, age 50-51 yr, 26 yr experience, >6,000 h retreat training) repeated-sampling EEG design (29 runs, 426-3,653 s; Nov 2019-Mar 2020) capturing 46 Grade-A (37 included meeting >=80 s spacing & >=40 s edge buffer), 12 Grade-B, and 11 Grade-C self-graded cessations. Involuntary eye-blink marked cessation onset (validated in 1 run of 7 button-press cessations; median blink-to-press 3.6 s, range 2.1-7.2 s per van Lutterveld 2026/C025). Alpha (8-13 Hz), delta (1.5-4 Hz), theta (4-8 Hz), beta (13-20 Hz) FFT brickwall filters; average reference; 2.048 s segments binned into 4 timeframes (TF1: -39.936 to -21.506 s; TF2: -21.504 to -3.074 s; TF3: +3.072 to +21.502 s; TF4: +21.504 to +39.934 s).",
+      "round": 5,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Relies on retrospective post-run subjective grading (Grade A-C) by co-author/subject DMI; no online efference-copy, body-boundary, or self-attribution task was administered.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Minimum Spanning Tree (MST) normalized diameter computed from alpha-band (8-13 Hz) PLI connectivity matrix (lower diameter = higher network integration)",
+          "quantitative_value": "Alpha MST diameter Friedman chi2(3) = 0.333, p = 0.954 (no significant modulation across TF1-TF4); control alpha diameter p = 0.435-0.896. Exploratory delta/theta/beta PLI & diameter all p = 0.435-0.769. Exploratory alpha ROI pairs: 7/21 pairs linearly decreased in TF2 (frontal-to-left-temporal & posterior) and 20/21 pairs linearly increased post-cessation (TF3-TF4).",
+          "rationale": "Directly measures global graph integration via MST diameter and finds NO collapse across cessation windows despite large-scale linear PLI shifts (scored 2 for preserved baseline network integration rather than 0/1 collapse, explicitly caveated by low-density 19-ch montage, absent TMS-EEG PCI, and dry-electrode noise).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Whole-brain alpha-band (8-13 Hz) Phase-Lag Index (PLI) nonzero phase-lag synchronization across 19 scalp electrodes (volume-conduction-attenuated undirected coupling)",
+          "quantitative_value": "37 Grade-A cessations vs. 27 controls (same subject, n=1): Friedman chi2(3) = 14.467, p = 0.002 (control chi2(3) = 5.000, p = 0.172). Post-hoc Wilcoxon FDR: TF3 vs TF1 Z = -2.666, p_corr = 0.024; TF3 vs TF4 Z = -2.666, p_corr = 0.024 (all other pairs p_corr = 0.056-0.314). Linear regression (Table 1): TF1+2 combined F(1,16) = 3.505, R2 = 0.180, p_corr = 0.080; TF2 pre-cessation F(1,7) = 9.951, R2 = 0.587, p_corr = 0.024, B(time) = -0.003 (95% CI -0.005 to 0.000, p = 0.039); TF3+4 post-cessation F(1,16) = 70.115, R2 = 0.814, p_corr < 0.003, B(time) = +0.003 (95% CI 0.002 to 0.004, p = 0.001). Control regressions p = 0.760 and 0.842.",
+          "rationale": "Directly quantifies large-scale non-zero phase-lag oscillatory coupling across scalp ROIs while excluding >20 Hz muscle artifact; capped at 2 because PLI is undirected, 19-ch dry EEG cannot resolve cortical laminae/subcortex, and no causal perturbation (TMS-EEG PCI) was applied.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Time-binned linear regression of whole-brain alpha PLI pre- and post-cessation (note companion DFA changepoints in van Lutterveld et al. 2026)",
+          "quantitative_value": "Gradual linear decrease over ~18.4 s (TF2: -21.504 to -3.074 s pre-cessation, slope -0.003/s, R2 = 0.587) and linear recovery over ~36.9 s (TF3+4: +3.072 to +39.934 s post-cessation, slope +0.003/s, R2 = 0.814). Central cessation segment (-3.1 to +3.1 s) was omitted due to eye-blink artifact. (Companion DFA study, PMID:42571339, reports changepoint at -11.3 s [72% prob] and +23.6 s [97% prob], MWF-cleaned transient onset dip whole-brain DFA 0.86 -> 0.81 -> 0.96, and supercritical excursions >1.0 at F3/P7/P3 post-onset.)",
+          "rationale": "Directly captures slow, symmetric linear ramping (~21 s pre, ~37 s post) rather than a sharp anesthetic cliff (M004), scored 1 (graded dampening) with explicit note that the crucial 6.2 s onset window was excluded in the primary analysis.",
+          "score": 1
+        }
+      },
+      "species_or_population": "Human adult (n=1, male adept meditator DMI, age 50-51 yr; 37 Grade-A cessations across 29 EEG runs; companion to C025)",
+      "what_disappeared_or_appeared": "Whole-brain alpha-band (8-13 Hz) PLI functional connectivity decreased linearly starting ~21.5 s prior to cessation (driven by 7/21 frontal-to-left-temporal and posterior ROI pairs), reached its nadir immediately post-cessation (TF3), and recovered linearly over ~37 s (20/21 ROI pairs)—while MST global network integration diameter remained completely unchanged (p=0.954) and delta/theta/beta PLI showed zero modulation."
+    },
+    {
+      "case_name": "Multi-Participant (N=3) 7T fMRI Extended Cessation ('Nirodha Samapatti' / EC): Unimodal-vs-Transmodal Decoupling & H3/mGluR5 Receptor Gradient",
+      "citation": {
+        "authors": "Yang WFZ, Kadambi A, Potash R, Sparby T, Sacchet MD",
+        "identifier": "10.1162/IMAG.a.1443",
+        "source_db": "europepmc",
+        "title": "Endogenous suspension of phenomenal consciousness during extended cessation: Regional homogeneity analysis of multi-participant 7T fMRI of an advanced meditative endpoint.",
+        "year": 2026
+      },
+      "claim_about_unified_awareness": "In the first multi-participant (N=3) ultra-high-resolution 7T fMRI study of extended cessation (EC; operationalized after Laukkonen et al. 2023, PMID:37714573), voluntary suspension of reportable phenomenal experience does NOT produce global neural suppression: instead, local synchrony (ReHo) *increases* in visual/posterior cortices, right dmPFC, and viscerosensory-motor brainstem nuclei while *decreasing* in insula, OFC, vPFC, right somatomotor cortex, hippocampus, and arousal/salience brainstem nuclei (cuneiform nucleus, superior colliculus, VTA-PBP), covarying negatively with H3 receptor density and positively with mGluR5/5-HT4/D1/5-HT2A/NMDA (PLSC LV1 = 98.85% covariance, p_spin = 0.023).",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "C025",
+        "M027",
+        "M029",
+        "M025",
+        "C050",
+        "C051",
+        "M017"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if a larger cohort (N>=10) with concurrent 7T fMRI + EEG/PSG micro-sleep exclusion + end-tidal CO2/HRV controls + passive auditory/TMS probe reveals either (a) sleep/drowsiness or hypercapnic respiratory drift driving the ReHo dissociation, or (b) absence of the unimodal-increase / transmodal-decrease split across practitioners using matched EC entry protocols (resolving Subject C's reversal).",
+      "id": "M028",
+      "key_evidence_metric": "7T fMRI (Siemens Magnetom Terra, 1.1 mm isotropic, TR=2.9 s, TE=30 ms, FA=75 deg, 126 slices) Regional Homogeneity (ReHo; 27-voxel cluster, 2 mm FWHM) across 498 ROIs (Schaefer-400 + Tian-34 + Bianciardi-54 + MDTB-10) using LMM-AR1 + Hansen PET PLSC (10,000 spin permutations) + NiMARE Neurosynth decoding; N=3 male adepts (3x15 min EC runs each) vs. 8-min memory narration & counting-down controls; PMC13742257, PMID:42997723 (https://europepmc.org/article/PMC/PMC13742257). Artifact controls: pulse oximetry + breathing bellows WITH RETROICOR, CSF regression, 6 motion params, >0.3 mm FD & >5% outlier scrubbing, 0.01-0.1 Hz bandpass, NO GSR; first & last 1 min of EC run excluded. Missing controls: NO end-tidal CO2/PaCO2, NO HRV regression, NO EEG/PSG micro-sleep exclusion, NO external sensory/TMS-EEG PCI probe.",
+      "level": "effective_topology",
+      "paradigm": "Small-N multi-participant (N=3 males: Subject A 32 yr, 19+ yr, >=15,000 h; Subject B 46 yr, 4+ yr, >=9,000 h; Subject C 66 yr, 50+ yr, >=35,000 h; self-reported hours) 7T fMRI case series. Three consecutive 15-min EC runs per participant (~45 min/subject) performed at end of MRI visit after prior scans. Active non-meditative controls (8 min each; 2 runs/condition, except Subject A 1 run/condition): past-week sub-vocal memory narration and counting down by 5 from 10,000. Entry/exit marked by button press (1st and last minute trimmed). Retrospective EC phenomenology questionnaire completed immediately by 1 participant and delayed after data collection ended by 2 participants. Note heterogeneity: Subject C used an alternative non-ACAM-J/non-AIIM entry approach and showed direction REVERSAL in subcortical/transmodal ReHo vs. Subjects A and B.",
+      "round": 5,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Retrospective self-reports describe absence of phenomenal experience during EC and absent biographical memory/ego-centered processing/self-world separation at exit (with 2/3 questionnaires collected delayed post-study); no online self-boundary or efference-copy assay was performed.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Cortical-subcortical-brainstem ReHo pattern contrasting transmodal/associative integration hubs vs. unimodal sensory/homeostatic nuclei (LMM-AR1, FDR p<0.05 across 498 ROIs)",
+          "quantitative_value": "N=3 (498 ROIs): increased ReHo in left visual cortex, posterior cortex, right dmPFC, and viscero-sensory-motor brainstem nuclei complex; decreased ReHo in left insula, OFC, vPFC, right somatomotor cortex, hippocampus, cuneiform nucleus, superior colliculus, and VTA-PBP (exact per-ROI t/F/pFDR values in Supplementary Excel, not_reported_in_text). PLSC cortical delta-weighted-degree vs. Hansen 19-receptor PET maps: LV1 explains 98.85% covariance, p_spin = 0.023 (one-tailed), latent r = 0.42, p < 0.001 (H3 negative loading; mGluR5, 5-HT4, D1, 5-HT2A, NMDA positive loadings; 5-HTT, MOR, NET, GABAA n.s.). Subject C showed subcortical/transmodal reversal in Supplementary Fig. S1.",
+          "rationale": "Selective attenuation of transmodal, affective, mnemonic, and motivational-brainstem hubs alongside preserved/elevated unimodal sensory local synchrony suggests decoupling of higher-order broadcast/integration from sensory processing without global silence—scored conservatively at 1 (inferred_from_paradigm) because ReHo measures local synchrony, not global workspace/PCI or inter-areal causal integration.",
+          "score": 1
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Local BOLD temporal synchrony (ReHo, 27-voxel KCC) and positive cortical delta-weighted-degree connectivity correlated against normative PET chemoarchitecture",
+          "quantitative_value": "498 cortical/subcortical/brainstem/cerebellar ROIs at 1.1 mm isotropic 7T resolution (TR=2.9 s); transmodal regions rich in mGluR5/5-HT4/D1/NMDA decreased weighted-degree connectivity during EC vs. both counting and memory controls, whereas H3-rich unimodal sensorimotor cortices increased connectivity (LV1 = 98.85%, p_spin = 0.023, r = 0.42, p < 0.001).",
+          "rationale": "Directly measures whole-brain local synchrony and positive-thresholded cortical weighted-degree connectivity, capped at 2 due to slow TR=2.9 s BOLD resolution, undirected correlation metric, normative cross-cohort PET maps, and absent causal perturbation.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Explicitly trimmed the first and final 1 minute around button-pressed entry and exit to exclude boundary contamination, comparing steady-state EC epochs against non-meditative controls; onset/offset transition dynamics were not analyzed.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human adults (N=3 male advanced meditators, ages 32, 46, and 66 yr; 9,000-35,000+ estimated lifetime hours; 9x15-min EC runs total)",
+      "what_disappeared_or_appeared": "During steady-state EC relative to memory and counting controls, local BOLD synchrony (ReHo) and weighted-degree connectivity decreased in transmodal/evaluative hubs (insula, OFC, vPFC, hippocampus), right somatomotor cortex, and arousal/orienting brainstem nuclei (cuneiform nucleus, SC, VTA-PBP) rich in mGluR5/5-HT4/D1/NMDA—while *increasing* in H3-rich unimodal visual/posterior cortices, right dmPFC, and viscerosensory-motor brainstem nuclei. Notably, Subject C (distinct entry method) showed reversed subcortical/transmodal ReHo direction."
+    },
+    {
+      "case_name": "7T fMRI Jhana (ACAM-J): Volitional Thalamic, Brainstem, Cortical & DMN Reorganization (with OA Companion Reliability/DFC Audits)",
+      "citation": {
+        "authors": "Yang WFZ, Chowdhury A, Bianciardi M, van Lutterveld R, Sparby T, Sacchet MD",
+        "identifier": "10.1093/cercor/bhad408",
+        "source_db": "pubmed",
+        "title": "Intensive whole-brain 7T MRI case study of volitional control of brain activity in deep absorptive meditation states.",
+        "year": 2024
+      },
+      "claim_about_unified_awareness": "Deep absorptive jhana meditation (ACAM-J1 through J8) volitionally reconfigures activity across cortical (including DMN), thalamic, brainstem, and cerebellar structures in tight correlation with attentional stability, jhanic intensity, and narrative processing—offering an endogenous human counterpart to exogenous CL-thalamic 50 Hz arousal gating (M025), yet subject to C050's midbrain/pontine-tegmentum confound, C051's cortico-striatal switching dynamics, and companion reliability limits (brainstem/cerebellum failed ICC>=0.75 in Ganesan et al. 2024).",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M025",
+        "C050",
+        "C051",
+        "M028",
+        "M030",
+        "M031",
+        "M017"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if multi-participant 7T fMRI (e.g., peer-reviewed follow-up to Yang et al. 2025 bioRxiv 10.1101/2025.11.12.688050) incorporating end-tidal CO2/PaCO2, HRV, and EEG/PSG micro-sleep monitoring shows that respiratory hypocapnia/hypercapnia or drowsiness fully accounts for thalamic/DMN/brainstem BOLD shifts across J1-J8, or fails to replicate DMN-anticorrelated vs. thalamocortical-hyperconnected state trajectories.",
+      "id": "M029",
+      "key_evidence_metric": "4 hr ultra-high-field 7T fMRI (Siemens Magnetom Terra, 1.1 mm isotropic, TR=2.9 s, TE=30 ms, FA=75 deg, 126 slices) across 27 runs (5 days) in 1 adept male meditator (age 51-52 yr, 25-26 yr / ~20,000-23,000 h) with post-run phenomenology; PMID:37943791, green-OA PMC10793575 (non-OA XML subset; exact Yang 2024 per-ROI beta/t/p values not_reported_in_abstract). Acquisition/control details audited verbatim from same-dataset OA companions: Ganesan et al. 2024 (10.1002/hbm.26666, PMC11082832, PMID:38726831) and Treves et al. 2025 (10.1162/netn_a_00432, PMC11949543, PMID:40161981). Artifact controls: pulse oximetry + breathing bellows + RETROICOR (4 cardiac, 4 resp, 1 RVT [Birn 2008], 1 HR [Chang 2009]), >0.3 mm FD scrubbing (Ganesan 2024) or despiking/aCompCor/NO GSR (Treves 2025). Missing controls: NO end-tidal CO2/PaCO2, NO HRV-as-covariate, NO EOG/EEG/PSG micro-sleep exclusion, NO TMS-EEG PCI.",
+      "level": "effective_topology",
+      "paradigm": "Intensive single-subject (N=1) 7T fMRI neurophenomenological case study (27 runs over 5 consecutive days; mean run 512 +/- 127 s; eyes closed). Sequential form (J1-J4) and formless (J5-J8) jhanas: J1-J5 transitions marked via button press; J6-J8 merged (unmarked to avoid disrupting absorption). Post-run 1-10 phenomenological ratings (stability/width of attention, jhana intensity, J2 joy, form/formless narrative thought, physical sensations). Compared via LMMs against two 8-min non-meditative controls (past-2-wk silent memory narration, mental countdown by 5 from 10,000; 2 runs each). Note: PubMed epub Nov 2023, issue Jan 2024 (34(1):bhad408).",
+      "round": 5,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Collects retrospective 1-10 ratings of early/late narrative thought stream and physical sensations post-run; no online efference-copy, agency, or self-boundary assay was administered.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Whole-brain 7T BOLD ReHo / cortical-subcortical-brainstem reorganization (Yang 2024) plus same-dataset DFC brain states & reliability (companions Treves 2025, Ganesan 2024)",
+          "quantitative_value": "Yang 2024 exact per-ROI statistics: not_reported_in_abstract (non-OA XML subset). Same-dataset OA companion Treves 2025 (PMC11949543, 26 clean runs, 49 ROIs, no GSR): State 1 (left DMN-anticorrelated) proportion ACAM-J 0.31 vs control 0.19 (pFDR=0.0067; increased over jhanas B=0.092, pFDR<0.001; formless>form B=0.38, pFDR<0.001); State 2 (thalamocortical/somatomotor/cerebellar-DAN hyperconnected) ACAM-J 0.27 vs control 0.16 (pFDR=0.0067; decreased over jhanas B=-0.15, pFDR<0.001; correlated with width r(24)=-0.43, p=0.027 & formless physical sensations r(24)=0.60, p=0.001); State 3 (sparse) ACAM-J 0.42 vs control 0.65 (pFDR<0.001); switch proportion higher in ACAM-J (0.05 vs 0.04, pFDR=0.0081). Companion Ganesan 2024 (PMC11082832, 538 ROIs): right thalamus, L-SMN-A, R-DMN-A, R-Control-B, L-Limbic-B, R-TPJ surpassed lower-95%-CI ICC>=0.75 across all jhanas; brainstem and cerebellum did NOT pass ICC>=0.75 in any jhana.",
+          "rationale": "Companion DFC confirms dynamic switching between a thalamocortical/somatomotor hyperconnected state and a left-DMN-anticorrelated state (scored 2, inferred_from_paradigm, noting N=1, no causal workspace/PCI probe, and primary Yang 2024 ROI stats unavailable in OA XML). Directly qualifies M025/C050/C051: right thalamus was reliable across all jhanas, whereas brainstem reliability failed ICC>=0.75.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "7T fMRI cortical-thalamic-brainstem-cerebellar ReHo and dynamic functional connectivity (companion Treves 2025)",
+          "quantitative_value": "TR=2.9 s whole-brain 1.1 mm isotropic 7T BOLD; no directed effective connectivity (DCM/GC) or causal perturbation (TMS-EEG PCI). Exact Yang 2024 thalamic/brainstem beta/t-values: not_reported_in_abstract. Companion Treves 2025 documents elevated thalamocortical and striatal-cortical connectivity in State 2 (decreasing from form to formless jhanas) vs. low subcortical/brainstem connectivity (except PAG & amygdala) in State 1.",
+          "rationale": "Ultra-high-field 7T captures thalamic/striatal/brainstem involvement indirectly via slow TR=2.9 s hemodynamic ReHo and sliding-window correlations (16 TR = 46.4 s), capping inference at 2 (inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "J1-J5 boundaries rely on subjective button presses and J6-J8 are merged without markers; companion Treves 2025 explicitly notes DFC trajectories show continuous prevalence shifts (with two heterogeneous trajectory clusters, 11 vs. 15 runs) rather than discrete 1:1 sleep-like stage transitions. No criticality/hysteresis metric reported.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human adult (N=1 male adept meditator, age 51-52 yr, 25-26 yr / ~20,000-23,000 h practice; 27 7T fMRI runs over 5 days)",
+      "what_disappeared_or_appeared": "Across progressive J1-J8 absorptive states, activity reorganized across cortex (DMN, control, somatomotor), thalamus, brainstem, and cerebellum (Yang 2024). Companion DFC (Treves 2025) shows a thalamocortical/somatomotor hyperconnected state (State 2) predominated in early form jhanas and diminished across deepening jhanas alongside widening attention and fading physical sensations, while a left-DMN-anticorrelated state (State 1) steadily increased into formless jhanas—with significantly more state switches than control tasks (0.05 vs. 0.04). Companion ICC (Ganesan 2024) confirmed right thalamus & DMN/control reliability across all jhanas while brainstem & cerebellum failed ICC>=0.75."
+    },
+    {
+      "case_name": "Default Mode Network (mPFC/PCC) Deactivation & PCC-dACC-dlPFC Functional Coupling Across Three Meditation Styles",
+      "citation": {
+        "authors": "Brewer JA, Worhunsky PD, Gray JR, Tang YY, Weber J, Kober H",
+        "identifier": "10.1073/pnas.1112029108",
+        "source_db": "pubmed",
+        "title": "Meditation experience is associated with differences in default mode network activity and connectivity.",
+        "year": 2011
+      },
+      "claim_about_unified_awareness": "Core Default Mode Network (DMN) hubs (mPFC, PCC) show relative deactivation across three distinct meditation styles (Concentration, Loving-Kindness, Choiceless Awareness) in experienced meditators vs. matched controls, accompanied by *stronger* baseline-and-meditation functional coupling between PCC and executive/self-monitoring nodes (dACC, dlPFC)—showing that habitual self-referential DMN processing can be attenuated and re-coupled to cognitive control without extinguishing conscious awareness, directly contrasting with M017's propofol/DoC DMN-gateway collapse and paralleling C034's flexible gateway reorganization.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M017",
+        "C034",
+        "M031",
+        "M029",
+        "M005",
+        "M024"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if task-load-matched, respiration/end-tidal-CO2-controlled, and non-GSR-processed replication across novice-vs-expert longitudinal training eliminates the PCC/mPFC deactivation difference or the baseline PCC-dACC-dlPFC functional connectivity increase.",
+      "id": "M030",
+      "key_evidence_metric": "fMRI BOLD activation and seed-based functional connectivity (PCC/mPFC seeds) comparing experienced meditators (n=12; >10 yr, mean 10,565 +/- 5,148 h) vs. matched meditation-naive controls (n=13) across Concentration, Loving-Kindness, and Choiceless Awareness; PMID:22114193, green-OA PMC3250176 (non-OA XML subset; exact F/t/Z/p values, cluster extents, respiration/cardiac/CO2/HRV, GSR implementation details, and micro-sleep monitoring not_reported_in_abstract). Note snippet confirms white-matter average time-course extraction for nuisance regression; full GSR/physiological-belt status unaudited due to non-OA XML restriction.",
+      "level": "effective_topology",
+      "paradigm": "Cross-sectional group comparison of n=12 experienced mindfulness/insight meditators (mean 10,565 +/- 5,148 h) vs. n=13 matched meditation-naive controls performing three meditation styles (Concentration, Loving-Kindness, Choiceless Awareness) in fMRI, measuring relative BOLD deactivation and functional connectivity across baseline and meditation blocks.",
+      "round": 5,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Interprets mPFC/PCC deactivation conceptually as reduced mind-wandering and self-referential processing; no direct ego-dissolution scale, efference-copy assay, or self-other behavioral test reported in retrieved abstract.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Relative deactivation of DMN core hubs (mPFC, PCC) paired with increased PCC-dACC-dlPFC cross-network coupling (DMN <-> executive/salience control)",
+          "quantitative_value": "n=12 experienced meditators (10,565 +/- 5,148 h) vs. n=13 controls; mPFC & PCC relatively deactivated across all 3 meditation styles; stronger PCC-dACC-dlPFC functional coupling both at baseline and during meditation. Exact t/F/Z/p values and cluster sizes: not_reported_in_abstract.",
+          "rationale": "Demonstrates task-independent reorganization of DMN-to-control-network coupling (not global workspace collapse) during wakeful awareness—contrasting sharply with propofol/DoC PhiR loss in DMN hubs (M017) and echoing C034's dynamic cross-network flexibility. Scored 2 (inferred_from_paradigm; exact stats and full GSR/physiological-control audit unavailable in abstract).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Baseline and task-period seed-based functional connectivity (PCC to dACC and dlPFC)",
+          "quantitative_value": "Qualitative abstract report of stronger PCC-dACC-dlPFC coupling at baseline and during meditation; exact correlation r/Z/p values: not_reported_in_abstract.",
+          "rationale": "Slow fMRI zero-lag seed-based correlation implies altered fronto-cingulate-posterior network coupling without directional causal connectivity or perturbational testing (scored 2, inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Block-design comparison across three meditation styles vs. baseline without continuous state-transition, hysteresis, or criticality measurement.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human adults (n=12 experienced meditators, mean 10,565 +/- 5,148 h; n=13 matched meditation-naive controls)",
+      "what_disappeared_or_appeared": "Relative to meditation-naive controls, experienced meditators showed attenuated BOLD activity in main DMN nodes (mPFC, PCC) across Concentration, Loving-Kindness, and Choiceless Awareness—paired with *stronger* functional coupling linking PCC to self-monitoring/cognitive-control hubs (dACC, dlPFC) both during meditation and at resting baseline."
+    },
+    {
+      "case_name": "Non-Dual Awareness (NDA) vs. Focused Attention (FA) Bidirectional Modulation of Extrinsic-Intrinsic (DMN-TPN) Anti-Correlation",
+      "citation": {
+        "authors": "Josipovic Z, Dinstein I, Weber J, Heeger DJ",
+        "identifier": "10.3389/fnhum.2011.00183",
+        "source_db": "europepmc",
+        "title": "Influence of meditation on anti-correlated networks in the brain.",
+        "year": 2011
+      },
+      "claim_about_unified_awareness": "The canonical anti-correlation between extrinsic (task-positive) and intrinsic (DMN) cortical systems is NOT an immutable architectural invariant: within the same adept meditators (N=22 analyzed), Focused Attention (FA) *strengthens* extrinsic-intrinsic anti-correlation (r=-0.58 vs. fixation r=-0.41), whereas Non-Dual Awareness (NDA) *weakens* it (r=-0.22)—leaving within-system coupling and BOLD variance unchanged. Directly parallels C034's flexible workspace reorganization (vs. M017's fixed DMN-gateway claim) while exposing a major GSR confound caveat.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M017",
+        "C034",
+        "M030",
+        "M029",
+        "M028",
+        "M005"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if a preregistered replication WITHOUT Global Signal Regression (GSR)—using concurrent pulse/respiratory RETROICOR, end-tidal CO2, HRV, and EEG/PSG vigilance staging—eliminates the FA (-0.58) vs. Fixation (-0.41) vs. NDA (-0.22) anti-correlation gradient, or shows identical shifts under non-meditative attentional-load matching.",
+      "id": "M031",
+      "key_evidence_metric": "3T fMRI (Siemens Allegra, TR=2,000 ms, TE=30 ms, 3x3x3 mm, 480 s runs) functional connectivity across 15 individually movie-defined ROIs (8 extrinsic: bilateral Vis, LO, V3+, SPL; 7 intrinsic/DMN: PCC, bilateral LP, r-SFG, mPFC, cPrec, dPrec); N=22 analyzed (24 recruited, 2 discarded for sleep); PMC3250078, PMID:22287947 (https://europepmc.org/article/PMC/PMC3250078). Note pub date: PubMed lists 2011 (Front Hum Neurosci 5:183), published online Jan 3, 2012. Artifact audit (EXPLICIT FULL TEXT): GSR WAS APPLIED (regressed mean cortical gray-matter time-series AND mean WM+subcortical time-series; authors note global-component variance did not differ across conditions, p>0.25, largest in NDA); NO pulse oximetry, NO breathing belt, NO end-tidal CO2, NO HRV regression; eye-tracker monitored open eyes visually (2 excluded for sleep, eye-position NOT recorded, NO EEG/PSG).",
+      "level": "effective_topology",
+      "paradigm": "Within-subject counterbalanced 3T fMRI paradigm in 24 experienced Tibetan Buddhist meditators (16M/8F, median age 50, range 32-62; 8-33 yr, ~4,000-37,000 h, mean 13,727 +/- 8,920 h; 2 discarded for sleep -> N=22 analyzed: 14 both FA+NDA, 4 FA-only, 4 NDA-only). Four scans: 480 s Fixation (mind-wandering), 480 s FA (steady focus on red fixation dot), 480 s NDA ('reflexive NDA, equally aware of inside and outside'), plus 608 s movie-clip localizer (independent ROI definition). Preprocessed with motion regression, 2-component GSR (GM + WM/subcortical), 0.006 Hz HPF, 8-s FWHM temporal smoothing; statistical tests via paired t-tests (Fisher-z) AND 1,000-perm Fourier phase-randomization tests.",
+      "round": 5,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Conceptualizes NDA as reducing subject-object duality, but only rudimentary post-run self-report ('whether they were able to meditate at all') was collected; no psychometric self/ego dissolution score, efference-copy, or body-boundary task was administered.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Grand-average and pairwise extrinsic (8 ROI) vs. intrinsic/DMN (7 ROI) BOLD functional correlation across Fixation, FA, and NDA (after 2-component GSR)",
+          "quantitative_value": "N=22 (14 both conditions). Grand-average extrinsic-intrinsic correlation: FA r = -0.58, Fixation r = -0.41, NDA r = -0.22 (Table 2 pairwise paired t-tests: all three contrasts p approx 0 / p < 0.001; phase-randomization: fix vs FA p < 0.005, fix vs NDA p approx 0, FA vs NDA p approx 0). Within-system pairwise correlations NOT significantly different across fixation vs FA/NDA (extrinsic p = 0.8414/0.3249 t-test, 0.6520/0.1243 rand; intrinsic p = 0.7429/0.2949 t-test, 0.5201/0.1673 rand; FA vs NDA intrinsic marginal rand p < 0.05). ROI SD variance unchanged across conditions (all p >= 0.2920); global-component variance p > 0.25 (largest in NDA).",
+          "rationale": "Directly demonstrates bidirectional volitional tuning of cross-system competition (anti-correlation) between extrinsic and DMN networks while preserving within-system coherence—supporting C034's dynamic network-coupling view over M017's fixed DMN-gateway locus—yet strictly capped at 2 because GSR forces baseline anti-correlation (cf. Murphy et al. 2009) and physiological/CO2/PSG controls were absent.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Zero-lag Pearson correlation between cortical ROI BOLD time-series (TR=2,000 ms, 8-s temporal FWHM smoothing)",
+          "quantitative_value": "15 cortical ROIs (8 extrinsic, 7 intrinsic); no directed/effective connectivity (Granger/DCM), no subcortical/thalamic ROIs, and no causal perturbation (TMS-EEG PCI).",
+          "rationale": "Slow, heavily temporally smoothed (4 TR = 8 s FWHM) undirected BOLD correlations cannot resolve millisecond recurrent loops or causal feedback directionality (scored 1, direct_measurement).",
+          "score": 1
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares three steady-state 480-s block conditions (participants entered meditation prior to scan start specifically to exclude transition dynamics).",
+          "score": null
+        }
+      },
+      "species_or_population": "Human adults (24 recruited, N=22 analyzed after 2 sleep exclusions; Tibetan Buddhist meditators, 4,000-37,000 h, mean 13,727 +/- 8,920 h; 14 completed both FA and NDA)",
+      "what_disappeared_or_appeared": "Relative to non-meditative fixation (r=-0.41), extrinsic-intrinsic (TPN-DMN) anti-correlation *intensified* during Focused Attention (r=-0.58) and *weakened* sharply during Non-Dual Awareness (r=-0.22; all p<0.005 randomization test), whereas within-system correlations, ROI BOLD variance (p>=0.2920), and regressed global-component variance (p>0.25) remained statistically unchanged."
+    },
+    {
+      "case_name": "Long-Term Meditators Self-Induced High-Amplitude Gamma (25-42 Hz) Oscillations, Phase-Synchrony & Gamma/Slow Ratio",
+      "citation": {
+        "authors": "Lutz A, Greischar LL, Rawlings NB, Ricard M, Davidson RJ",
+        "identifier": "10.1073/pnas.0407401101",
+        "source_db": "pubmed",
+        "title": "Long-term meditators self-induce high-amplitude gamma synchrony during mental practice.",
+        "year": 2004
+      },
+      "claim_about_unified_awareness": "Long-term Tibetan Buddhist practitioners (10,000-50,000 h) self-induce sustained high-amplitude 25-42 Hz gamma oscillations and frontoparietal phase-synchrony during compassion meditation, plus an elevated gamma (25-42 Hz) / slow (4-13 Hz) power ratio already at pre-meditation baseline that surges across most scalp electrodes during practice and persists post-meditation. Directly juxtaposed against C039 (Pal et al. 2020), which double-dissociates cortical gamma connectivity from wakefulness in sevoflurane-anesthetized rats—and flagged for severe cranial/facial EMG and microsaccade vulnerability pending audited full-text/paralysis controls.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "C039",
+        "M027",
+        "M003",
+        "M005",
+        "M024",
+        "M030",
+        "M031"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified as a neural consciousness/integration signature if neuromuscular-blockade (curare/rocuronium) or simultaneous cranial/neck EMG + high-rate eye-tracking/microsaccade regression abolishes the 25-42 Hz gamma elevation and frontoparietal synchrony difference, OR if gamma/slow ratio and gamma synchrony remain decoupled from causal TMS-EEG PCI and wakefulness (as demonstrated under sevoflurane in C039 Pal et al. 2020).",
+      "id": "M032",
+      "key_evidence_metric": "128-channel scalp EEG measuring sustained high-amplitude gamma-band (25-42 Hz) power, lateral frontoparietal phase-synchrony, and gamma (25-42 Hz) / slow (4-13 Hz) oscillatory power ratio in n=8 long-term Buddhist practitioners (Nyingmapa/Kagyupa; 10,000-50,000 h over 15-40 yr) vs. n=10 healthy student controls (1 wk training); PMID:15534199, green-OA PMC526201 (non-OA XML subset; exact z/t/F/p values, sampling rate, exact EMG/facial-muscle artifact rejection protocol, EOG/microsaccade controls, and micro-sleep/respiration monitoring not_reported_in_abstract). Note: van Lutterveld et al. 2024 (M027) explicitly excluded >20 Hz EEG due to muscle contamination citing Whitham et al. 2007 and Yuval-Greenberg et al. 2008.",
+      "level": "dynamical_regime",
+      "paradigm": "Between-group high-density (128-ch) EEG study comparing n=8 long-term Tibetan Buddhist practitioners (10,000-50,000 h over 15-40 yr) vs. n=10 age-disparate student controls given 1 week of meditation instruction, contrasting pre-meditation resting baseline, non-referential compassion/loving-kindness meditation, and post-meditation resting baseline.",
+      "round": 5,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Assesses sustained high-frequency EEG during non-referential compassion meditation without measuring efference copy, body boundaries, or psychometric self-dissolution scales.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Long-range scalp gamma (25-42 Hz) phase-synchrony over lateral frontoparietal electrodes and widespread gamma/slow (4-13 Hz) ratio elevation",
+          "quantitative_value": "n=8 practitioners vs. n=10 controls (128-ch EEG). Elevated baseline gamma/slow ratio (25-42 Hz / 4-13 Hz) over medial frontoparietal electrodes; sharp meditation-state increase over most scalp electrodes persisting post-meditation; higher sustained gamma amplitude and phase-synchrony over lateral frontoparietal electrodes. Exact z/t/F/p values and phase-synchrony indices: not_reported_in_abstract.",
+          "rationale": "Classic hypothesis linking long-range 25-42 Hz phase-synchrony to temporal integration across frontoparietal cortex—yet scored conservatively at 2 (inferred_from_paradigm) with low confidence due to (a) unverified cranial EMG & microsaccade contamination (non-OA PDF), (b) no volume-conduction-free causal probe (PCI), and (c) C039 (Pal et al. 2020) demonstrating gamma connectivity is neither necessary nor sufficient for wakefulness.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Sustained 25-42 Hz gamma-band phase-synchrony and power ratio (25-42 / 4-13 Hz)",
+          "quantitative_value": "Exact numeric amplitude, synchrony, and test-statistic values: not_reported_in_abstract (non-OA XML subset). No directed Granger/TE or causal TMS-EEG perturbation reported.",
+          "rationale": "Sustained frontoparietal gamma phase-synchrony is indirect and correlational, highly susceptible to high-frequency EMG/microsaccade confounds on scalp EEG, and lacks causal perturbational validation (scored 2, inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares pre-meditation baseline, meditation, and post-meditation baseline averages without quantifying criticality exponents, hysteresis, or continuous phase-transition slopes.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human adults (n=8 long-term Tibetan Buddhist practitioners, 10,000-50,000 h / 15-40 yr; n=10 student controls, 1 wk training)",
+      "what_disappeared_or_appeared": "Long-term practitioners exhibited elevated baseline gamma (25-42 Hz) / slow (4-13 Hz) power ratio over medial frontoparietal scalp sites before meditation; during compassion practice, high-amplitude 25-42 Hz oscillations, lateral frontoparietal phase-synchrony, and gamma/slow ratio rose sharply across most scalp electrodes and remained elevated above initial baseline post-meditation."
     }
   ]
 }
