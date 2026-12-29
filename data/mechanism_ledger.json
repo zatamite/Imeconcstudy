@@ -2281,6 +2281,358 @@
       },
       "species_or_population": "Human surgical patients with previously implanted PAG electrodes (N=33; n=16 stimulated, n=17 control)",
       "what_disappeared_or_appeared": "One hour of preoperative PAG electrical stimulation lowered the halothane (+60% N2O) MAC required to suppress surgical movement from 0.51±0.02% to 0.15±0.05% (p<0.001); subjective wakefulness vs. unconsciousness (CP50_LOC) was not measured."
+    },
+    {
+      "case_name": "Perinatal Emergence of Modality-Specific Noxious vs. Tactile Cortical Potentials (~35-37 wk GA)",
+      "citation": {
+        "authors": "Fabrizi L, Slater R, Worley A, Meek J, Boyd S, Olhede S, Fitzgerald M",
+        "identifier": "10.1016/j.cub.2011.08.010",
+        "source_db": "europepmc",
+        "title": "A shift in sensory processing that enables the developing human brain to discriminate touch from pain.",
+        "year": 2011
+      },
+      "claim_about_unified_awareness": "Cortical discrimination between noxious and innocuous somatosensory input emerges around 35-37 wk GA as a shift from nonspecific, spatially dispersed neuronal bursts (delta brushes) to localized, modality-specific evoked potentials—marking a prerequisite stage of central nociceptive processing distinct from earlier spinal withdrawal reflexes (C089), though not by itself establishing subjective suffering.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M002",
+        "M035",
+        "C080",
+        "C083",
+        "C089"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if the same localized 300-700 ms midline nociceptive-specific potential appears identically to non-noxious high-salience auditory/visual/vibrotactile stimuli (cf. C083 multimodal insula LFPs), persists unchanged during confirmed deep surgical anesthesia with loss of cortical responsiveness, or fails to decouple from spinal flexion-withdrawal reflexes below 35 wk GA.",
+      "id": "M040",
+      "key_evidence_metric": "Modified 10/20 scalp EEG (14 sites) PCA-defined tactile (50-300 ms) and nociceptive-specific (300-700 ms) potentials at independent midline site Cz vs. nonspecific delta brushes (0.5-1.5 Hz + 8-25 Hz) in 41 infants (60 EEG epochs: 30 preterm, 30 term; 28-45 wk GA; PMC3191265, PMID:21906948).",
+      "level": "dynamical_regime",
+      "paradigm": "Time-locked light heel tap (tactile) and clinically required heel lance (noxious) with noninvasive scalp EEG across preterm (28.43-36.86 wk GA) and term (37.71-45.28 wk GA) infants (46 recruited, 41 analyzed; 8/68 lance epochs excluded = 11.8% attrition: 3 missing event markers, 5 movement artifacts).",
+      "round": 7,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Passive clinical heel-lance/touch EEG does not assay self/world discrimination, efference copy, or subjective pain report; authors explicitly note that adult pain is a complex subjective experience and this transition marks only a first stage of central nociceptive discrimination.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Spatial topography and specificity across 14 scalp EEG electrodes (dispersed delta brushes vs. localized midline evoked potentials)",
+          "quantitative_value": "preterm: tactile PC1 7% (2/30), nociceptive PC2 33% (10/30), lance delta bursts 57% (17/30); term: tactile PC1 30% (9/30), nociceptive PC2 63% (19/30), lance delta bursts 13% (4/30); touch delta bursts 27% (8/30) vs 10% (3/30, p=0.048); lance delta bursts p<0.001; tactile/nociceptive PC z-tests p=0.01; arousal-state null: awake 41% (12/29) vs non-awake 35% (11/31), p=0.64",
+          "rationale": "Documents a developmental shift from diffuse, non-discriminative bursting to localized, modality-specific midline potentials rather than a global workspace broadcast; notably, potential occurrence is independent of infant arousal state (p=0.64).",
+          "score": 1
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Latency and PCA waveform of midline evoked potentials (tactile 50-300 ms, nociceptive-specific 300-700 ms) vs. endogenous delta brushes (0.5-1.5 Hz / 8-25 Hz, 1.5 s)",
+          "quantitative_value": "validated against independent prior term cohort (n=44): r=0.99 (tactile PC1), r=0.95 (nociceptive PC2); term latencies 31 ms shorter (tactile) and 40 ms shorter (nociceptive) than preterm; directed connectivity/PCI not measured",
+          "rationale": "Late 300-700 ms nociceptive-specific cortical potential implies spinothalamocortical engagement beyond a pure spinal reflex arc, but 14-channel scalp EEG without directed coupling or perturbation cannot isolate cortico-cortical recurrent feedback from feedforward afferent volleys; scored conservatively at 1.",
+          "score": 1
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Gestational-age crossover from nonspecific neuronal bursts to modality-specific evoked potentials (28-45 wk GA)",
+          "quantitative_value": "critical crossover at 35-36 wk GA (nociceptive) and 36-37 wk GA (tactile); difference not significant (p=0.96); underlying age curves rise/fall gradually across weeks rather than showing hysteresis or sharp discontinuous cliff",
+          "rationale": "Directly maps a two-regime developmental crossover (burst-dominated to evoked-potential-dominated) across a narrow ~35-37 wk GA window, though the population curves themselves transition gradually without measured hysteresis.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human preterm and term infants (46 recruited; 41 analyzed, 28-45 wk GA, 60 EEG epochs; 11.8% lance-epoch attrition)",
+      "what_disappeared_or_appeared": "Between 35 and 37 wk GA, diffuse stimulation-evoked nonspecific neuronal bursts (delta brushes) sharply declined (lance: 57% to 13%, p<0.001) while localized, modality-specific midline tactile (7% to 30%, p=0.01) and nociceptive-specific (33% to 63%, p=0.01) cortical potentials emerged—independent of behavioral arousal state (p=0.64)."
+    },
+    {
+      "case_name": "Longitudinal Perinatal Functional Connectome Maturation Across the Birth Transition (25-55 wk GA)",
+      "citation": {
+        "authors": "Ji L, Menu I, Majbri A, Bhatia T, Trentacosta CJ, Thomason ME",
+        "identifier": "10.1371/journal.pbio.3002909",
+        "source_db": "europepmc",
+        "title": "Trajectories of human brain functional connectome maturation across the birth transition.",
+        "year": 2024
+      },
+      "claim_about_unified_awareness": "Human birth coincides with a regionally selective nonlinear surge in functional connectivity—most notably subcortical/thalamic local efficiency (35-45 wk GA), superior frontal, occipital-cerebellar, and bilateral sensorimotor/temporal RSFC—while global efficiency climbs only gradually without a discrete inflection point, constraining claims of an abrupt perinatal 'ignition' switch.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M002",
+        "M040",
+        "C019",
+        "C032",
+        "C064"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if the birth-transition RSFC surge and subcortical local-efficiency sigmoid vanish after controlling for in-utero vs. ex-utero tSNR/coil-geometry differences, sleep-stage distributions, and birth-associated CMRO2/CBF vascular surges (e.g., via matched-acquisition longitudinal fNIRS/EEG-fMRI).",
+      "id": "M041",
+      "key_evidence_metric": "LongComBat-harmonized 195-parcel/8-network resting-state fMRI RSFC and graph Global/Local Efficiency (top 15% threshold) modeled via GAMMs across 184 QC-passed scans (126 fetal, GA=31.36+/-3.83 wk; 58 infant, GA=48.17+/-3.73 wk) from 140 unique subjects (9.4% scan attrition; PMC11575827, PMID:39561110).",
+      "level": "effective_topology",
+      "paradigm": "Perinatal longitudinal resting-state 3T fMRI spanning 25-55 wk post-conceptual GA (203 acquired: 140 fetal, 63 infant; 19/203 excluded for <105 frames, distortion, normalization, or motion = 9.4% attrition; 108 subjects 1 scan, 21 2 scans, 10 3 scans, 1 4 scans = 22.9% longitudinal repeat subset).",
+      "round": 7,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Passive resting-state perinatal fMRI does not assay sensorimotor efference copy, self-other discrimination, or body boundarying.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Graph-theoretic Global Efficiency (GE) and Local Efficiency (LE) across 195 gray-matter parcels (top 15% adjacency threshold, FDR p<0.05)",
+          "quantitative_value": "subcortical/thalamic network is the ONLY region showing significant sigmoid LE increase (peak 35-45 wk GA); GE rises gradually in SMA and anterior parietal regions with NO inflection point and decreases in bilateral inferior frontal and right temporal nodes; exact beta/p-values in S1 Table not reported in main text",
+          "rationale": "Directly quantifies emerging distributed integration (GE) and subcortical hub efficiency (LE) across birth, but shows gradual rather than abrupt unified global workspace formation.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "195x195 parcel-wise resting-state BOLD functional connectivity (LongComBat harmonized; RSFC-motion-distance correlation < +/-0.2)",
+          "quantitative_value": "184 final scans (126 fetal, 58 infant) from 140 unique subjects; nonlinear birth-transition surge in within-subcortical, within-superior-frontal, occipital-cerebellar, and cross-hemispheric bilateral sensorimotor/temporal RSFC; undirected Pearson r rather than directed feedback or PCI",
+          "rationale": "Captures whole-brain multi-network BOLD coupling across prenatal-to-neonatal transition with low 9.4% scan attrition, though slow undirected correlations cannot resolve fast directed recurrent loops or causal complexity.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "GAMM first-derivative maturation rates across 25-55 wk GA (1/5-wk intervals)",
+          "quantitative_value": "positive age-related RSFC shows reverse-U fetal peak (~30 wk GA) followed by sharp sigmoid surge at birth; subcortical LE peaks sigmoidally 35-45 wk GA; GE increases linearly with no inflection point; superior frontal RSFC decreases within fetal or infant periods separately yet jumps sharply across birth",
+          "rationale": "Directly separates nonlinear sigmoid birth-transition reorganization (RSFC, subcortical LE) from smooth linear scaling (GE), while authors explicitly flag in-utero/ex-utero tSNR and birth CMRO2/CBF vascular confounds.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human fetuses and neonates (140 unique subjects; 184 QC-passed scans of 203 acquired: 126 fetal 31.36+/-3.83 wk GA, 58 infant 48.17+/-3.73 wk GA; 32/140 with >=2 scans; 9.4% scan attrition)",
+      "what_disappeared_or_appeared": "Across birth, subcortical/thalamic local efficiency (35-45 wk GA) and RSFC within subcortical, superior frontal, occipital-cerebellar, and bilateral sensorimotor/temporal networks surged sigmoidally (note: superior frontal RSFC actually declined within fetal and infant subsets separately), while global efficiency climbed linearly with no inflection point and negative age-related RSFC decreased prenatally before stabilizing."
+    },
+    {
+      "case_name": "Preverbal Infant Behavioral & Neural Action/Error Monitoring (ERN & Decision Confidence)",
+      "citation": {
+        "authors": "Goupil L, Kouider S",
+        "identifier": "10.1016/j.cub.2016.09.004",
+        "source_db": "europepmc",
+        "title": "Behavioral and Neural Indices of Metacognitive Sensitivity in Preverbal Infants.",
+        "year": 2016
+      },
+      "claim_about_unified_awareness": "Preverbal 12- and 18-month-old infants internally monitor their own decision accuracy and errors without external feedback—using confidence to regulate subsequent actions and generating a fronto-central ERN selectively after errors on supraliminal (visible) rather than subliminal (invisible) stimuli, avoiding the C018 babybot contingency artifact and C031 unconscious CFS looming confound.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M001",
+        "M008",
+        "M009",
+        "M021",
+        "C018",
+        "C031",
+        "C043"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if the infant fronto-central ERN (~350-400 ms) and post-decision persistence ROC > 0.5 are replicated by a non-metacognitive first-order memory-strength/evidence-accumulator model without second-order comparison, or emerge equivalently for errors made on confirmed subliminal (50-150 ms) trials or passive externally generated errors.",
+      "id": "M042",
+      "key_evidence_metric": "Type-2 ROC of post-decision persistence (Exps 1-3, N=106 behavioral) and response-locked fronto-central EEG error-related negativity (ERN, ~350-400 ms post-saccade) during masked-face detection in 12-mo-olds (n=44 EEG; 20.0% EEG attrition; PMC5130696, PMID:27773566).",
+      "level": "dynamical_regime",
+      "paradigm": "Three nonverbal experiments: Exp 1 hidden-toy variable-delay (3-12 s) persistence (n=29, 18 mo); Exp 2 sealed/unsealed box strategic help-seeking vs. mind-changing (n=22, 18 mo); Exp 3 masked-face (50-300 ms) eye-tracking + response-locked EEG (n=55 behavioral, n=44 EEG, 12 mo).",
+      "round": 7,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Feedback-free internal monitoring of own decisions (bias-free type-2 ROC persistence; strategic confirm vs. revise; self-error-locked ERN)",
+          "quantitative_value": "Exp 1 (n=29): PT correct>incorrect t(28)=2.1 p<0.05, type-2 ROC>0.5 t(28)=2.09 p<0.03, delay x accuracy chi2=8.97 p<0.03 (3-s chi2=10 p<0.01); Exp 2 (n=22): ROC>0.5 t(21)=2.26 p<0.04, delay x accuracy chi2=11.25 p<0.001 (3-s chi2=13.61 p<0.001); Exp 3 (n=44 EEG): ERN incorrect>correct visible t(43)=2.61 p<0.02, invisible t<1",
+          "rationale": "Directly measures active internal monitoring and adaptive gating of one's own choice/error state without external feedback or explicit verbal report, avoiding C018 babybot contingency artifacts; scored 2 (active sensorimotor/action-monitoring gating, not persistent narrative self-model).",
+          "score": 2
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Selective coupling of perceptual visibility (200-300 ms vs 50-150 ms) to both second-order persistence and fronto-central ERN",
+          "quantitative_value": "Exp 3 (n=55 behavioral, n=44 EEG): visible (200-300 ms) accuracy t(54)=6.57 p<0.001, invisible (50-150 ms) t<1; PT x visibility F(1,54)=4.63 p<0.04 (visible t(54)=2.93 p<0.005, invisible t<1); ERN interaction F(1,43)=4.7 p<0.05; posterior error positivity (Pe) NOT observed (saccade artifact or developmental lag)",
+          "rationale": "Demonstrates shared gating between above-threshold perception, error monitoring, and behavioral persistence, but absence of Pe and lack of direct ERN-to-PT correlation keep it below score 3 (unified explicit workspace).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Latency and fronto-central distribution of response-locked ERN following own saccadic error",
+          "quantitative_value": "infant ERN peaks ~350-400 ms post-saccade offset vs. ~100 ms adult reference (4x slower, likely weak frontal myelination); no Pe detected; directed connectivity/PCI not measured",
+          "rationale": "Internal error monitoring comparing intended vs. executed response requires multi-layer frontal/ACC feedback loops, though scalp ERN latency alone does not directly measure effective connectivity or PCI.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Threshold gating across masked-face duration bins (visible 200-300 ms vs invisible 50-150 ms) and delay-dependent chance boundary (3 s vs 6-12 s)",
+          "quantitative_value": "accuracy above chance strictly at 200-300 ms (all p<0.05) and chance at 50-150 ms (all p>0.2); short PTs drop to chance (intercept -0.14+/-0.13, p>0.2), distinguishing confidence from error detection; binned rather than continuous phase-transition fit",
+          "rationale": "Reveals sharp functional on/off gating of confidence-accuracy coupling and ERN across visibility and above-chance memory thresholds, though data are collapsed into binary visible/invisible bins rather than critical-slowing curves.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human preverbal infants (18-mo-olds Exp 1 n=29, Exp 2 n=22; 12-mo-olds Exp 3 n=55 behavioral / n=44 EEG, 20.0% EEG attrition)",
+      "what_disappeared_or_appeared": "When masked faces crossed from invisible (50-150 ms, chance accuracy) to visible (200-300 ms, above chance), both adaptive post-decision persistence (p<0.005) and a delayed (~350-400 ms) fronto-central ERN after incorrect saccades (p<0.02) appeared; below threshold (or at chance-level 6-12 s delays in Exps 1-2), confidence-accuracy coupling and ERN disappeared, and no adult-like Pe was detected."
+    },
+    {
+      "case_name": "Mammalian Parabrachial Nucleus (PBN) Causal Arousal-Recovery Relay From General Anesthesia",
+      "citation": {
+        "authors": "Luo T, Yu S, Cai S, Zhang Y, Jiao Y, Yu T, Yu W",
+        "identifier": "10.3389/fnmol.2018.00420",
+        "source_db": "europepmc",
+        "title": "Parabrachial Neurons Promote Behavior and Electroencephalographic Arousal From General Anesthesia.",
+        "year": 2018
+      },
+      "claim_about_unified_awareness": "Dorsolateral pontine PBN neurons—anatomically bridging C069 human coma lesions and M038 human PBN/KF DBS—are suppressed during anesthesia, surge at emergence, and causally accelerate behavioral and EEG recovery (recruiting PFC, BF, LH, TH, and SuM) without altering anesthesia induction time or surgical-plane EEG, establishing a state-asymmetric brainstem arousal relay rather than a direct proof of subjective awareness.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M010",
+        "M025",
+        "M038",
+        "C015",
+        "C016",
+        "C050",
+        "C069",
+        "C087",
+        "C089"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if selective PBN activation drives full behavioral righting and wake-like δ-suppression/β-elevation even when BF, LH, and cortical targets are silenced, OR if cell-type-specific silencing of PBN leaves emergence time from propofol/isoflurane unchanged while matching respiration, cardiac rate, and body temperature.",
+      "id": "M043",
+      "key_evidence_metric": "In vivo GCaMP fiber photometry (n=10), bilateral AAV-hSyn-hM3Dq DREADDs LORR/RORR assays (n=32), frontal cortical EEG multitaper spectra (n=12), and downstream c-Fos mapping (n=6) under propofol and isoflurane in adult male Sprague-Dawley rats (N=42; PMC6288364, PMID:30564094).",
+      "level": "effective_topology",
+      "paradigm": "Chemogenetic (DREADDs/CNO 5 mg/kg) activation of PBN with EGFP+CNO controls, paired with calcium fiber photometry, righting-reflex induction/emergence timing (LORR/RORR), frontal EEG (1-60 Hz), and c-Fos histology across propofol (11 mg/kg bolus + 48 mg/kg/h) and 1.4% isoflurane. Note companion lPBN pain-escape vs. aversive-memory divergence: Chiang et al. 2020 Neuron (10.1016/j.neuron.2020.03.014, PMID:32289251) and Campos et al. 2018 Nature (10.1038/nature25511, PMID:29562230).",
+      "round": 7,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Assays righting reflex (LORR/RORR), cortical EEG band power, and c-Fos; does not measure self-model, efference copy, or subjective pain/valence (note acute propofol-injection Ca2+ spike p=0.0016 likely reflects nociceptive input, bridging Chiang 2020 lPBN VMH/lPAG vs BNST/CEA pathways).",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Downstream multi-hub c-Fos activation and frontal cortical EEG band-power shift after PBN DREADDs activation",
+          "quantitative_value": "c-Fos (n=6): PFC p=0.0146, BF p=0.0004, LH p=0.0015, TH p<0.0001, SuM p=0.0066; recovery 5-min EEG (n=6 each): propofol F4,50=10.38 p<0.0001 (reduced delta 1-4 Hz, increased beta 12-25 Hz), isoflurane reduced delta p=0.0401; anesthesia-period EEG UNCHANGED (propofol F4,50=0.1241 p=0.9731; isoflurane F4,50=0.4886 p=0.7441)",
+          "rationale": "Causally recruits a distributed ascending arousal network (PFC/BF/LH/TH/SuM) and shifts cortical EEG specifically during emergence, yet fails to break through deep anesthesia EEG—indicating a state-gated arousal relay rather than a sufficient unified workspace.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Real-time PBN GCaMP calcium photometry and frontal EEG power across anesthesia/emergence",
+          "quantitative_value": "RORR 0-20 s Ca2+ surge: propofol 15.31+/-1.935% (decaying to 8.01+/-2.081% at 80-100 s, p=0.0064), isoflurane 19.26+/-3.1% (vs 80-100 s, p=0.0002); no drop during first 20 s post-propofol (p=0.5705); directed feedback/PCI not measured",
+          "rationale": "Measures ascending PBN population activity paired with frontal EEG and c-Fos rather than directional corticothalamic feedback or perturbational complexity; inferred coupling across brainstem-forebrain-cortex hubs scored 2.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Asymmetric LORR (induction) vs. RORR (emergence) timing under bilateral PBN DREADDs activation (n=8/group)",
+          "quantitative_value": "LORR unchanged: propofol F1,28=0.4214 p=0.6659, isoflurane F1,28=1.8520 p=0.1844; RORR shortened: propofol 818.6+/-45.51 s vs 1151+/-62.21 s (hM3Dq-saline, p=0.0066) and 1104+/-71.41 s (ctrl-CNO, p=0.0103); isoflurane 125.5+/-21.85 s vs 260.4+/-26.28 s (p=0.0263) and 306.8+/-37.96 s (p=0.0016)",
+          "rationale": "Directly demonstrates causal induction-vs-emergence asymmetry (hysteresis-like state dependence): PBN drives faster exit from anesthesia without resisting entry. Caveats: non-selective hSyn expression, respiratory/cardiac/thermal confounds, and RORR reflex != subjective awareness.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Adult male Sprague-Dawley rats (N=42: n=10 photometry, n=32 DREADDs, n=12 EEG subset, n=6 c-Fos)",
+      "what_disappeared_or_appeared": "During anesthesia maintenance, PBN GCaMP Ca2+ dropped and DREADDs activation produced zero change in EEG or LORR induction time; immediately upon anesthetic cessation, PBN Ca2+ surged (15-19% dF/F0) and PBN DREADDs cut RORR time by ~29% (propofol) and ~52% (isoflurane) while reducing delta power, elevating beta power (propofol), and activating PFC, BF, LH, TH, and SuM."
+    },
+    {
+      "case_name": "Octopus Central-Brain Electrophysiology: Wake-Like Active Sleep & Quiet-Sleep Spindles in sFL/VL",
+      "citation": {
+        "authors": "Pophale A, Shimizu K, Mano T, Iglesias TL, Martin K, Hiroi M, Asada K, Andaluz PG, Van Dinh TT, Meshulam L, Reiter S",
+        "identifier": "10.1038/s41586-023-06203-4",
+        "source_db": "europepmc",
+        "title": "Wake-like skin patterning and neural activity during octopus sleep.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "Moving beyond M007's static vertical-lobe EM connectome, in vivo Neuropixels recordings in an invertebrate 550 Myr diverged from vertebrates reveal convergent two-stage sleep dynamics—wake-like wideband/high-frequency LFP and ~60-D skin-pattern replay in sFL/VL during active sleep alongside localized 12-18 Hz spindle-like bursts during quiet sleep, yet WITHOUT vertebrate-style global slow-wave entrainment.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M007",
+        "C010",
+        "C053",
+        "C058"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if the wake-like LFP correlation (R=0.95) and 12-18 Hz QS spindles vanish under non-ethanol surgical/temperature controls, reflect purely local motor-output/breathing movement artifacts, or fail to support offline memory/pattern-control function upon reversible sFL/VL silencing.",
+      "id": "M044",
+      "key_evidence_metric": "High-density Neuropixels v1.0 LFP (n=9 probes/animals, 3D CUBIC light-sheet registered to supra-oesophageal atlas), arousal thresholds (n=5), sleep-deprivation homeostasis (n=6), and 8K VGG-19 skin-pattern dimensionality (n=3; PMC10322707, PMID:37380770).",
+      "level": "dynamical_regime",
+      "paradigm": "Multi-region central-brain Neuropixels recordings during wakefulness, quiet sleep (QS), and active sleep (AS) in adult Octopus laqueus (1,743 h behavioral video; 2% ethanol surgery + 2-4 cm arm shortening >3 days prior). Companion corvid NCL studies noted for comparison: Hahn et al. 2021 eLife (10.7554/eLife.72783, PMID:34859781) and Kersten et al. 2024 eNeuro (10.1523/ENEURO.0098-24.2024, PMID:38684368); untethered VL logger: Gutnick et al. 2023 Curr Biol (10.1016/j.cub.2023.02.006, PMID:36827988).",
+      "round": 7,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Records spontaneous sleep/wake LFPs, mechanical arousal thresholds, homeostasis, and skin patterns; does not assay efference copy, self-recognition, or agency/self-model (cf. peripheral arm self-recognition in C053).",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Multi-lobe Neuropixels LFP state profiles across 7 supra-oesophageal regions and high-D chromatophore output",
+          "quantitative_value": "electrodes/animals: VL 583/8, sFL 477/3, iFL 85/3, Buc 81/2, Subr 84/3, dBL 239/3, Subv 395/6; NO global low-frequency slow-wave entrainment in QS; AS skin patterns span 59.6+/-0.3 dimensions (58+/-6% variance at 60 dims, 285,986 images, n=3, silhouette 0.0497+/-1.8e-4), inter-trajectory distance ~6x intra-trajectory",
+          "rationale": "Demonstrates coordinated multi-lobe state transitions driving a ~60-D behavioral readout alongside pronounced regional specialization (sFL/VL active in AS, Subfr/Buc higher in wake, no global QS slow waves)—score 2 (partial/regional coupling, not confirmed unified workspace).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "In vivo central-brain LFP spectral correlation (wake vs. AS) and localized QS 12-18 Hz spindle-like bursts",
+          "quantitative_value": "AS vs wake LFP strength Pearson R=0.74 (0.1-10 Hz) and R=0.95 (20-150 Hz); sFL shows ~30 Hz activity, VL up to ~700 uV low-freq waveforms; QS colour flashes (7.1+/-0.3 s) wake-like R=0.94 (low) / R=0.99 (high); QS 12-18 Hz bursts (<=1 s) selectively in sFL & anterior VL/Subv (only 2,066/18,058 = 11% within 10 s of colour flashes, n=3)",
+          "rationale": "Directly reveals rich, state-specific oscillatory dynamics inside the coupled sFL-VL-Subv complex, moving past M007's static anatomy; however, LFP amplitude correlations do not establish directional feedback or perturbational PCI (score 2).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Rhythmic, homeostatically regulated QS-AS switching, arousal threshold, and temperature scaling",
+          "quantitative_value": "24 h at 22 C: 10+/-3.5 AS bouts (75+/-28 s), 12+/-3 QS bouts (50.5+/-16.43 min, n=3); weak 6 dbV moves awake not QS/AS, 40/86 dbV reverse both (n=5); 2-day deprivation rebound P=0.0065 (night 1), P=0.0216 (night 2, n=6); AS interruption shortens next QS ~22 min (P=3.0e-6, n=22/27 bouts, 3 animals); +1 C shortens inter-bout interval ~5 min (R2=0.55, F=291, P=2.33e-43, n=243 bouts, 10 animals)",
+          "rationale": "Documents clean, metastable, homeostatically regulated two-stage switching with raised arousal thresholds—alongside strong poikilothermic temperature sensitivity critical to cross-species comparisons.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Adult Octopus laqueus (1,743 h video n=9; arousal n=5; homeostasis n=6; Neuropixels n=9 probes, smaller lobes n=2-3; skin patterns n=3)",
+      "what_disappeared_or_appeared": "During quiet sleep, central LFP quieted without global slow waves while sFL and anterior VL/Subv emitted localized 12-18 Hz spindle-like bursts; roughly hourly (temperature-dependent), ~75-s active sleep bouts switched on wake-like LFP activity (R=0.95 high-freq) and diverse ~60-D waking-like skin-pattern trajectories despite elevated arousal thresholds."
+    },
+    {
+      "case_name": "Drosophila Cross-Modal Sucrose-vs-Electroshock Motivational Trade-Off & NPF Sensory Dissociation",
+      "citation": {
+        "authors": "Mishra P, Yang SE, Montgomery AB, Reed AR, Rodan AR, Rothenfluh A",
+        "identifier": "10.1186/s12915-021-00969-7",
+        "source_db": "europepmc",
+        "title": "The fly liquid-food electroshock assay (FLEA) suggests opposite roles for neuropeptide F in avoidance of bitterness and shock.",
+        "year": 2021
+      },
+      "claim_about_unified_awareness": "Drosophila flexibly trades off non-discounted noxious electroshock against external sucrose incentive and internal starvation drive via comparative two-choice evaluation—yet genetic silencing of NPF (mammalian NPY ortholog) reveals a critical sensory-processing confound, demonstrating that apparent 'motivational' trade-off shifts can reflect altered peripheral/early nociceptive encoding rather than higher-order affective pain.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M006",
+        "C011",
+        "C058",
+        "C072"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified as a non-reflexive integrative trade-off if single-well current avoidance alone (without comparative evaluation of both wells) explains the proboscis-event-duration shift on the constant well, OR if starvation-induced shock overcoming disappears once proboscis-vs-leg contact frequency is controlled.",
+      "id": "M045",
+      "key_evidence_metric": "Two-choice fly liquid-food electroshock assay (FLEA) Interaction Time Preference Index, proboscis-event (PE) duration, fluorescent dye ingestion, and 3 genetic NPF manipulations (NPF>Kir2.1, NPF>shits, NPFRc01896) across two wild-type strains (w* Berlin, Canton-S; PMC7888162, PMID:33593351).",
+      "level": "effective_topology",
+      "paradigm": "Adjustable-resistor (1-33 MOhm) two-choice sucrose-vs-electroshock behavioral assay with 6 vs. 18 h food deprivation, bitter denatonium/caffeine control, and thermogenetic/silencing/mutant NPF perturbations (10 males/arena, blinded genotypes). Note companion whole-brain Drosophila isoflurane/sleep & complex-I studies for Blind-Spot Hunter: Troup et al. 2023 J Neurosci (10.1523/JNEUROSCI.1657-22.2023, PMID:36868857) and Olufs et al. 2020 Anesthesiology (10.1097/ALN.0000000000003486, PMID:32773682).",
+      "round": 7,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Internal metabolic-state (6 vs 18 h deprivation) modulation of noxious-shock vs. reward trade-off without peripheral shock discounting",
+          "quantitative_value": "bitterness (1 uM denatonium) IS discounted by starvation (proboscis p=0.0013/0.039, leg p=0.031); electroshock current is NOT discounted at equal sucrose (10 vs 33 MOhm: proboscis p=0.73, leg p=0.06, n=14-21 arenas; 4.7 vs 20 MOhm: total p=0.88, proboscis p=0.50, leg p=0.42, n=27-30); 18 h deprivation flips 4.7-MOhm/100-mM vs 20-MOhm/10-mM preference (w* Berlin p=0.0005, n=26-28; Canton-S 15-min p=0.0476, 120-min p=0.0283, n=19-20)",
+          "rationale": "Directly demonstrates homeostatic/internal-state tagging interacting with noxious avoidance (beyond simple peripheral sensory gain-control), while NPF silencing exposes a sensory-processing role rather than self-modeling or felt suffering; scored strictly 1.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Comparative two-choice modulation of proboscis event (PE) duration across competing wells",
+          "quantitative_value": "4x sucrose offsets 10-MOhm aversion (w* Berlin p=0.0009, n=11-12; Canton-S 15-min p=0.0094, 2-h p=0.0077, n=7-8); raising well-1 sucrose paired with high current significantly shortens PE duration on constant low-current well-2 (interaction p<0.001, regression p<0.001)",
+          "rationale": "Shows cross-modal comparison between external incentive, internal starvation state, and aversive current—consistent with shared decision-variable integration, though neural circuits (e.g., MB/FSB) are not directly recorded; scored conservatively at 1.",
+          "score": 1
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Genetic NPF circuit perturbation dissociating bitter vs. electroshock avoidance",
+          "quantitative_value": "NPF>Kir2.1 reduces shock avoidance (high-current/high-sucrose p=0.017, n=18; equal sucrose p=0.006, n=13-14); NPF>shits increases caffeine avoidance (p<0.0001) yet REDUCES shock avoidance (p<0.003, n=9-11) and lengthens 10-MOhm PE duration (p=0.0012 vs 33-MOhm ns p=0.14); NPFRc01896 lengthens 10-MOhm PE (p=0.007 vs 33-MOhm ns p=0.20)",
+          "rationale": "No neural recordings or connectivity measurements are collected; behavioral comparative evaluation plus NPF perturbation only loosely constrain local closed-loop state gating (score 1, inferred_from_paradigm).",
+          "score": 1
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Dose-response curves of food intake, interaction time, and preference across resistor values (1-33 MOhm) and sucrose concentrations",
+          "quantitative_value": "graded monotonic decline in dye ingestion (Kruskal-Wallis p<0.0001), interaction time (p<0.0001), and preference (p<0.0001) with increasing current; smooth 4x sucrose offset (PI=0); no sharp cliff or hysteresis observed",
+          "rationale": "Demonstrates smooth graded scaling across current and sucrose parameters with no critical discontinuity or hysteresis.",
+          "score": 1
+        }
+      },
+      "species_or_population": "Adult male Drosophila melanogaster (w* Berlin and w+ Canton-S; 10 males/arena, n=7-30 arenas per experiment)",
+      "what_disappeared_or_appeared": "Increasing sucrose (4x) or starvation (6 to 18 h) flipped fly preference onto the high-current well without discounting peripheral shock sensitivity (unlike bitterness), and altered PE duration on the unmanipulated competing well; conversely, three distinct NPF disruptions abolished normal electroshock avoidance while increasing bitter caffeine avoidance."
     }
   ]
 }

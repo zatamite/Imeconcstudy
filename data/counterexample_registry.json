@@ -2461,6 +2461,432 @@
       ],
       "threat_level": "methodological_artifact",
       "what_it_breaks": "Systematic review and meta-analysis of the isolated forearm technique (IFT)—the gold-standard probe of connected consciousness during general anesthesia—across 22 adult studies (N=1,131; PubMed PMID:29935574): 393 of 1,131 patients (34.8%) executed positive IFT command-following responses during intended general anesthesia (19.7% [95% CI 17.5-22.1%] during induction; 31.2% [95% CI 27.8-34.8%] during maintenance; 16 of 34 regimens inadequate). Inhalational (0.51 [0.38-0.65]) and IV (0.52 [0.26-0.77]) overall rates were comparable, and processed-EEG brain-monitor guidance failed to abolish responses (maintenance ABM-guided 0.57 [0.34-0.77] vs. non-ABM 0.19 [0.09-0.37]). Paralleling C024 (Bodien 2024 in DoC), this proves that neither surgical immobility/MAC (M039) nor overt unresponsiveness lacking covert command-following (M036) establishes unconsciousness—exposing an acute reportability blind spot across ALL 7 Round 6 entries."
+    },
+    {
+      "citation": {
+        "authors": "Slater R, Cornelissen L, Fabrizi L, Patten D, Yoxen J, Worley A, Boyd S, Meek J, Fitzgerald M",
+        "identifier": "10.1016/S0140-6736(10)61303-7",
+        "source_db": "pubmed",
+        "title": "Oral sucrose as an analgesic drug for procedural pain in newborn infants: a randomised controlled trial.",
+        "year": 2010
+      },
+      "counterexample_name": "Neonatal Oral Sucrose Double-Blind RCT Dissociates Observational Pain Relief From Nociceptive-Specific EEG and Spinal Reflexes",
+      "domain": "developmental",
+      "id": "C091",
+      "recommended_revision": "Explicitly restrict M040's claim to 'emergence of PCA-defined spinothalamocortical nociceptive throughput correlated with spinal reflex gain' and cite Slater 2010 (Lancet) + Hartley 2015 (Sci Rep) to warn against conflating this waveform with subjective pain or behavioral analgesia.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Reaffirms M040's null on Boundary Maintenance: neither clinical facial/PIPP scores nor the PCA EEG potential cleanly tracks subjective suffering or felt pain relief.",
+        "global_integration_bottleneck": "Exposes fragmentation across output channels: cortical EEG potential and spinal reflex co-vary (Hartley 2015 r=0.53) yet decouple from facial grimacing and PIPP scores under oral sucrose—inconsistent with a single shared unified workspace governing infant pain.",
+        "recurrence_feedback_density": "Leaves M040's inferred_from_paradigm score of 1 intact as a nociceptive afferent marker, but proves that this PCA waveform stays completely flat (p=0.46) even when behavioral distress plunges (p=0.02; facial p<0.0001), decoupling afferent cortical potentials from higher-order analgesic/affective modulation.",
+        "transition_signature": "Does not refute the 35-37 wk GA waveform crossover directly, but demonstrates that crossing into 'present nociceptive-specific EEG' fails to predict behavioral/clinical distress thresholds in term newborns."
+      },
+      "target_claim": "M040 (Fabrizi et al. 2011): Localized midline nociceptive-specific cortical evoked potentials (300-700 ms) at ~35-37 wk GA represent a discrete, clinically meaningful marker of central nociceptive discrimination separating noxious from tactile processing.",
+      "target_mechanism_ids": [
+        "M040"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Double-blind RCT in 59 newborns (29 sucrose vs. 30 sterile water; 20 vs. 24 in primary EEG PCA outcome; PMID:20817247) authored by M040's own lab directly exposes a sharp three-way dissociation in neonatal pain readouts. Oral 24% sucrose significantly reduced clinical observational pain scores (PIPP: mean 5.8, 95% CI 3.7-7.8 vs. 8.5, 95% CI 7.3-9.8; p=0.02) and abolished facial-expression change in 35% (7/20) vs. 0% (0/24) of infants (p<0.0001)—yet produced ZERO reduction in the exact PCA-defined nociceptive-specific cortical EEG potential used in M040 (sucrose mean 0.10, 95% CI 0.04-0.16 vs. water 0.08, 95% CI 0.04-0.12; p=0.46) and ZERO change in biceps femoris spinal nociceptive reflex withdrawal. Companion study Hartley et al. (2015, Sci Rep, 10.1038/srep12519, PMID:26228435, n=30 term infants) further showed nociceptive-specific EEG and spinal reflex withdrawal strongly correlate (r=0.53, p=0.001) and fire at intensities that produce NO clinical pain-score change (p=0.55). Together, either the midline EEG potential tracks low-level nociceptive/reflexive throughput uncoupled from affective relief, or behavioral facial/PIPP scores are deeply non-specific."
+    },
+    {
+      "citation": {
+        "authors": "Slater R, Cantarella A, Gallella S, Worley A, Boyd S, Meek J, Fitzgerald M",
+        "identifier": "PMID:16597720",
+        "source_db": "pubmed",
+        "title": "Cortical pain responses in human infants.",
+        "year": 2006
+      },
+      "counterexample_name": "Somatosensory Cortical Hemodynamic Discrimination Appears at 25 Weeks PMA and Strongly Depends on Arousal State (NIRS)",
+      "domain": "developmental",
+      "id": "C092",
+      "recommended_revision": "Drop any claim that cortical touch-vs-pain discrimination first appears at 35-37 wk GA. Narrow M040 strictly to 'maturation of scalp-measurable midline EEG evoked-potential waveform morphology from delta-brush dominance,' and reconcile the 10-week EEG-vs-NIRS onset gap and opposite arousal-state findings.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not directly assayed (N/A), though clear awake > sleeping modulation (6.63 uM) flags arousal state as a major confound missing from M040's scalp EEG null.",
+        "global_integration_bottleneck": "Refutes using Cz 14-channel EEG burst-to-potential shift as a necessary threshold for modality-specific cortical routing; NIRS detects modality specificity at 25 wk PMA while Verriotis 2016 shows 36% single-trial NIRS/EEG non-co-occurrence.",
+        "recurrence_feedback_density": "Demonstrates modality-specific contralateral somatosensory cortical engagement 10-12 weeks before M040's EEG crossover, decoupling NIRS hemodynamic activation from the 300-700 ms midline scalp EEG potential.",
+        "transition_signature": "FATAL to M040's claim that 35-37 wk GA marks the developmental transition boundary where the brain first discriminates touch from pain: cortical hemodynamic discrimination scales continuously from 25 to 38 wk PMA (+0.698 uM/wk) rather than snapping on at 35-37 wk GA."
+      },
+      "target_claim": "M040 (Fabrizi et al. 2011): Modality-specific cortical discrimination between noxious and innocuous stimuli emerges around 35-37 wk GA and occurs independently of infant arousal state (awake 41% vs. non-awake 35%, p=0.64).",
+      "target_mechanism_ids": [
+        "M040"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Direct contradiction of BOTH M040's ~35-37 wk GA onset window and its arousal-independence null by the same UCL group (PMID:16597720, DOI not_returned_by_pubmed). Using real-time near-infrared spectroscopy (NIRS) over contralateral somatosensory cortex in 18 infants aged 25-45 wk PMA, noxious heel lance elicited clear, modality-specific cortical [HbT] surges FROM 25 WEEKS PMA (mean Delta[HbT]=7.74 uM, SE 1.10)—10 to 12 weeks earlier than M040's EEG crossover—with NO cortical response to non-noxious heel stimulation even when accompanied by reflex foot withdrawal. Moreover, contrary to M040's p=0.64 arousal null, cortical hemodynamic responses were significantly LARGER in awake than sleeping infants (mean diff=6.63 uM, 95% CI 2.35-10.91 uM; mean age 35.2 wk) and matured continuously with age (amplitude slope +0.698 uM/wk, 95% CI 0.132-1.265; latency -0.9861 uM/wk [as reported in abstract units], 95% CI -1.5361 to -0.4361). Furthermore, simultaneous NIRS+EEG recordings in 30 newborns (Verriotis et al. 2016, eNeuro, 10.1523/ENEURO.0026-16.2016, PMID:27200413) revealed that hemodynamic and electrophysiological nociceptive responses fail to co-occur on 36% of single noxious trials (co-occurring on only 64%), proving that M040's 35-37 wk GA EEG shift is a measurement-modality maturation curve rather than the true onset of cortical touch-vs-pain discrimination."
+    },
+    {
+      "citation": {
+        "authors": "Mouraux A, Iannetti GD",
+        "identifier": "10.1152/jn.91181.2008",
+        "source_db": "pubmed",
+        "title": "Nociceptive laser-evoked brain potentials do not reflect nociceptive-specific neural activity.",
+        "year": 2009
+      },
+      "counterexample_name": "Adult Nociceptive Vertex/Midline EEG Potentials Are Fully Explained by Multimodal Saliency and Arousal (124-Ch pICA)",
+      "domain": "pharmacological_clinical",
+      "id": "C093",
+      "recommended_revision": "Reclassify M040's post-35-wk GA potential as a 'putative heel-lance-evoked midline potential lacking multimodal salience controls' (not confirmed nociceptive-specific) until tested directly against matched-salience auditory, visual, and strong vibrotactile stimuli in preterm/term infants.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in M040; high-salience threat detection can trigger multimodal orienting potentials without implying subjective pain experience.",
+        "global_integration_bottleneck": "Exposes M040's score of 1 on modality-specific midline integration as confounded by absent non-somatosensory control stimuli; a bright flash or loud clap matches late vertex potentials in adults (Mouraux & Iannetti 2009).",
+        "recurrence_feedback_density": "Decouples late midline cortical EEG amplitude from nociceptive-specific feedback: the exact latency/topography class cited in M040 is reducible to stimulus-triggered multimodal orienting/arousal plus generic somatosensory afference.",
+        "transition_signature": "Does not refute the developmental burst-to-evoked-potential crossover itself, but challenges whether the post-35-wk GA potential marks 'pain discrimination' rather than maturation of modality-general saliency/orienting EEG responses."
+      },
+      "target_claim": "M040 (Fabrizi et al. 2011): Midline 300-700 ms EEG potentials evoked by heel lance represent a 'nociceptive-specific' cortical signature indexing a central stage of pain processing.",
+      "target_mechanism_ids": [
+        "M040"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Direct electrophysiological proxy attack extending C083 (insula LFPs) to scalp EEG midline potentials—the exact adult analog of M040's Cz evoked potential. Applying probabilistic independent component analysis (pICA) to 124-channel EEG elicited by randomly interleaved nociceptive laser, non-nociceptive somatosensory, auditory, and visual stimuli (PMID:19339457), Mouraux & Iannetti proved that classic nociceptive laser-evoked potentials (LEPs) do NOT reflect nociceptive-specific neural activity: they are ENTIRELY explained by a mixture of multimodal saliency/arousal components (elicited identically by auditory and visual stimuli and correlated with subjective saliency ratings) plus non-nociceptive somatosensory components. Companion experiment Iannetti et al. (2008, J Neurophysiol, 10.1152/jn.00097.2008, PMID:18525021) confirmed that fixed-ISI stimulus repetition sharply suppresses N1/N2/P2/ERS and BREAKS the correlation between ERP amplitude and subjective pain perception. Note also Fabrizi et al. (2016, Sci Rep, 10.1038/srep28642, PMID:27345331; n=18 infants vs. 21 adults), proving infant heel-lance EEG displays a widespread 18-fold 2-4 Hz fast-delta surge completely absent in adults—underscoring that M040 lacked non-somatosensory high-salience (auditory/visual/vibration) controls needed to establish pain specificity."
+    },
+    {
+      "citation": {
+        "authors": "Kozberg MG, Chen BR, DeLeo SE, Bouchard MB, Hillman EM",
+        "identifier": "10.1073/pnas.1212785110",
+        "source_db": "pubmed",
+        "title": "Resolving the transition from negative to positive blood oxygen level-dependent responses in the developing brain.",
+        "year": 2013
+      },
+      "counterexample_name": "Developing-Brain Neurovascular Coupling Polarity Inversion & Systemic Blood-Pressure Hyperemia Artifact in Neonatal BOLD fMRI",
+      "domain": "developmental",
+      "id": "C094",
+      "recommended_revision": "Downgrade M041's recurrence_feedback_density and transition_signature confidence until verified by non-vascular modalities (fetal/neonatal MEG or high-density EEG effective connectivity) or HRF-deconvolved, BP/SpO2-regressed longitudinal acquisitions. Note explicitly that LongComBat removes scanner/site batch bias, NOT physiological neurovascular maturation.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in M041; vascular/autoregulatory maturation carries zero information about self-boundarying or agency.",
+        "global_integration_bottleneck": "Confound hits subcortical/thalamic Local Efficiency directly: brainstem/thalamic vascular transit and birth-time CMRO2 surges can produce a spurious sigmoid peak in graph-thresholded (top 15%) BOLD correlations without any sudden jump in synaptic routing.",
+        "recurrence_feedback_density": "Confounds M041's direct_measurement score of 2: undirected BOLD Pearson r scales directly with neurovascular coupling gain, HRF amplitude/lag, and systemic blood-pressure covariance—all shifting dramatically across birth.",
+        "transition_signature": "Directly undermines M041's nonlinear birth-transition sigmoid (score 2): a sign-changing/amplifying neurovascular transfer function naturally converts smooth neural maturation into an apparent BOLD connectivity step across birth."
+      },
+      "target_claim": "M041 (Ji et al. 2024): Nonlinear sigmoid surges in fetal-to-neonatal BOLD RSFC and subcortical/thalamic local efficiency (35-45 wk GA) across the birth transition reflect true neural connectome reorganization.",
+      "target_mechanism_ids": [
+        "M041"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Direct physiological artifact audit of M041's BOLD-derived birth-transition sigmoid. Using exposed-cortex multispectral optical imaging in developing rats (P12-13, equivalent to human newborns; PMID:23426630), Kozberg et al. demonstrated that early neonatal cortex exhibits an INVERTED neurovascular response (negative BOLD: increasing deoxyhemoglobin with delayed active pial-artery constriction), transitioning to adult-like positive BOLD only as initial hyperemic coupling matures—AND showing heightened susceptibility to systemic blood-pressure surges that mimic cortical positive BOLD. Independently, in human infants (10 preterm median 34+4 wk PMA, 15 sedated term median 41+1 wk PMA, 10 adults), Arichi et al. (2012, NeuroImage, 10.1016/j.neuroimage.2012.06.054, PMID:22776460) documented systematic perinatal HRF maturation (decreasing time-to-peak and increasing positive peak amplitude across the third trimester and beyond). Because M041 relies on BOLD Pearson correlations across the massive PaO2/CBF/autoregulatory discontinuity of birth (without concurrent EEG/fNIRS/arterial-pressure monitoring or fetal-vs-infant HRF deconvolution), LongComBat harmonization cannot separate a neural connectivity sigmoid from a vascular/neurovascular-gain sigmoid."
+    },
+    {
+      "citation": {
+        "authors": "Lee CW, Blanco B, Dempsey L, Chalia M, Hebden JC, Caballero-Gaudes C, Austin T, Cooper RJ",
+        "identifier": "10.3389/fnins.2020.00347",
+        "source_db": "europepmc",
+        "title": "Sleep State Modulates Resting-State Functional Connectivity in Neonates.",
+        "year": 2020
+      },
+      "counterexample_name": "Neonatal Sleep State (AS vs. QS) Dramatically Reorganizes Interhemispheric vs. Local RSNs—and Infant rs-fMRI Tracks Adult Sleep, Not Wake",
+      "domain": "developmental",
+      "id": "C095",
+      "recommended_revision": "Mandate simultaneous EEG/PSG or cardiorespiratory sleep-state staging in any perinatal fMRI/fNIRS connectome claim. Mark M041's transition_signature as confounded by unmeasured fetal/neonatal sleep-state imbalance (in addition to coil/tSNR and vascular shifts).",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in M041; unmonitored sleep-state drift prevents attributing resting BOLD topology to wakeful awareness or self-processing.",
+        "global_integration_bottleneck": "Confound directly targets M041's two headline findings—bilateral sensorimotor/temporal RSFC and thalamic network dynamics (Mitra 2017: thalamic BOLD propagation differs by sleep state).",
+        "recurrence_feedback_density": "Decouples bilateral interhemispheric/sensorimotor RSFC from static developmental wiring: identical newborn brains flip between strong bilateral coupling (AS) and short-range local coupling (QS) within minutes.",
+        "transition_signature": "Compounding C094, changes in AS/QS proportion across in-utero fetuses vs. post-feed sleeping neonates create artificial population-level shifts across the birth boundary without an irreversible maturational phase transition."
+      },
+      "target_claim": "M041 (Ji et al. 2024): Cross-hemispheric bilateral sensorimotor/temporal RSFC surges and subcortical network efficiency trajectories across birth reflect stable, state-invariant developmental connectome maturation.",
+      "target_mechanism_ids": [
+        "M041"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Direct experimental confirmation that missing PSG/EEG sleep staging (cf. C064) severely confounds perinatal RSN topology—specifically the EXACT bilateral interhemispheric and local connectivity features highlighted in M041! Using simultaneous fNIRS + EEG sleep staging in healthy term-born neonates (30 recruited, N=20 analyzed; PMC7180180, PMID:32362811; AS duration 170+/-102 s vs. QS 258+/-146 s, t(19)=-2.8289, p=0.0107; matched motion kurtosis k_AS=3.41+/-1.23 vs. k_QS=3.69+/-2.43, t(19)=-0.49, p=0.6240), Lee et al. proved across three independent analyses (seed-based FDR q<0.05 and NBS permutation p<0.001) that ACTIVE sleep produces significantly STRONGER bilateral interhemispheric connectivity (left/right auditory, left sensorimotor), whereas QUIET sleep enhances short-range intra-hemispheric local connectivity. Companion study Mitra et al. (2017, PLoS One, 10.1371/journal.pone.0188122, PMID:29149191) further proved that sleeping infant rs-fMRI (6, 12, and 24 mo) closely resembles ADULT NREM sleep rather than wakefulness—including reduced DMN connectivity—while differing specifically in THALAMIC BOLD signal propagation. Without EEG/PSG staging, shifting proportions of fetal behavioral states vs. neonatal AS/QS across 25-55 wk GA masquerade as a birth-time connectome leap."
+    },
+    {
+      "citation": {
+        "authors": "Doria V, Beckmann CF, Arichi T, Merchant N, Groppo M, Turkheimer FE, Counsell SJ, Murgasova M, Aljabar P, Nunes RG, Larkman DJ, Rees G, Edwards AD",
+        "identifier": "10.1073/pnas.1007921107",
+        "source_db": "pubmed",
+        "title": "Emergence of resting state networks in the preterm human brain.",
+        "year": 2010
+      },
+      "counterexample_name": "Canonical RSNs & Thalamocortical Connectivity Surge Prenatally (29-31 GW) Before Birth—Not Primarily at Birth",
+      "domain": "developmental",
+      "id": "C096",
+      "recommended_revision": "Drop 'birth transition' as a privileged neural phase-transition boundary. Reconcile M041's 35-45 wk GA subcortical LE sigmoid with Taymourtash 2023's 29-31 GW in-utero thalamocortical peak and explicitly flag the Simpson's-paradox within-subset decline in superior frontal RSFC as a red flag for residual fetal-vs-infant coil/tSNR step artifacts.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured across Doria 2010, Taymourtash 2023, Eyre 2021, or M041.",
+        "global_integration_bottleneck": "Confirms Eyre 2021 dHCP (N=337): primary RSNs are mature while higher-order association networks and a complete DMN precursor are STILL incomplete at term—matching M041's gradual GE rise and contradicting any unified perinatal global workspace.",
+        "recurrence_feedback_density": "Places peak thalamocortical RSFC acceleration at 29-31 GW in utero (Taymourtash 2023), ~6-10 weeks earlier than M041's 35-45 wk GA subcortical LE peak, indicating sensitivity to acquisition/harmonization step rather than one universal biological surge.",
+        "transition_signature": "Reframes M041's apparent jump across birth as a likely between-cohort acquisition/harmonization step (consistent with superior frontal RSFC declining *within* both fetal and infant subsets separately!) rather than a singular biological phase transition at birth."
+      },
+      "target_claim": "M041 (Ji et al. 2024): The birth transition itself drives a singular nonlinear leap in subcortical/thalamic efficiency and canonical cortical functional networks.",
+      "target_mechanism_ids": [
+        "M041"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Converging large-scale preterm, fetal, and neonatal connectome datasets decouple canonical network assembly from the event of birth itself. In 70 infants spanning 29-43 wk PMA (PMID:21041625), Doria et al. showed that visual, auditory, somatosensory, motor, default mode, frontoparietal, and executive-control RSNs assemble progressively across the third trimester BEFORE normal term birth—often integrated with thalamic activity—reaching adult-like topography by term. Directly contradicting M041's 35-45 wk GA birth-centered thalamic sigmoid, Taymourtash et al. (2023, Cereb Cortex, 10.1093/cercor/bhac446, PMID:36520481) modeled in-utero fetal fMRI (19-40 GW) and placed the PEAK surge of functional thalamocortical (and cortico-cortical) connectivity strictly IN UTERO between 29 and 31 GW—right before thalamocortical axons invade the cortex! And in the largest dHCP cohort (N=337 neonates, including 65 preterm; Eyre et al. 2021, Brain, 10.1093/brain/awab118, PMID:33734321), primary RSNs were already adult-equivalent at term while association RSNs matured continuously across 37-43.5 wk PMA with NO complete DMN precursor yet formed and with dose-dependent preterm disruption (consistent with a primary-to-higher-order continuum, not a birth-induced global switch). Note also that M041 itself reports superior frontal RSFC actually DECLINED inside fetal and infant subsets separately—a classic Simpson's-paradox signature of between-cohort (in-utero vs. ex-utero) acquisition step!"
+    },
+    {
+      "citation": {
+        "authors": "Nieuwenhuis S, Ridderinkhof KR, Blom J, Band GP, Kok A",
+        "identifier": "PMID:11577898",
+        "source_db": "pubmed",
+        "title": "Error-related brain potentials are differentially related to awareness of response errors: evidence from an antisaccade task.",
+        "year": 2001
+      },
+      "counterexample_name": "ERN Fires Identically for Unconscious/Unperceived Saccadic Errors—Only the Late Pe (Absent in M042) Tracks Conscious Error Awareness",
+      "domain": "pharmacological_clinical",
+      "id": "C097",
+      "recommended_revision": "Downgrade M042's interpretation from 'conscious error awareness' to 'accuracy-contingent preconscious/implicit error-detection signal (Pe absent).' Highlight the logical confound in Exp 3: when stimulus visibility drops to chance accuracy (50-150 ms, t<1), the brain cannot even distinguish correct from incorrect target location—so an absent ERN on invisible trials does NOT prove consciousness gating, merely floor-level sensory signal!",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Cuts M042's claim that fronto-central ERN proves conscious self-error attribution: implicit oculomotor error-detection loops correct unperceived saccades automatically without subjective error awareness.",
+        "global_integration_bottleneck": "FATAL to M042's score of 2 on shared conscious error-monitoring workspace: in adult ERP benchmarks, the Pe (the P3-like global-broadcast correlate modulated by arousal in O'Connell 2007) is the signature of conscious error access—and M042 lacks it entirely.",
+        "recurrence_feedback_density": "Decouples caudal-ACC/fronto-central ERN from conscious recurrent error evaluation: intact fast error-comparison loops fire unconsciously on unperceived saccades (Nieuwenhuis 2001; Endrass 2007; O'Connell 2007).",
+        "transition_signature": "Even Charles 2013's step-like PCC ERN diverges anatomically and functionally from M042's delayed (350-400 ms) fronto-central infant component; visibility-gated stimulus encoding (200-300 ms vs. chance 50-150 ms) naturally eliminates *any* accuracy-dependent ERP when target information itself is at floor!"
+      },
+      "target_claim": "M042 (Goupil & Kouider 2016): The presence of a fronto-central ERN (~350-400 ms) following saccadic errors on visible (200-300 ms) but not invisible (50-150 ms) masked faces evidences conscious error monitoring and emerging unified awareness in 12-month-olds despite an ABSENT error positivity (Pe).",
+      "target_mechanism_ids": [
+        "M042"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Classic fatal ERP dissociation in the exact oculomotor (saccade) error-monitoring domain used by M042 (PMID:11577898, DOI not_returned_by_pubmed). In an antisaccade task eliciting unperceived reflex-like eye-movement errors, Nieuwenhuis et al. proved that a sizable ERN/Ne occurs IRRESPECTIVE of whether the participant is consciously aware of the error—whereas ONLY the later error positivity (Pe) differentiates perceived from unperceived errors and tracks post-error slowing. Replicated independently in both antisaccade ERPs (Endrass et al. 2007, Eur J Neurosci, PMID:17880402: Ne/ERN and early 200-300 ms Pe show NO awareness effect; ONLY late 400-600 ms parietal Pe tracks conscious error recognition) and manual response-inhibition high-density mapping (O'Connell et al. 2007, Eur J Neurosci, PMID:17445253: ERN from caudal ACC unaffected by awareness; Pe from anterior ACC/PCC-precuneus seen ONLY on aware errors and uniquely tracking subcortical arousal). Crucially, M042 EXPLICITLY OBSERVED NO Pe in 12-month-olds! Furthermore, while Charles et al. (2013, NeuroImage, 10.1016/j.neuroimage.2013.01.054, PMID:23380166) reported a step-like conscious ERN from PCC (contrasting with M042's fronto-central distribution and Nieuwenhuis/Endrass/O'Connell's null), Charles 2013 simultaneously proved participants STILL detected errors ABOVE CHANCE under subliminal conditions via dACC—meaning neither ERN nor behavioral error detection uniquely certifies conscious error awareness without a late Pe."
+    },
+    {
+      "citation": {
+        "authors": "Wan Q, Sloutsky VM",
+        "identifier": "10.1111/desc.70137",
+        "source_db": "pubmed",
+        "title": "Development of Uncertainty Sensitivity: Early Competence or Protracted Development?",
+        "year": 2026
+      },
+      "counterexample_name": "Without Perceptual Cues to Ignorance, Most 4- to 6-Year-Old Children Fail Autonomous Uncertainty Monitoring (N=189)",
+      "domain": "developmental",
+      "id": "C098",
+      "recommended_revision": "Narrow M042's boundary_maintenance_me claim from 'autonomous metacognitive sensitivity' to 'cue-scaffolded behavioral persistence/help-seeking modulated by visibility and delay.' Note the glaring 3-5 year developmental paradox versus Wan & Sloutsky 2026 (N=189).",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Challenges M042's score of 2 on autonomous self-monitoring: bottom-up perceptual cues to occlusion/delay/visibility mimic internal self-tracking of ignorance without requiring a metacognitive self-model.",
+        "global_integration_bottleneck": "Exposes decoupling between first-order perceptual discrimination (above chance across all ages) and flexible second-order metacognitive opt-out control (absent in most 4-6 yr olds without external cues).",
+        "recurrence_feedback_density": "Demonstrates intact first-order perceptual accuracy with absent internal uncertainty monitoring in 4- to 6-year-olds, breaking the inference that 12-18 mo infants run mature second-order recurrent self-evaluation.",
+        "transition_signature": "Shifts the emergence curve of autonomous uncertainty monitoring sharply later (beyond age 4-6 yr in cue-free SNR regimes) compared with M042's 12-18 mo threshold claim."
+      },
+      "target_claim": "M042 (Goupil & Kouider 2016): Preverbal 12- and 18-month-olds possess autonomous second-order metacognitive uncertainty monitoring driving post-decision persistence and strategic help-seeking.",
+      "target_mechanism_ids": [
+        "M042"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Direct developmental replication challenge to the 'early infant metacognition' interpretation of M042. Testing N=189 participants (4- to 6-year-old children and adults; PMID:41566681) on a random-dot kinematogram (RDK) opt-out task that stripped away external perceptual cues to ignorance (e.g., occluded boxes, sealed/unsealed containers, long delays) and manipulated uncertainty strictly through internal signal-to-noise ratio, Wan & Sloutsky found that ALL age groups achieved above-chance first-order perceptual accuracy—yet MOST 4- to 6-year-olds' decisions were COMPLETELY UNAFFECTED by uncertainty! Only a minority exhibited genuine uncertainty-driven opt-out behavior without perceptual cues to ignorance. This exposes the precise cue confound in M042's Exps 1-2 (visible variable delays 3-12 s, sealed/unsealed boxes) and Exp 3 (supraliminal vs. masked faces): apparent infant 'metacognition' can be driven by bottom-up perceptual cues to ignorance and first-order visibility/salience rather than autonomous, cue-free second-order confidence monitoring."
+    },
+    {
+      "citation": {
+        "authors": "Kepecs A, Uchida N, Zariwala HA, Mainen ZF",
+        "identifier": "10.1038/nature07200",
+        "source_db": "pubmed",
+        "title": "Neural correlates, computation and behavioural impact of decision confidence.",
+        "year": 2008
+      },
+      "counterexample_name": "First-Order Evidence Distance Drives Waiting-Time 'Confidence' in Rats & Monkeys—and Adults Show Implicit Error Slowing Without Conscious Authorship",
+      "domain": "minimal_biological",
+      "id": "C099",
+      "recommended_revision": "Revise M042's rubric scoring: downgrade boundary_maintenance_me from 2 to 1 (or note explicit first-order accumulator confound) and add a caveat that Kepecs 2008, Kiani & Shadlen 2009, Miyoshi 2026, and Logan & Crump 2010 rule out persistence-time type-2 ROC > 0.5 as sufficient evidence of conscious second-order metacognition.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Breaks the link between type-2 ROC > 0.5 on waiting/persistence time and an explicit self-model: rats, monkeys, and human timing proxies all pass this benchmark via first-order decision-variable magnitude.",
+        "global_integration_bottleneck": "Demonstrates behavioral persistence/waiting time and implicit post-error slowing (Logan & Crump 2010) operate inside autonomous sub-loops decoupled from explicit conscious report or authorship.",
+        "recurrence_feedback_density": "Proves simple first-order evidence-accumulator distance (same LIP neurons in Kiani & Shadlen 2009; OFC firing in Kepecs 2008) computes persistence-time 'confidence' with zero separate second-order reflective loop.",
+        "transition_signature": "Graded distance-to-boundary confidence (Kepecs 2008) and continuous RT type-2 ROC information (Miyoshi 2026) undercut binary conscious/unconscious thresholding of persistence time."
+      },
+      "target_claim": "M042 (Goupil & Kouider 2016): Post-decision persistence time (PT) yielding type-2 ROC > 0.5 proves second-order metacognitive awareness of decision confidence beyond first-order evidence accumulation.",
+      "target_mechanism_ids": [
+        "M042",
+        "M008",
+        "M021"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Direct mechanistic falsification of M042's assumption that persistence-time type-2 ROC > 0.5 requires conscious metacognition or second-order comparison. In rats performing odor categorization (PMID:18690210), Kepecs et al. showed that single orbitofrontal cortex (OFC) neurons track simple first-order evidence distance from the category boundary—and rats' willingness to wait (persistence time!) for delayed reward increases monotonically with that first-order confidence signal, reproducing every behavioral signature of M042 Exps 1-2 without invoking human-like conscious metacognition. Convergently, in rhesus macaques (Kiani & Shadlen 2009, Science, 10.1126/science.1169405, PMID:19423820), the VERY SAME parietal LIP neurons that accumulate first-order decision evidence simultaneously encode choice certainty driving opt-out choices. In humans, Miyoshi, Rahnev & Lau (2026, Open Mind, 10.1162/OPMI.a.352, PMID:42245996; 16 datasets) directly audited type-2 ROC using response time (RT) as a confidence proxy—showing RT carries ~two-thirds as much accuracy info as explicit confidence PLUS unique predictive power *independent* of confidence (modeled by two-stage dynamic signal detection), proving behavioral timing mixes first-order dynamics with subjective certainty. Finally, Logan & Crump (2010, Science, 10.1126/science.1190483, PMID:21030660) proved even awake adult skilled typists exhibit *accurate internal post-error slowing* after errors they consciously disown/misattribute (illusions of authorship), divorcing implicit performance adjustment from conscious self-monitoring!"
+    },
+    {
+      "citation": {
+        "authors": "Gomez JL, Bonaventura J, Lesniak W, Mathews WB, Sysa-Shah P, Rodriguez LA, Ellis RJ, Richie CT, Harvey BK, Dannals RF, Pomper MG, Bonci A, Michaelides M",
+        "identifier": "10.1126/science.aan2475",
+        "source_db": "pubmed",
+        "title": "Chemogenetics revealed: DREADD occupancy and activation via converted clozapine.",
+        "year": 2017
+      },
+      "counterexample_name": "Systemic CNO Does Not Enter the Brain—DREADDs Activate via Metabolically Converted Clozapine (Active at Endogenous Arousal Receptors)",
+      "domain": "pharmacological_clinical",
+      "id": "C100",
+      "recommended_revision": "Flag M043's systemic 5 mg/kg CNO protocol with an explicit Gomez 2017 clozapine-conversion caveat—noting that slow metabolic conversion could partially contribute to LORR-vs-RORR timing asymmetry. Cross-validate PBN emergence asymmetry strictly with rapid optogenetic/non-CNO studies (e.g., Lu et al. 2023, C102).",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in M043.",
+        "global_integration_bottleneck": "Cannot separate focal PBN c-Fos recruitment of PFC/BF/LH/TH/SuM from systemic clozapine's own off-target modulation of monoaminergic/cholinergic/histaminergic wake-promoting nuclei.",
+        "recurrence_feedback_density": "Compromises clean attribution of M043's emergence EEG beta/delta shift solely to PBN-driven ascending feedback rather than synergistic clozapine/anesthetic kinetics.",
+        "transition_signature": "Specifically threatens M043's LORR-vs-RORR asymmetry claim: slow peripheral CNO->clozapine metabolic conversion inherently biases timing toward delayed/emergence windows rather than immediate induction windows!"
+      },
+      "target_claim": "M043 (Luo et al. 2018): Systemic CNO (5 mg/kg) selectively activates hM3Dq-expressing PBN neurons in rats via a biologically inert ligand to prove PBN causally accelerates anesthesia emergence.",
+      "target_mechanism_ids": [
+        "M043"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Direct methodological audit of M043's core causal perturbation (published one year BEFORE M043, PMID:28774929). Gomez et al. demonstrated via PET/radioligand binding and behavioral assays that systemic clozapine N-oxide (CNO) DOES NOT enter the brain and exhibits low DREADD affinity; instead, CNO rapidly converts in vivo to CLOZAPINE—a potent psychoactive drug with high affinity for endogenous CNS receptors (including histaminergic, muscarinic, serotonergic, and adrenergic arousal/sleep-wake receptors) that readily enters the brain and mediates DREADD occupancy. M043 injected a high systemic dose of 5 mg/kg CNO under propofol and isoflurane anesthesia WITHOUT quantifying plasma/brain clozapine levels, controlling for anesthetic-altered hepatic CYP450 CNO->clozapine conversion kinetics, or testing alternative non-clozapine actuators (e.g., DCZ/deschloroclozapine or optogenetics). While M043's EGFP+CNO control mitigates pure main-effect clozapine bias, it cannot exclude pharmacodynamic synergy between variable clozapine exposure, surgical-plane volatile/IV anesthetics, and hSyn-hM3Dq receptor tone—especially on Emergence timing (RORR) where drug clearance and pharmacokinetics evolve dynamically."
+    },
+    {
+      "citation": {
+        "authors": "Chiang MC, Nguyen EK, Canto-Bustos M, Papale AE, Oswald AM, Ross SE",
+        "identifier": "10.1016/j.neuron.2020.03.014",
+        "source_db": "pubmed",
+        "title": "Divergent Neural Pathways Emanating from the Lateral Parabrachial Nucleus Mediate Distinct Components of the Pain Response.",
+        "year": 2020
+      },
+      "counterexample_name": "Lateral PBN Splits Into Divergent Escape (VMH/lPAG), Aversive-Memory (BNST/CEA), and Danger/Malaise (CGRP) Circuits—Not One Unified Awareness Switch",
+      "domain": "minimal_biological",
+      "id": "C101",
+      "recommended_revision": "Reclassify M043's anatomical substrate as a heterogeneous 'multiplexed brainstem survival/alarm hub' rather than a single arousal relay. Require projection- and cell-type-specific perturbations (dissociating VMH/lPAG escape, BNST/CEA aversive memory, and CGRP/respiratory relays) before linking PBN to unified conscious state transitions.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "CGRP^PBN danger/satiation encoding (Campos 2018) represents primitive homeostatic threat tagging (level 1), NOT persistent subjective self-modeling—and M043 did not assay valence or selfhood.",
+        "global_integration_bottleneck": "Parallel divergent collaterals mean PBN does NOT function as a single unified global workspace stage; distinct efferent arms trigger separate reflexive/mnemonic/affective modules.",
+        "recurrence_feedback_density": "Reveals M043 treats anatomically multiplexed parallel survival pathways (VMH/lPAG escape vs. BNST/CEA memory vs. CGRP danger) as a single undifferentiated ascending relay.",
+        "transition_signature": "Shows accelerated righting reflex (RORR) under bulk hSyn PBN stimulation can reflect summed nociceptive/escape/threat drive overcoming anesthetic immobility rather than a clean phase transition into unified awareness."
+      },
+      "target_claim": "M043 (Luo et al. 2018): Non-selective pan-neuronal (AAV-hSyn-hM3Dq) activation of the dorsolateral PBN isolates a coherent arousal-recovery relay bridging C069 coma lesions and M038 human pain/arousal DBS.",
+      "target_mechanism_ids": [
+        "M043",
+        "M038"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Direct circuit-specificity refutation of M043's bulk AAV-hSyn-hM3Dq dorsolateral PBN manipulation (PMID:32289251). Chiang et al. proved that lPBN houses functionally segregated, non-overlapping efferent populations driving completely distinct survival outputs: projections to ventromedial hypothalamus (VMH) or lateral periaqueductal gray (lPAG) drive defensive ESCAPE behaviors, whereas dynorphin-expressing projections to bed nucleus of the stria terminalis (BNST) or central amygdala (CEA) drive AVERSIVE LEARNING/MEMORY. Independently, Campos et al. (2018, Nature, 10.1038/nature25511, PMID:29562230) showed that individual CGRP^PBN neurons encode cutaneous shock, heat, itch, visceral LPS malaise, food neophobia, conditioned fear cues, AND meal satiation—acting as a multimodal threat/homeostatic danger alarm rather than a consciousness-specific hub. Bulk hSyn excitation of PBN in M043 therefore simultaneously blasts nociceptive escape, visceral malaise, fear, autonomic, and satiation alarms—making accelerated RORR impossible to separate from an unspecific panic/nociceptive/escape wake-up kick (especially notable given M043's own acute propofol-injection Ca2+ spike!)."
+    },
+    {
+      "citation": {
+        "authors": "Kaur S, Wang JL, Ferrari L, Thankachan S, Kroeger D, Venner A, Lazarus M, Wellman A, Arrigoni E, Fuller PM, Saper CB",
+        "identifier": "10.1016/j.neuron.2017.10.009",
+        "source_db": "pubmed",
+        "title": "A Genetically Defined Circuit for Arousal from Sleep during Hypercapnia.",
+        "year": 2017
+      },
+      "counterexample_name": "PBN CGRP/Glutamatergic Circuits Selectively Mediate CO2/Hypercapnic & Sevoflurane Respiratory Arousal—Not Tone/Shaking or Propofol Respiration",
+      "domain": "minimal_biological",
+      "id": "C102",
+      "recommended_revision": "Add explicit respiratory/alveolar-washout confound audit to M043 (compare 52% isoflurane vs. 29% propofol RORR speedup!). Narrow M043 to 'modulatory respiratory/hypercapnic/emergent arousal facilitation'—not a general consciousness gate—and pair with C087 (PB->insula optogenetics fails to alter EEG or awaken mice).",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in M043, Kaur 2017, Wu 2024, or Lu 2023.",
+        "global_integration_bottleneck": "Refutes a universal arousal bottleneck: PBel^CGRP inhibition blocks CO2 waking while sparing auditory/shaking waking (Kaur 2017), showing redundant parallel waking pathways.",
+        "recurrence_feedback_density": "Separates chemosensory/respiratory-frequency brainstem reflexes (CO2/NALCN) from corticothalamic recurrent complexity; increased minute ventilation alone speeds volatile anesthetic washout (isoflurane 52% drop > propofol 29% drop!).",
+        "transition_signature": "FATAL to treating M043's 52% isoflurane vs. 29% propofol RORR speedup as pure neural hysteresis without controlling ventilation/PaCO2: boosting respiratory frequency in PBN directly accelerates alveolar washout of volatile isoflurane far more than hepatic/plasma clearance of IV propofol!"
+      },
+      "target_claim": "M043 (Luo et al. 2018): PBN acts as a general, drug-invariant ascending arousal gate that broadly restores consciousness across anesthetics (propofol and isoflurane).",
+      "target_mechanism_ids": [
+        "M043",
+        "M038",
+        "M039"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Three converging causal studies expose that PBN's arousal function is BOTH modality-specific (respiratory/CO2) AND drug-specific (volatile vs. IV), AND only partially modulatory—not a universal consciousness switch! First, Kaur et al. (2017, Neuron, PMID:29103805) proved that optogenetic inhibition of PBel^CGRP neurons BLOCKS arousal to hypercapnia (elevated CO2/hypoxia), yet FAILS to block arousal to an acoustic tone or physical shaking—refuting necessity as a general arousal gate. Second, Wu et al. (2024, Neurosci Bull, 10.1007/s12264-024-01223-0, PMID:38767833) demonstrated that NALCN sodium-leak knockdown in PBL glutamatergic (not GABAergic) neurons worsens respiratory suppression under SEVOFLURANE, yet produces NO effect on PROPOFOL or morphine respiratory suppression—exposing massive respiratory/CO2-clearance confounding in M043 (which did not monitor PaCO2, EtCO2, or respiratory frequency while claiming faster RORR under isoflurane [52% reduction] vs. propofol [29% reduction]!). Third, Lu et al. (2023, BMC Anesthesiol, 10.1186/s12871-023-02294-8, PMID:37784027) confirmed that optogenetic inhibition of PBN->LH and PBN->BF pathways merely PROLONGS isoflurane emergence (without preventing emergence or altering induction), proving modulatory facilitation rather than necessity for waking up."
+    },
+    {
+      "citation": {
+        "authors": "Nath RD, Bedbrook CN, Abrams MJ, Basinger T, Bois JS, Prober DA, Sternberg PW, Gradinaru V, Goentoro L",
+        "identifier": "10.1016/j.cub.2017.08.014",
+        "source_db": "pubmed",
+        "title": "The Jellyfish Cassiopea Exhibits a Sleep-like State.",
+        "year": 2017
+      },
+      "counterexample_name": "Brainless, Radially Symmetric Jellyfish (Cassiopea) and Hydra Exhibit Homeostatic Sleep Driven by DNA Damage—Zero Brain, Zero Dreaming",
+      "domain": "minimal_biological",
+      "id": "C103",
+      "recommended_revision": "Decouple M044's behavioral sleep-state criteria (rebound, arousal threshold, ultradian period) from any implication of dreaming or conscious replay. Keep M044 strictly focused on its unique central-brain sFL/VL high-frequency LFP and 12-18 Hz QS spindle physiology, noting explicitly that behavioral sleep switching arose in brainless cnidarians for DNA repair.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in either M044 or cnidarians; cellular DNA-damage repair operates strictly at molecular/homeostatic level (Aguillon 2026).",
+        "global_integration_bottleneck": "Zero centralized workspace or global hub exists in Cassiopea/Hydra/Nematostella, proving M044's behavioral sleep-transition criteria (arousal threshold, rebound, ultradian timing) require NO central integration bottleneck.",
+        "recurrence_feedback_density": "Decouples behavioral sleep homeostasis and elevated arousal thresholds from centralized recurrent brain circuits: diffuse radially symmetric cnidarian nerve nets execute full sleep homeostasis with zero central lobes.",
+        "transition_signature": "Directly matches M044's rubric score of 2 on reversible, homeostatically regulated metastable sleep switching—in organisms with NO brain and NO consciousness—invalidating sleep-architecture switching as a proxy for unified awareness."
+      },
+      "target_claim": "M044 (Pophale et al. 2023) & cross-domain sleep framing: Homeostatically regulated quiescence with elevated arousal thresholds and ultradian cycling tracks complex centralized brain dynamics analogous to vertebrate consciousness-linked sleep.",
+      "target_mechanism_ids": [
+        "M044"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Phylogenetic floor counter-example proving that the exact behavioral criteria used in M044 (reversible quiescence, elevated sensory arousal thresholds, homeostatic rebound after deprivation, and ultradian cycling) predate centralized brains entirely! In upside-down jellyfish Cassiopea spp.—which possess ONLY a diffuse, radially symmetric nerve net with ZERO central brain, ganglia, or cephalization (PMID:28943083)—Nath et al. demonstrated reversible nighttime quiescence, delayed stimulus responsiveness, and deprivation-induced daytime rebound. Replicated and extended mechanistically in Hydra vulgaris (Kanaya et al. 2020, Sci Adv, 10.1126/sciadv.abb9415, PMID:33028524: homeostatic 4-h ultradian sleep necessary for cell proliferation with conserved melatonin/GABA/PRKG1, yet *reversed* dopamine sleep-promotion!) and in Cassiopea andromeda & Nematostella vectensis (Aguillon et al. 2026, Nat Commun, 10.1038/s41467-025-67400-5, PMID:41495058: ~1/3 day sleep across divergent chronotypes, directly driven by neuronal DNA damage/UV/mutagen cellular stress to restore genome stability!). Thus homeostatic sleep switching is an ancient cellular-repair oscillation in brainless nerve nets—NOT an indicator of phenomenal dreaming or unified conscious state transitions."
+    },
+    {
+      "citation": {
+        "authors": "Geiger N, Capelle MQ, Rosentreter P, Herberstein ME, Bahl A, De Agrò M, Klein BA, Rößler DC",
+        "identifier": "10.1073/pnas.2618030123",
+        "source_db": "pubmed",
+        "title": "Behavioral evidence for two-stage sleep in spiders.",
+        "year": 2026
+      },
+      "counterexample_name": "Two-Stage REM-Like Sleep Exists in Jumping Spiders—While Untethered Octopus Loggers Reveal Unreported 2 Hz Large-Amplitude Oscillations",
+      "domain": "minimal_biological",
+      "id": "C104",
+      "recommended_revision": "Bound M044 explicitly to Octopus laqueus tethered post-ethanol/arm-shortened recordings at 22 C; cross-reference Gutnick 2023 untethered 2 Hz VL oscillations as a preparation-audit discrepancy requiring simultaneous untethered multi-lobe recording, and cite Geiger 2026 (spiders) to prevent treating two-stage REM-like sleep as uniquely tied to vertebrate/cephalopod sentience.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured in M044, Geiger 2026, Leung 2019, Tripathi 2026, or Gutnick 2023.",
+        "global_integration_bottleneck": "Prevents generalizing M044's 'no global slow waves' finding across cephalopods or equating two-stage sleep with vertebrate-like global workspace ignition (jumping spiders exhibit two-stage REM-like sleep with ~10^5-fold fewer neurons than humans!).",
+        "recurrence_feedback_density": "Flags preparation-sensitivity of cephalopod LFP phenotypes: untethered unanesthetized vertical-lobe loggers (Gutnick 2023) record consistent 2 Hz large-amplitude oscillations absent from M044's tethered ethanol/arm-shortened report.",
+        "transition_signature": "Confirms two-stage sleep switching (elevated arousal thresholds + rebound) scales down to jumping spiders (Geiger 2026) and larval zebrafish (Tripathi 2026), reinforcing that metastable sub-state switching is a phylogenetically ancient physiological trait rather than a consciousness threshold."
+      },
+      "target_claim": "M044 (Pophale et al. 2023): Tethered Neuropixels recordings in ethanol-anesthetized, arm-shortened Octopus laqueus capture representative cephalopod two-stage sleep dynamics (absence of global slow waves, ~75 s wake-like AS, 12-18 Hz QS spindles) distinctive to vertebrate-like cognitive complexity.",
+      "target_mechanism_ids": [
+        "M044",
+        "M007"
+      ],
+      "threat_level": "boundary_condition",
+      "what_it_breaks": "Dual boundary-condition and recording-preparation audit of M044. First, Geiger et al. (2026, PNAS, PMID:42932628) experimentally established full two-stage REM-like sleep—including diurnal free-running rhythms, regular REM-like bouts, elevated arousal thresholds specifically during REM-like states, AND deprivation rebound—in the jumping spider Portia fimbriata (Salticidae), demonstrating alongside fish (Leung et al. 2019, Nature, 10.1038/s41586-019-1336-7, PMID:31292557: slow-bursting & propagating-wave sleep; Tripathi et al. 2026, iScience, 10.1016/j.isci.2026.115004, PMID:41809056: light/deep HMM zebrafish sub-states) that two-stage sleep architecture is broadly convergent across arthropods, cephalopods, and vertebrates—not unique to large-brained lineages. Second, directly challenging M044's preparation (2% ethanol surgery, 2-4 cm arm shortening, tethered Neuropixels, n=2-3 in 5/7 lobes, 11% spindle-to-flash overlap, +1 C -> -5 min Q10 shift), Gutnick et al. (2023, Curr Biol, 10.1016/j.cub.2023.02.006, PMID:36827988) recorded up to 12 h from UNANESTHETIZED, UNTETHERED behaving Octopus vulgaris using implanted portable data loggers in the vertical lobe—and discovered consistent 2 Hz large-amplitude oscillations NOT reported in Pophale 2023! (Also note M044's tethered, ethanol-recovery, arm-shortened preparation leaves open whether absent global slow waves reflect species/preparation limits rather than a clade-wide cephalopod rule.)"
+    },
+    {
+      "citation": {
+        "authors": "Reid CR, MacDonald H, Mann RP, Marshall JA, Latty T, Garnier S",
+        "identifier": "10.1098/rsif.2016.0030",
+        "source_db": "europepmc",
+        "title": "Decision-making without a brain: how an amoeboid organism solves the two-armed bandit.",
+        "year": 2016
+      },
+      "counterexample_name": "Zero-Neuron Slime Mold (Physarum) Solves the Two-Armed Bandit, Comparative Decoy Valuation & Nutrient Balancing—Plus C. elegans (302 Neurons) Executes Hunger-Gated Threat Trade-Offs",
+      "domain": "minimal_biological",
+      "id": "C105",
+      "recommended_revision": "Explicitly disqualify two-choice reward-vs-aversion trade-offs and starvation-induced preference flips as standalone signatures of sentience or centralized workspace integration—record Physarum (0 neurons) and C. elegans (302 neurons) as the mandatory lower-floor null baseline alongside C008 (Venus flytrap) and C054 (Tetrahymena).",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Internal nutritional/metabolic state (carbon/nitrogen balancing in Dussutour 2010; hunger suppression of osmosensory gain in Ghosh 2016) directly gates threat-vs-reward trade-offs without subjective pain, self-model, or phenomenal ME-ness.",
+        "global_integration_bottleneck": "FATAL to treating comparative two-choice trade-offs (e.g., M045's well-1 vs. well-2 PE duration shift) as evidence of a shared central conscious workspace: decentralized cytoplasmic tube-flow dynamics in a single cell violate IIA and solve two-armed bandits.",
+        "recurrence_feedback_density": "ZERO neurons (Physarum) and ONE extrasynaptic aminergic interneuron (C. elegans) reproduce M045's entire starvation-by-reward-by-aversion behavioral profile—matching or exceeding M045's score of 1 with no central brain.",
+        "transition_signature": "Physarum switches from exploration (~7 sites) to exclusive exploitation based on integrated reward history—showing M045's graded motivational crossover sits comfortably BELOW the neural threshold, let alone any consciousness threshold."
+      },
+      "target_claim": "M045 (Mishra et al. 2021) & cross-domain minimal-biological claim: Comparative two-choice trade-off between reward and aversive threat modulated by internal starvation drive evidences central, brain-like motivational integration beyond simple heuristics.",
+      "target_mechanism_ids": [
+        "M045",
+        "M006"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Devastating phylogenetic lower-floor refutation of inferring conscious/affective integration from M045's comparative two-choice trade-off! In the single-celled, BRAINLESS, NEURONLESS slime mold Physarum polycephalum (up to 36 replicates/48 h experiment; PMC4938078, PMID:27278359), Reid et al. proved that a zero-neuron organism solves the classic TWO-ARMED BANDIT problem: simultaneously exploring options (~5% timestep overlap), comparing relative qualities, integrating repeated reward frequency and magnitude (~7 sites sampled before switching to exclusive exploitation of the higher-quality arm in regular 4e vs. 8e treatments), and matching a Bayesian 'Relative Successes' rule. Worse for comparative-choice claims in M045: Latty & Beekman (2011, Proc Biol Sci, 10.1098/rspb.2010.1045, PMID:20702460) proved Physarum trades off food quality against photophobic LIGHT AVERSION using *comparative* (not absolute) valuation—even violating Independence of Irrelevant Alternatives (decoy effect!)—while Dussutour et al. (2010, PNAS, 10.1073/pnas.0912198107, PMID:20142479) showed it balances carbon-vs-nitrogen nutrient intake across patches! Even with neurons, Ghosh et al. (2016, Neuron, 10.1016/j.neuron.2016.10.030, PMID:27866800) showed C. elegans (302 neurons, ZERO mushroom body, ZERO neocortex) implements M045's exact hunger-dependent threat-vs-food-odor trade-off (hyperosmotic desiccation barrier vs. food) via ONE top-down extrasynaptic aminergic interneuron potentiating primary osmosensory neurons (suppressed by food deprivation)."
+    },
+    {
+      "citation": {
+        "authors": "Troup M, Tainton-Heap LAL, van Swinderen B",
+        "identifier": "10.1523/JNEUROSCI.1657-22.2023",
+        "source_db": "pubmed",
+        "title": "Neural Ensemble Fragmentation in the Anesthetized Drosophila Brain",
+        "year": 2023
+      },
+      "counterexample_name": "Whole-Brain Drosophila Isoflurane Fragments Neural Ensembles (Unlike Optogenetic Sleep)—While Complex-I ND23 Mutants Suffer 99.2% Isoflurane-Specific Toxicity",
+      "domain": "minimal_biological",
+      "id": "C106",
+      "recommended_revision": "Mandate direct comparison of isoflurane vs. sevoflurane (and hyperoxia/complex-I controls) in Drosophila whole-brain anesthesia studies before equating ensemble fragmentation with a pure dynamical consciousness transition. Separate behavioral inertness (sleep) from dynamic correlation fragmentation in all minimal-biological scoring.",
+      "round": 7,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Neither Troup 2023 nor Olufs 2020 measures self-modeling or subjective experience; ensemble fragmentation could reflect generic metabolic/synaptic decoupling rather than felt-awareness loss.",
+        "global_integration_bottleneck": "Sharp divergence between two behaviorally unresponsive states in the SAME species: optogenetic sleep preserves wake-like whole-brain ensemble correlations while isoflurane fragments them, breaking behavioral responsiveness as a proxy for integration loss.",
+        "recurrence_feedback_density": "Confirms single-neuron activity stays ON in both inert states while dynamic correlation ensembles selectively fragment under isoflurane—yet Olufs 2020 proves isoflurane hits mitochondrial complex I far harder than sevoflurane at equivalent behavioral doses.",
+        "transition_signature": "Drug-specific bioenergetic dissociation (99.2% isoflurane vs. <10% sevoflurane ND23 mortality at behaviorally equivalent doses) prevents collapsing all volatile-anesthetic ensemble shifts into one unitary phase-transition mechanism."
+      },
+      "target_claim": "Agent 1 Round 7 minimal-biological & cross-domain emerging pattern: Behavioral unresponsiveness or anesthetic modulation in Drosophila reliably isolates consciousness-relevant multi-hub/ensemble disruption distinct from metabolic toxicity.",
+      "target_mechanism_ids": [
+        "M045",
+        "M014",
+        "M003",
+        "M004"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Resolves the exact Drosophila whole-brain anesthesia benchmark flagged by Agent 1 in Round 7 (PMID:36868857; DOI verified via OpenAlex W4323031760) while pairing it with a sharp bioenergetic drug-specificity audit. Recording hundreds of neurons simultaneously across the behaving Drosophila brain via calcium imaging, Troup et al. demonstrated TWO critical dissociations: (1) neurons remain ACTIVE during both isoflurane anesthesia AND optogenetically induced sleep despite total behavioral inertness—refuting any 'firing shut-off' model; and (2) waking dynamic neural correlation ensembles become FRAGMENTED and less diverse under isoflurane, yet REMAIN WAKE-LIKE during behaviorally inert optogenetic sleep—directly separating behavioral unresponsiveness from correlation-ensemble fragmentation (and challenging behavioral-only Drosophila readouts like M045!). Critically, pairing Troup 2023 with Olufs et al. (2020, Anesthesiology, 10.1097/ALN.0000000000003486, PMID:32773682) reveals that Drosophila isoflurane exposure carries massive, drug-specific MITOCHONDRIAL COMPLEX-I (`ND23`, ortholog of human `NDUFS8`) toxicity: at behaviorally equivalent doses, ND23 mutant mortality surged under isoflurane from 16.0+/-14.9% (5% O2, n=10) to 48.2+/-16.1% (21% O2, n=9) and 99.2+/-2.0% (75% O2, n=10), versus <5% (9.6+/-8.9% in 10-13 d males, n=16) under SEVOFLURANE! Rescued by neuron- or glia-specific ND23 expression, this proves isoflurane's Drosophila ensemble fragmentation cannot be assumed to be a pure bioenergetically neutral consciousness-off switch (reinforcing C072 & C058)."
     }
   ]
 }

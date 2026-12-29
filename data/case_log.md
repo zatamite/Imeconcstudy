@@ -342,3 +342,53 @@
 * **Counter-Example / Blind Spot Triggered:** C089 (fatal_to_claim): MAC (Surgical Immobility) Is Independent of the Forebrain and Governed by the Spinal Cord (Decerebration, Goat Bypass & Opioid RCTs); C090 (methodological_artifact): Isolated Forearm Technique Meta-Analysis (22 Studies, N=1,131): 34.8% Show Connected Consciousness Under Intended General Anesthesia
 * **Cross-Reference Link:** M038, C069, C050, M004, M010, M025, M035
 
+<!-- Round 07 -->
+
+### Case: Perinatal Emergence of Modality-Specific Noxious vs. Tactile Cortical Potentials (~35-37 wk GA) (`M040` | Round 7 | `dynamical_regime`)
+* **Domain:** Developmental
+* **Rubric Scores:** Recurrence: `1/3` | Global Integration: `1/3` | Boundary Maintenance: `N/A /3` | Transition Signature: `2/3`
+* **Key Evidence / Metric:** Modified 10/20 scalp EEG (14 sites) PCA-defined tactile (50-300 ms) and nociceptive-specific (300-700 ms) potentials at independent midline site Cz vs. nonspecific delta brushes (0.5-1.5 Hz + 8-25 Hz) in 41 infants (60 EEG epochs: 30 preterm, 30 term; 28-45 wk GA; PMC3191265, PMID:21906948). — Citation: Fabrizi L, Slater R, Worley A, Meek J, Boyd S, Olhede S, Fitzgerald M (2011), 10.1016/j.cub.2011.08.010
+* **What Disappeared / Appeared at the Threshold:** Between 35 and 37 wk GA, diffuse stimulation-evoked nonspecific neuronal bursts (delta brushes) sharply declined (lance: 57% to 13%, p<0.001) while localized, modality-specific midline tactile (7% to 30%, p=0.01) and nociceptive-specific (33% to 63%, p=0.01) cortical potentials emerged—independent of behavioral arousal state (p=0.64).
+* **Counter-Example / Blind Spot Triggered:** C091 (requires_narrowing): Neonatal Oral Sucrose Double-Blind RCT Dissociates Observational Pain Relief From Nociceptive-Specific EEG and Spinal Reflexes; C092 (fatal_to_claim): Somatosensory Cortical Hemodynamic Discrimination Appears at 25 Weeks PMA and Strongly Depends on Arousal State (NIRS); C093 (methodological_artifact): Adult Nociceptive Vertex/Midline EEG Potentials Are Fully Explained by Multimodal Saliency and Arousal (124-Ch pICA)
+* **Cross-Reference Link:** M002, M035, C080, C083, C089
+
+### Case: Longitudinal Perinatal Functional Connectome Maturation Across the Birth Transition (25-55 wk GA) (`M041` | Round 7 | `effective_topology`)
+* **Domain:** Developmental
+* **Rubric Scores:** Recurrence: `2/3` | Global Integration: `2/3` | Boundary Maintenance: `N/A /3` | Transition Signature: `2/3`
+* **Key Evidence / Metric:** LongComBat-harmonized 195-parcel/8-network resting-state fMRI RSFC and graph Global/Local Efficiency (top 15% threshold) modeled via GAMMs across 184 QC-passed scans (126 fetal, GA=31.36+/-3.83 wk; 58 infant, GA=48.17+/-3.73 wk) from 140 unique subjects (9.4% scan attrition; PMC11575827, PMID:39561110). — Citation: Ji L, Menu I, Majbri A, Bhatia T, Trentacosta CJ, Thomason ME (2024), 10.1371/journal.pbio.3002909
+* **What Disappeared / Appeared at the Threshold:** Across birth, subcortical/thalamic local efficiency (35-45 wk GA) and RSFC within subcortical, superior frontal, occipital-cerebellar, and bilateral sensorimotor/temporal networks surged sigmoidally (note: superior frontal RSFC actually declined within fetal and infant subsets separately), while global efficiency climbed linearly with no inflection point and negative age-related RSFC decreased prenatally before stabilizing.
+* **Counter-Example / Blind Spot Triggered:** C094 (methodological_artifact): Developing-Brain Neurovascular Coupling Polarity Inversion & Systemic Blood-Pressure Hyperemia Artifact in Neonatal BOLD fMRI; C095 (methodological_artifact): Neonatal Sleep State (AS vs. QS) Dramatically Reorganizes Interhemispheric vs. Local RSNs—and Infant rs-fMRI Tracks Adult Sleep, Not Wake; C096 (requires_narrowing): Canonical RSNs & Thalamocortical Connectivity Surge Prenatally (29-31 GW) Before Birth—Not Primarily at Birth
+* **Cross-Reference Link:** M002, M040, C019, C032, C064
+
+### Case: Preverbal Infant Behavioral & Neural Action/Error Monitoring (ERN & Decision Confidence) (`M042` | Round 7 | `dynamical_regime`)
+* **Domain:** Developmental
+* **Rubric Scores:** Recurrence: `2/3` | Global Integration: `2/3` | Boundary Maintenance: `2/3` | Transition Signature: `2/3`
+* **Key Evidence / Metric:** Type-2 ROC of post-decision persistence (Exps 1-3, N=106 behavioral) and response-locked fronto-central EEG error-related negativity (ERN, ~350-400 ms post-saccade) during masked-face detection in 12-mo-olds (n=44 EEG; 20.0% EEG attrition; PMC5130696, PMID:27773566). — Citation: Goupil L, Kouider S (2016), 10.1016/j.cub.2016.09.004
+* **What Disappeared / Appeared at the Threshold:** When masked faces crossed from invisible (50-150 ms, chance accuracy) to visible (200-300 ms, above chance), both adaptive post-decision persistence (p<0.005) and a delayed (~350-400 ms) fronto-central ERN after incorrect saccades (p<0.02) appeared; below threshold (or at chance-level 6-12 s delays in Exps 1-2), confidence-accuracy coupling and ERN disappeared, and no adult-like Pe was detected.
+* **Counter-Example / Blind Spot Triggered:** C097 (fatal_to_claim): ERN Fires Identically for Unconscious/Unperceived Saccadic Errors—Only the Late Pe (Absent in M042) Tracks Conscious Error Awareness; C098 (requires_narrowing): Without Perceptual Cues to Ignorance, Most 4- to 6-Year-Old Children Fail Autonomous Uncertainty Monitoring (N=189); C099 (requires_narrowing): First-Order Evidence Distance Drives Waiting-Time 'Confidence' in Rats & Monkeys—and Adults Show Implicit Error Slowing Without Conscious Authorship
+* **Cross-Reference Link:** M001, M008, M009, M021, C018, C031, C043
+
+### Case: Mammalian Parabrachial Nucleus (PBN) Causal Arousal-Recovery Relay From General Anesthesia (`M043` | Round 7 | `effective_topology`)
+* **Domain:** Minimal Biological
+* **Rubric Scores:** Recurrence: `2/3` | Global Integration: `2/3` | Boundary Maintenance: `N/A /3` | Transition Signature: `2/3`
+* **Key Evidence / Metric:** In vivo GCaMP fiber photometry (n=10), bilateral AAV-hSyn-hM3Dq DREADDs LORR/RORR assays (n=32), frontal cortical EEG multitaper spectra (n=12), and downstream c-Fos mapping (n=6) under propofol and isoflurane in adult male Sprague-Dawley rats (N=42; PMC6288364, PMID:30564094). — Citation: Luo T, Yu S, Cai S, Zhang Y, Jiao Y, Yu T, Yu W (2018), 10.3389/fnmol.2018.00420
+* **What Disappeared / Appeared at the Threshold:** During anesthesia maintenance, PBN GCaMP Ca2+ dropped and DREADDs activation produced zero change in EEG or LORR induction time; immediately upon anesthetic cessation, PBN Ca2+ surged (15-19% dF/F0) and PBN DREADDs cut RORR time by ~29% (propofol) and ~52% (isoflurane) while reducing delta power, elevating beta power (propofol), and activating PFC, BF, LH, TH, and SuM.
+* **Counter-Example / Blind Spot Triggered:** C100 (methodological_artifact): Systemic CNO Does Not Enter the Brain—DREADDs Activate via Metabolically Converted Clozapine (Active at Endogenous Arousal Receptors); C101 (requires_narrowing): Lateral PBN Splits Into Divergent Escape (VMH/lPAG), Aversive-Memory (BNST/CEA), and Danger/Malaise (CGRP) Circuits—Not One Unified Awareness Switch; C102 (requires_narrowing): PBN CGRP/Glutamatergic Circuits Selectively Mediate CO2/Hypercapnic & Sevoflurane Respiratory Arousal—Not Tone/Shaking or Propofol Respiration
+* **Cross-Reference Link:** M010, M025, M038, C015, C016, C050, C069, C087, C089
+
+### Case: Octopus Central-Brain Electrophysiology: Wake-Like Active Sleep & Quiet-Sleep Spindles in sFL/VL (`M044` | Round 7 | `dynamical_regime`)
+* **Domain:** Minimal Biological
+* **Rubric Scores:** Recurrence: `2/3` | Global Integration: `2/3` | Boundary Maintenance: `N/A /3` | Transition Signature: `2/3`
+* **Key Evidence / Metric:** High-density Neuropixels v1.0 LFP (n=9 probes/animals, 3D CUBIC light-sheet registered to supra-oesophageal atlas), arousal thresholds (n=5), sleep-deprivation homeostasis (n=6), and 8K VGG-19 skin-pattern dimensionality (n=3; PMC10322707, PMID:37380770). — Citation: Pophale A, Shimizu K, Mano T, Iglesias TL, Martin K, Hiroi M, Asada K, Andaluz PG, Van Dinh TT, Meshulam L, Reiter S (2023), 10.1038/s41586-023-06203-4
+* **What Disappeared / Appeared at the Threshold:** During quiet sleep, central LFP quieted without global slow waves while sFL and anterior VL/Subv emitted localized 12-18 Hz spindle-like bursts; roughly hourly (temperature-dependent), ~75-s active sleep bouts switched on wake-like LFP activity (R=0.95 high-freq) and diverse ~60-D waking-like skin-pattern trajectories despite elevated arousal thresholds.
+* **Counter-Example / Blind Spot Triggered:** C103 (requires_narrowing): Brainless, Radially Symmetric Jellyfish (Cassiopea) and Hydra Exhibit Homeostatic Sleep Driven by DNA Damage—Zero Brain, Zero Dreaming; C104 (boundary_condition): Two-Stage REM-Like Sleep Exists in Jumping Spiders—While Untethered Octopus Loggers Reveal Unreported 2 Hz Large-Amplitude Oscillations
+* **Cross-Reference Link:** M007, C010, C053, C058
+
+### Case: Drosophila Cross-Modal Sucrose-vs-Electroshock Motivational Trade-Off & NPF Sensory Dissociation (`M045` | Round 7 | `effective_topology`)
+* **Domain:** Minimal Biological
+* **Rubric Scores:** Recurrence: `1/3` | Global Integration: `1/3` | Boundary Maintenance: `1/3` | Transition Signature: `1/3`
+* **Key Evidence / Metric:** Two-choice fly liquid-food electroshock assay (FLEA) Interaction Time Preference Index, proboscis-event (PE) duration, fluorescent dye ingestion, and 3 genetic NPF manipulations (NPF>Kir2.1, NPF>shits, NPFRc01896) across two wild-type strains (w* Berlin, Canton-S; PMC7888162, PMID:33593351). — Citation: Mishra P, Yang SE, Montgomery AB, Reed AR, Rodan AR, Rothenfluh A (2021), 10.1186/s12915-021-00969-7
+* **What Disappeared / Appeared at the Threshold:** Increasing sucrose (4x) or starvation (6 to 18 h) flipped fly preference onto the high-current well without discounting peripheral shock sensitivity (unlike bitterness), and altered PE duration on the unmanipulated competing well; conversely, three distinct NPF disruptions abolished normal electroshock avoidance while increasing bitter caffeine avoidance.
+* **Counter-Example / Blind Spot Triggered:** C105 (fatal_to_claim): Zero-Neuron Slime Mold (Physarum) Solves the Two-Armed Bandit, Comparative Decoy Valuation & Nutrient Balancing—Plus C. elegans (302 Neurons) Executes Hunger-Gated Threat Trade-Offs; C106 (requires_narrowing): Whole-Brain Drosophila Isoflurane Fragments Neural Ensembles (Unlike Optogenetic Sleep)—While Complex-I ND23 Mutants Suffer 99.2% Isoflurane-Specific Toxicity
+* **Cross-Reference Link:** M006, C011, C058, C072
+

@@ -4,6 +4,7 @@ __pycache__/
 venv/
 .venv/
 data/_round_*_staging.json
+exports/notebooklm/gdrive_sync_manifest.json
 *.log
 *.tmp
 .env
