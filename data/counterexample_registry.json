@@ -2009,6 +2009,458 @@
       ],
       "threat_level": "boundary_condition",
       "what_it_breaks": "Fulfilling Round 4 Synthesizer's positive-control and deuterated-anesthetic audit: Xu et al. (2021, PMID:34163056) demonstrate what rigorous biological quantum-spin evidence actually looks like—purified cryptochrome 4 (ErCRY4) from a night-migratory robin displays measurably greater magnetic sensitivity in vitro than CRY4 from non-migratory chicken or pigeon, mechanistically mapped via site-specific mutations across four successive flavin-tryptophan radical pairs. By stark contrast, PubMed search for deuterated volatile anesthetics yielded ZERO in vivo consciousness/MAC/LORR isotope-substitution studies (only SRS imaging protocol for deuterated propofol, PMID:37060560, and synthetic/equine assays)—reinforcing C028/C054/C055 that quantum-anesthesia claims sit orders of magnitude below the evidentiary standard achieved in avian magnetoreception."
+    },
+    {
+      "citation": {
+        "authors": "Bickel S, Parvizi J",
+        "identifier": "10.1016/j.yebeh.2019.03.051",
+        "source_db": "pubmed",
+        "title": "Electrical stimulation of the human claustrum.",
+        "year": 2019
+      },
+      "counterexample_name": "Core Human Claustrum Unilateral and Bilateral Electrical Stimulation Fails to Disrupt Consciousness (N=5)",
+      "domain": "pharmacological_clinical",
+      "id": "C074",
+      "recommended_revision": "Downgrade M036 from a candidate 'consciousness switch' to an unreplicated N=1 behavioral-arrest case report (possible white-matter/anterior-insula current spread, focal motor/aphasic arrest, or elevated baseline epileptiform frontoparietal h2 synchrony). Do not cite the claustrum as an established human consciousness off-switch.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Patients retained intact subjective awareness and reported evoked sensory experiences relative to sham, contrasting with M036's behavioral arrest and amnesia (no formal efference-copy assay reported).",
+        "global_integration_bottleneck": "Directly breaks M036's claim that focal claustral stimulation shuts down the global workspace: awareness remained intact across all 5 patients even under strong bilateral core stimulation.",
+        "recurrence_feedback_density": "Strong bilateral core claustral perturbation did not collapse wakeful recurrent cortical processing (no loss of awareness); exact CCEP/h2/PCI values not_reported_in_abstract.",
+        "transition_signature": "Fails to reproduce M036's abrupt current-thresholded consciousness-off cliff despite escalating to strong bilateral stimulation inside the claustrum core."
+      },
+      "target_claim": "M036 (Koubeissi et al. 2014, N=1): Electrical stimulation of a single contact between left claustrum and anterior-dorsal insula acts as a small focal on/off switch that reversibly abolishes consciousness.",
+      "target_mechanism_ids": [
+        "M036"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Direct non-replication of M036's single-patient consciousness 'off-switch' claim. Across 5 neurosurgical patients with intracranial electrodes implanted inside the core of the claustrum itself (PubMed PMID:31196825), both unilateral and strong bilateral electrical stimulation evoked sensory subjective experiences and reflexive movements (absent during sham) yet produced ZERO instances of loss of consciousness or lack of subjective awareness. Note also that lateral frontal/SMA negative motor response (NMR) stimulation (Zhou et al. 2022, PMID:34952509, 10.3171/2021.9.JNS211069, N=33) halts speech and hand movement in awake patients without ablating consciousness, underscoring that Koubeissi 2014's contact—positioned between claustrum and anterior-dorsal insula—cannot be attributed uniquely to a claustral consciousness switch without white-matter spread and covert-awareness controls."
+    },
+    {
+      "citation": {
+        "authors": "Chau A, Salazar AM, Krueger F, Cristofori I, Grafman J",
+        "identifier": "10.1016/j.concog.2015.06.017",
+        "source_db": "pubmed",
+        "title": "The effect of claustrum lesions on human consciousness and recovery of function.",
+        "year": 2015
+      },
+      "counterexample_name": "Penetrating TBI Cohort (N=171): Claustrum Lesions Track LOC Duration, Not Frequency or Long-Term Recovery",
+      "domain": "pharmacological_clinical",
+      "id": "C075",
+      "recommended_revision": "Restrict any claustral hypothesis from 'necessary switch for maintaining consciousness' to 'modulator of post-injury awakening/recovery duration and cortical excitability' (also noting Atilgan et al. 2022, PMID:35348621, systematic lesion review).",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not directly measured; long-term neurobehavioral recovery tracked global volume loss rather than claustrum integrity.",
+        "global_integration_bottleneck": "Separates frequency of losing global integration (not linked to claustrum damage) from duration/recovery of regaining it.",
+        "recurrence_feedback_density": "Not directly measured (structural lesion cohort); chronic wakeful survivors with claustrum damage retain functional daily cognition driven by total brain volume rather than claustral sparing.",
+        "transition_signature": "Asymmetric hysteresis/recovery hint: claustrum damage prolongs duration of unconsciousness (return transition) without increasing the incidence of entering unconsciousness (loss transition)."
+      },
+      "target_claim": "M036: Claustrum structural integrity is required to maintain unified waking consciousness.",
+      "target_mechanism_ids": [
+        "M036"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "In 171 combat veterans with penetrating traumatic brain injuries (PubMed PMID:26186439), claustrum damage was associated with the DURATION—but NOT the FREQUENCY—of loss of consciousness (LOC), and total brain volume loss (NOT claustrum lesions) predicted long-term neurobehavioral recovery. This directly breaks any simple 'claustrum = necessary switch for maintaining consciousness' reading of M036, constraining its role at most to recovery/regaining kinetics after acute injury (with the caveat that unilateral/partial TBI lesions cannot fully rule out bilateral redundancy, while pediatric bilateral claustrum-sign cohorts in FIRES/AbNAE/MOGAD [PMID:40496135, N=20] are heavily confounded by diffuse neuroinflammation and seizures in 85% of cases)."
+    },
+    {
+      "citation": {
+        "authors": "Fox KCR, Shi L, Baek S, Raccah O, Foster BL, Saha S, Margulies DS, Kucyi A, Parvizi J",
+        "identifier": "10.1038/s41562-020-0910-1",
+        "source_db": "pubmed",
+        "title": "Intrinsic network architecture predicts the effects elicited by intracranial electrical stimulation of the human brain.",
+        "year": 2020
+      },
+      "counterexample_name": "Whole-Brain iES Mapping (1,537 Sites, N=67): Unimodal Networks Yield Frequent Effects While Transmodal/DMN Sites Are Increasingly Rare and Heterogeneous",
+      "domain": "pharmacological_clinical",
+      "id": "C076",
+      "recommended_revision": "Require all human iES entries (M033, M034, M036) to report denominator hit rates (elicited vs. null trials/contacts) against Fox et al. (2020) network base rates, and stop citing M036 without addressing insula/claustrum exclusion and DMN low yield.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "High-order transmodal self-related reports occur rarely and heterogeneously rather than mapping cleanly onto a uniform switch.",
+        "global_integration_bottleneck": "Inverts the naive 'higher workspace = easier ignition/disruption' intuition: stimulating transmodal/DMN association hubs elicits overt experiential change far less reliably than unimodal sensory-motor cortex.",
+        "recurrence_feedback_density": "Not directly measured via PCI/CCEP; intrinsic resting-state gradient predicts perturbation response probability.",
+        "transition_signature": "Graded hierarchical yield across intrinsic networks rather than a single localized binary hot-switch."
+      },
+      "target_claim": "Round 6 emerging pattern: Transmodal/DMN-coupled cortical stimulation hotspots (aPCu, TPJ, claustrum/AI) serve as uniquely privileged causal switches over unified 'ME' and conscious awareness.",
+      "target_mechanism_ids": [
+        "M033",
+        "M034",
+        "M036"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Across 1,537 cortical iES sites in 67 neurosurgical patients (Nature Human Behaviour, PMID:32632334, PMC7572705—correcting prior venue error), elicited first-person effects follow the principal gradient of functional connectivity: unimodal networks at the base of the cortical hierarchy yield frequent, simple effects, whereas heteromodal and transmodal networks (including DMN) yield increasingly rare, heterogeneous, and complex effects. Note that Agent 1's own M036 text reports Fox 2020's hierarchy rates (somatomotor 55%, visual 52%, salience 50%, DAN 39%, FPCN 32%, limbic 24%, DMN 21%) and notes insula and hippocampus were excluded. Thus, rare dramatic case reports in transmodal/association nodes (M033, M034, M036) sit at the lowest-reliability, highest-heterogeneity end of the human iES distribution—and must NOT be inflated into monolithic switches without base-rate denominators (total null stimulations per site)."
+    },
+    {
+      "citation": {
+        "authors": "Fox KCR, Parvizi J",
+        "identifier": "10.1016/j.brs.2020.10.015",
+        "source_db": "pubmed",
+        "title": "Fidelity of first-person reports following intracranial neuromodulation of the human brain: An empirical assessment of sham stimulation in neurosurgical patients.",
+        "year": 2021
+      },
+      "counterexample_name": "Empirical Sham iES Audit (159 Trials, N=44): Low Overall False-Positive Rate (6.9%), Yet Lingering Carry-Over Effects Confound Unblinded Sequential Trials",
+      "domain": "pharmacological_clinical",
+      "id": "C077",
+      "recommended_revision": "Retain M033 (N=9/9) as higher-credibility than unblinded N=1 reports while explicitly adding randomized sham-interleaving and ISI washout (>2 min) as falsification requirements across M033, M034, and M036. Do not dismiss human iES wholesale as confabulation, and do not accept unblinded N=1 repeat-trial reports without washout controls.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Mild false-positive reports (6.9%) occurred even under zero current—cautioning against unblinded N=1 self-location claims (M034) without randomized sham interleaving.",
+        "global_integration_bottleneck": "Shows true-negative baseline stability (93.1%) during non-perturbed mapping, sharpening focus onto specificity, replication, and carry-over rather than blanket confabulation.",
+        "recurrence_feedback_density": "Not measured; lingering post-stimulation effects indicate slow physiological/perceptual decay across 10-120 s ISIs without epileptiform confabulation.",
+        "transition_signature": "Demonstrates post-veridical hysteresis/carry-over spanning tens of seconds between sequential trials rather than instantaneous zero-memory reset."
+      },
+      "target_claim": "M033/M034/M036 methodological vulnerability: Unblinded human intracranial electrical stimulation reports either reflect pure demand-characteristic confabulation or are completely immune to sham/carry-over artifacts.",
+      "target_mechanism_ids": [
+        "M033",
+        "M034",
+        "M036"
+      ],
+      "threat_level": "boundary_condition",
+      "what_it_breaks": "Double-edged empirical calibration from PubMed BioC full text (PMID:33130019, PMC8720563; note 2020 Epub / 2021 Brain Stimulation issue): across 159 sham stimulations in 44 epilepsy patients (M+/-SD = 3.6+/-3.3/patient), 93% yielded true-negative reports and only 11 false positives occurred (6.9% Type I error rate; restricted to 25% of patients, max 1/patient; IQ uncorrelated, r(30)=0.18, p=0.328; zero outright confabulations). Producer-critical honesty: this caps naive 'patients just confabulate' skepticism at ~6.9%, BUT it simultaneously documents that false positives were frequently lingering effects or post-aura carry-over from immediately preceding veridical stimulations (10-20 s typical ISI; 1-2 min after complex effects). Because M033, M034, and M036 lack blinded sham-interleaved trials and exact ISI/parameter disclosures in retrieved abstracts, single-case repeat-stimulation effects (especially M034 N=1 and M036 N=1) remain vulnerable to lingering physiological/perceptual carry-over."
+    },
+    {
+      "citation": {
+        "authors": "Vesuna S, Kauvar IV, Richman E, Gore F, Oskotsky T, Sava-Segal C, Luo L, Malenka RC, Henderson JM, Nuyujukian P, Parvizi J, Deisseroth K",
+        "identifier": "10.1038/s41586-020-2731-9",
+        "source_db": "pubmed",
+        "title": "Deep posteromedial cortical rhythm in dissociation.",
+        "year": 2020
+      },
+      "counterexample_name": "Dissociation Tracks a Conserved 1-3 Hz HCN1-Dependent Rhythm in Deep Layer 5 Retrosplenial / Posteromedial Cortex With Thalamocortical Inversion",
+      "domain": "pharmacological_clinical",
+      "id": "C078",
+      "recommended_revision": "Link M033 explicitly to Vesuna et al. (2020) and re-frame posteromedial bodily-self dissociation as a distributed L5 PMC/RSC-thalamic 1-3 Hz decoupling regime (dynamical_regime) rather than an isolated anterior precuneus node. Test whether M033's aPCu stimulation induces a 1-3 Hz PMC rhythm and fronto-thalamic uncoupling.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Causally reproduces dissociation-like behavioral uncoupling of stimulus detection from affective response in mice (via L5 RSC optogenetics) and human self-reported dissociation (via homologous deep PMC stimulation).",
+        "global_integration_bottleneck": "Dissociation emerges from selective thalamocortical decoupling rather than global cortical silence, narrowing M033/M034's missing integration axis.",
+        "recurrence_feedback_density": "Reveals state-dependent splitting of recurrent loops: preserved retrosplenial-thalamic 1-3 Hz locking coexists with uncoupling/inverse correlation from frontally projecting thalamic nuclei.",
+        "transition_signature": "HCN1-dependent low-frequency (1-3 Hz) oscillatory phase transition switches the PMC-thalamic circuit into a dissociative dynamical regime."
+      },
+      "target_claim": "M033/M034: Reversible dissociation of bodily 'ME' is localized specifically to anterior precuneus (aPCu) or right angular gyrus (TPJ) cortical hubs.",
+      "target_mechanism_ids": [
+        "M033",
+        "M034"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Cross-species causal evidence (co-authored by M033's own senior authors Parvizi and Deisseroth; PubMed PMID:32939091) shows that dissociative decoupling of stimulus detection from affective/self response under ketamine/PCP—and pre-seizure dissociation in a human epilepsy patient—is driven by a localized 1-3 Hz dynamical rhythm in deep layer 5 retrosplenial cortex (homologous human deep posteromedial cortex), requiring local HCN1 pacemakers. Crucially, four-probe recordings revealed rhythmic coupling with anatomically connected thalamus alongside UNCOUPLING and inverse correlation with frontally projecting thalamic nuclei. Thus, M033's bodily-self detachment reflects a wider posteromedial-thalamic oscillatory decoupling regime (dynamical_regime, extending beyond aPCu surface anatomy into retrosplenial cortex and HCN1 channel biophysics) rather than an anatomically static 'aPCu bodily-ME module.'"
+    },
+    {
+      "citation": {
+        "authors": "Lenggenhager B, Tadi T, Metzinger T, Blanke O",
+        "identifier": "PMID:17717189",
+        "source_db": "pubmed",
+        "title": "Video ergo sum: manipulating bodily self-consciousness.",
+        "year": 2007
+      },
+      "counterexample_name": "Virtual-Reality Multisensory Conflict Induces Out-of-Body Self-Mislocalization in Healthy Brains Without Cortical Stimulation or Lesions",
+      "domain": "pharmacological_clinical",
+      "id": "C079",
+      "recommended_revision": "Reframe M033 and M034 as perturbations injecting conflicting proprioceptive/vestibular/visual error signals into a distributed dynamic bodily-reference network—NOT as discoveries of a static anatomical 'soul/self-location switch.'",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Causally shifts felt self-location outside physical body borders in healthy humans via sensory conflict alone, showing Boundary Maintenance is an active inferential variable rather than a fixed anatomical container.",
+        "global_integration_bottleneck": "Intact unified waking consciousness persists while visual and somatosensory frames of reference diverge, proving spatial 'ME' location is separable from wakeful global broadcast.",
+        "recurrence_feedback_density": "Not measured directly (behavioral VR paradigm); intact baseline thalamocortical recurrence suffices to produce full spatial self-dislocation.",
+        "transition_signature": "Not measured as a sharp cliff; driven by sustained visuo-tactile spatiotemporal synchrony vs. conflict."
+      },
+      "target_claim": "M034 (Blanke 2002) & M033 (Lyu 2023): Direct intracranial electrical perturbation of TPJ/aPCu uniquely isolates the neural locus of out-of-body spatial self-location.",
+      "target_mechanism_ids": [
+        "M034",
+        "M033"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Authored by M034's own senior author (O. Blanke; Science, PubMed PMID:17717189, DOI not_returned_by_pubmed; independently corroborated by Ehrsson 2007, Science, PMID:17717177): healthy adults with intact, unstimulated brains experience mislocalization of the conscious self toward a virtual body outside their physical bodily borders solely from conflicting visual-somatosensory input in VR. This refutes interpreting M034/M033 as locating a fixed anatomical 'self-location module'—instead, spatial 'ME' location is a dynamically updated, online multisensory inference that can be shifted purely from peripheral sensory conflict without altering TPJ or aPCu hardware."
+    },
+    {
+      "citation": {
+        "authors": "Feinstein JS, Khalsa SS, Salomons TV, Prkachin KM, Frey-Law LA, Lee JE, Tranel D, Rudrauf D",
+        "identifier": "10.1007/s00429-014-0986-3",
+        "source_db": "pubmed",
+        "title": "Preserved emotional awareness of pain in a patient with extensive bilateral damage to the insula, anterior cingulate, and amygdala.",
+        "year": 2016
+      },
+      "counterexample_name": "Patient Roger: Preserved—and Excessive—Emotional Awareness of Pain Despite Extensive Bilateral Insula, ACC, and Amygdala Destruction",
+      "domain": "pharmacological_clinical",
+      "id": "C080",
+      "recommended_revision": "Explicitly drop any necessity claim that posterior/anterior insula or ACC are required for human conscious pain or pain suffering. Reconcile M035's 10% operculo-insular stimulation yield with Roger's preserved/excessive pain by modeling parallel subcortical/somatosensory (SII/SI/thalamus/brainstem) pain pathways and treating Berthier 1988's pain asymbolia as likely involving white-matter disconnection or asymmetric hemispheric lesion effects rather than pure cortical insula loss.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Preserved—even heightened—affective self-tagging of bodily threat/damage ('ME hurting'), directly refuting insular/ACC necessity for affective pain boundarying.",
+        "global_integration_bottleneck": "Conscious pain experience reaches verbal self-report, facial expression, vocalization, and protective withdrawal despite destruction of classic limbic pain-matrix hubs.",
+        "recurrence_feedback_density": "Not measured via PCI/CCEP; intact behavioral and autonomic pain dynamics persist without bilateral core insula-ACC-amygdala loops.",
+        "transition_signature": "Not measured; shows regulatory disinhibition (heightened affective reactivity) rather than a lost pain-off switch."
+      },
+      "target_claim": "M035 & companion Berthier et al. (1988): The insula (and ACC) constitute the critical cortical substrate necessary for experiencing somatic pain and its emotional suffering ('ME hurting').",
+      "target_mechanism_ids": [
+        "M035"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Direct fatal counter-evidence to the necessity claim in M035 and its companion Berthier et al. (1988, pain asymbolia, N=6). Patient Roger—carrying extensive bilateral lesions encompassing the core limbic 'pain matrix' (insula, anterior cingulate cortex, and amygdala; PubMed PMID:25577137)—retained intact and at times EXCESSIVE pain experience and suffering across EVERY measured dimension: self-report, facial expression, vocalization, withdrawal reaction, and autonomic response. Rather than being necessary to generate conscious pain affect, these regions may serve regulatory/inhibitory modulation of pain experience (directly flipping Berthier 1988's lesion-induced asymbolia prediction)."
+    },
+    {
+      "citation": {
+        "authors": "Philippi CL, Feinstein JS, Khalsa SS, Damasio A, Tranel D, Landini G, Williford K, Rudrauf D",
+        "identifier": "10.1371/journal.pone.0038413",
+        "source_db": "pubmed",
+        "title": "Preserved self-awareness following extensive bilateral brain damage to the insula, anterior cingulate, and medial prefrontal cortices.",
+        "year": 2012
+      },
+      "counterexample_name": "Patient Roger (~90% Bilateral Insula & ~99% ACC Destroyed) Retains Intact Core, Extended, and Introspective Self-Awareness",
+      "domain": "pharmacological_clinical",
+      "id": "C081",
+      "recommended_revision": "Reject insula/ACC/mPFC necessity for Core or Extended self-awareness across Rounds 5-6 synthesis (also constraining C069 Fischer 2016's brainstem-AI/pACC connectivity interpretation). Model 'ME'-ness as multiply realizable / redundantly distributed across somatosensory, brainstem, and distributed cortical networks.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Direct refutation of insular/ACC necessity for Boundary Maintenance: mirror self-recognition, contextual photo recognition (32/32), Tickle Test agency, and Self-Agency Judgment all survived (50% face-only caveat noted).",
+        "global_integration_bottleneck": "Maintains unified, verbally reportable Core, Extended, and Introspective self-awareness without canonical salience-network (AI/ACC) hubs.",
+        "recurrence_feedback_density": "Not measured via PCI/CCEP; intact self-awareness operates despite ~90% bilateral insula and ~99% bilateral ACC ablation.",
+        "transition_signature": "Not measured (chronic lesion stability); note <10% residual left dorsal anterior insula island remains as a theoretical plasticity caveat acknowledged and judged implausible by authors."
+      },
+      "target_claim": "M035/M036/M037 & broader insula-centric 'ME' hypotheses: Insular cortex, ACC, and mPFC are strictly necessary for human core self-awareness, agency, and visceral-interoceptive selfhood.",
+      "target_mechanism_ids": [
+        "M035",
+        "M036",
+        "M037"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Volumetric MRI and neuropsychological assessment in Patient Roger (PubMed PMID:22927899, PMC3425501 OA full text) quantify massive bilateral destruction: 0% right anterior insula, 0% right posterior insula, 0% right ACC; only 26.8% (+/-1 SD: 20.6-32.0%) left anterior insula, 12.3% (10.5-14.8%) left posterior insula (~22% left insula total), and <1% left ACC (BA24) remaining—equating to ~90% bilateral insular loss and ~99% bilateral ACC loss, plus extensive mPFC and MTL damage. Yet Core SA (100% contextual photo self-recognition across 32 photos on both days, intact mirror self-recognition, Tickle Test feeling of agency, and Self-Agency Judgment Task), Extended SA, and Introspective SA all remained fundamentally intact (producer-critical caveat: isolated face-only self-recognition without context was 50% [8/16] vs. 75% [6/8] family members, reflecting partial visual/amnesic deficits rather than abolished selfhood). Together with Khalsa et al. (2009, PMID:19881506) showing intact heartbeat awareness via somatosensory skin afferents, this is fatal to treating the insula/ACC/mPFC triad as necessary hardware for human 'ME'-ness."
+    },
+    {
+      "citation": {
+        "authors": "Starr CJ, Sawaki L, Wittenberg GF, Burdette JH, Oshiro Y, Quevedo AS, Coghill RC",
+        "identifier": "10.1523/JNEUROSCI.5173-08.2009",
+        "source_db": "pubmed",
+        "title": "Roles of the insular cortex in the modulation of pain: insights from brain lesions.",
+        "year": 2009
+      },
+      "counterexample_name": "Two Additional Insular-Lesion Patients Show Heightened Pain Intensity Ratings and Elevated Ipsilateral SI Activation",
+      "domain": "pharmacological_clinical",
+      "id": "C082",
+      "recommended_revision": "Narrow M035 to distinguish 'evoked-pain sufficiency at 10% of posterior-insula/medial-operculum stimulation sites' from 'exclusive cortical necessity'—explicitly integrating Starr 2009 (N=2), Feinstein 2016 (Roger), and elevated SI compensation.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Preserved—and hyper-reactive—tagging of noxious bodily insult without insular cortex.",
+        "global_integration_bottleneck": "Pain remains subjectively available and reportable without detectable insular BOLD activation.",
+        "recurrence_feedback_density": "Loss of insular tissue elevates ipsilateral SI reactivity rather than silencing cortical nociceptive processing.",
+        "transition_signature": "Not measured; demonstrates compensatory disinhibition/gain elevation rather than binary loss of pain."
+      },
+      "target_claim": "M035 / Berthier 1988: Extensive insular cortex damage abolishes or blunts acute pain perception.",
+      "target_mechanism_ids": [
+        "M035"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Rules out the objection that Patient Roger (C080/C081) is an unreplicable single-patient outlier. In two additional patients with extensive insular lesions and no detectable insular fMRI activity (PubMed PMID:19261863), acute experimental noxious stimuli produced: (1) substantially HIGHER pain intensity ratings than age-matched controls, (2) dramatically elevated primary somatosensory cortex (SI) activation ipsilateral to the lesioned insula, and (3) intact subjective ability to evaluate pain. This directly contradicts M035's 0%-SI-pain framing as proof that insula is the sole pain generator, showing instead that cortical pain can be generated—and amplified—via SI/cognitive-modulatory reorganization when insula is destroyed."
+    },
+    {
+      "citation": {
+        "authors": "Liberati G, Klocker A, Safronova MM, Ferrao Santos S, Ribeiro Vaz JG, Raftopoulos C, Mouraux A",
+        "identifier": "10.1371/journal.pbio.1002345",
+        "source_db": "pubmed",
+        "title": "Nociceptive Local Field Potentials Recorded from the Human Insula Are Not Specific for Nociception.",
+        "year": 2016
+      },
+      "counterexample_name": "Human Intracerebral Insular LFPs (47 Sites) Respond Identically to Nociceptive, Vibrotactile, Auditory, and Visual Stimuli",
+      "domain": "pharmacological_clinical",
+      "id": "C083",
+      "recommended_revision": "Flag reverse-inference risk in M035: require modality-matched salience controls (equally salient auditory/vibrotactile/vestibular pulses) and report the 90% non-pain stimulation outcomes inside posterior insula/medial operculum alongside Mazzola 2014's vestibular overlap.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Conflates general sensory/vestibular salience with pain-specific homeostatic damage tagging.",
+        "global_integration_bottleneck": "Reclassifies posterior insular responses as generic multimodal salience signaling rather than a pain-specific broadcast channel.",
+        "recurrence_feedback_density": "Not measured via PCI/directionality; multisensory LFP convergence occurs locally in both anterior and posterior insula.",
+        "transition_signature": "Not measured; shows overlapping stimulus responses across modalities rather than pain-selective ignition."
+      },
+      "target_claim": "M035: Direct posterior insular / medial opercular responses uniquely instantiate a pain-specific cortical module.",
+      "target_mechanism_ids": [
+        "M035"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Direct human iEEG audit across 47 insular recording sites (PubMed PMID:26734726) proves that nociceptive AND non-nociceptive vibrotactile, auditory, and visual stimuli all elicit consistent LFPs in both posterior and anterior insula with matching spatial distributions. Compounded by M035's own 90% null yield inside posterior insula/medial operculum and Mazzola et al.'s (2014, PMID:25142204, 10.1002/ana.24252) finding that 7.6% of 541 evoked insular sensations across 642 stimulations are VESTIBULAR (centered on the exact same granular/postcentral posterior insula), posterior insular activity reflects multimodal bodily salience rather than a pain-dedicated consciousness module (also echoing Mouraux's critique of Segerdahl 2015, PMID:26401267)."
+    },
+    {
+      "citation": {
+        "authors": "Levakov G, Ganor S, Avidan G",
+        "identifier": "10.1002/hbm.26436",
+        "source_db": "pubmed",
+        "title": "Reliability and validity of brain-gastric phase synchronization.",
+        "year": 2023
+      },
+      "counterexample_name": "Gastric-Brain Replication Audit (N=43): Confound Regression Shrinks Network by 94.2% and Within-Subject Test-Retest Reliability of PLV Collapses to Zero (r = -0.14)",
+      "domain": "pharmacological_clinical",
+      "id": "C084",
+      "recommended_revision": "Downgrade M037's global_integration_bottleneck score from 2 to null (or 1, heavily qualified) and mark M037 as unconfirmed/artifact-exposed until replicated with full motion/non-GM/PetCO2 regression and validated within-subject test-retest reliability (e.g., ICC > 0.5).",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Null reliability bounds any correlation between resting gastric-BOLD PLV and subjective interoception, body ownership, or 'ME'-ness near zero.",
+        "global_integration_bottleneck": "94.2% of claimed cortical spatial extent (19.89% -> 1.16% of GM) vanishes under rigorous motion/non-GM/cardiac confound control, collapsing M037's cross-RSN 'network' claim.",
+        "recurrence_feedback_density": "EGG-brain PLV shows zero run-to-run reliability (r(21) = -0.14, p = 0.54), preventing valid inference of stable visceral-cortical recurrent coupling.",
+        "transition_signature": "Not measured; excludes 24% of runs and lacks state-contrast reliability across wake vs. sleep/anesthesia."
+      },
+      "target_claim": "M037 (Rebollo et al. 2018, N=30): Phase-locking between the 0.047 Hz gastric rhythm and resting BOLD fMRI defines a robust, reproducible 12-node cortical visceral-anchor network.",
+      "target_mechanism_ids": [
+        "M037"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Devastating independent replication and reliability audit using 43 subjects with multi-run concurrent EGG, fMRI, and pulse oximetry plus a highly sampled individual (PubMed PMID:37528686, PMC10472921 OA full text): (1) strict confound regression (non-GM signals, head motion, cardiac artifacts) shrank significant gastric-coupled voxels by 94.2%—from 25,504 voxels (19.89% of GM) down to 1,491 voxels (1.16% of GM); (2) spatial overlap with Rebollo & Tallon-Baudry (2022) was tiny (GSR: Dice = 0.035, p = 0.03; No GSR: Dice = 0.114, p = 0.002); (3) within-subject test-retest reliability of EGG-brain PLV was statistically indistinguishable from zero both inside significant gastric voxels (r(21) = -0.14, p = 0.54) and across the GM mask (r(21) = -0.08, p = 0.71; Schaefer-100 between-pair mean = 0.003 +/- 0.136, t(1033) = 0.762, p = 0.446)—EVEN THOUGH EGG peak frequency alone was reliable across months/setups (r(14) = 0.74, p < 0.01) and BOLD FC alone was reliable (t(1033) = 10.89, p < 0.01); and (4) 24% of runs (29/122) were excluded for poor EGG quality with BMI restricted to 18-25. Because reliability caps valid correlation with any external variable, M037 cannot serve as a stable individual-level anchor for 'ME'-ness."
+    },
+    {
+      "citation": {
+        "authors": "Tong Y, Hocke LM, Fan X, Janes AC, Frederick Bd",
+        "identifier": "10.3389/fnhum.2015.00285",
+        "source_db": "pubmed",
+        "title": "Can apparent resting state connectivity arise from systemic fluctuations?",
+        "year": 2015
+      },
+      "counterexample_name": "Systemic Non-Neuronal Low-Frequency Oscillations (sLFOs, 0.01-0.15 Hz) With Vascular Transit Delays Reproduce Canonical RSNs and DMN (R = 0.83)",
+      "domain": "pharmacological_clinical",
+      "id": "C085",
+      "recommended_revision": "Require simultaneous peripheral NIRS/photoplethysmography, end-tidal CO2 (PetCO2), and arterial-to-venous delay regression (cf. Tong 2015) before accepting any delayed 0.04-0.05 Hz BOLD network as neuronal visceral coupling.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Not measured; systemic vascular transit waves carry no self/world representational content.",
+        "global_integration_bottleneck": "Produces spatially coherent, symmetric cross-network RSN/DMN patterns (real-vs-synthetic DMN R = 0.83) purely from systemic physiological drift.",
+        "recurrence_feedback_density": "Demonstrates that multi-second delayed phase correlation at 0.01-0.15 Hz arises passively from unidirectional arterial-to-venous blood transit—zero neural feedback loops required.",
+        "transition_signature": "Not measured; passive circulatory wave propagation mimics delayed cortical network structure during steady-state rest."
+      },
+      "target_claim": "M037: A ~0.047 Hz resting-state BOLD network with systematic ~3.3 s regional phase delays necessarily reflects neuronal visceral-cortical phase synchronization.",
+      "target_mechanism_ids": [
+        "M037"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Direct physiological confound mechanism matching M037's exact frequency and lag profile (PubMed PMID:26029095, PMC4432665 OA full text; reinforcing C063 Wise 2004 PetCO2 critique): systemic non-neuronal low-frequency oscillations (sLFOs, 0.01-0.15 Hz—encompassing 0.047 Hz) propagate through cerebral vasculature over ~6-9 s carotid-to-jugular transit times, creating systematic multi-second delays between brain regions. Synthetic BOLD datasets (N=11) built solely from subject-specific sLFOs—zero neuronal activity—reproduced most of the 8 canonical RSNs via group ICA above template threshold (R > 0.25: recursive synthetic R = 0.32-0.60, peripheral NIRS-derived synthetic R = 0.26-0.42 vs. real R = 0.48-0.86), and PCC-seeded synthetic DMN matched the real DMN at R = 0.83. Because M037 lacks end-tidal CO2 (PetCO2), peripheral NIRS, and carotid-to-venous lag regression, its 0.047 Hz / ~3.3 s delayed connectivity pattern cannot cleanly separate neuronal gastric entrainment from systemic vasomotor/blood-transit waves."
+    },
+    {
+      "citation": {
+        "authors": "Rebollo I, Tallon-Baudry C",
+        "identifier": "10.1523/JNEUROSCI.1285-21.2021",
+        "source_db": "pubmed",
+        "title": "The Sensory and Motor Components of the Cortical Hierarchy Are Coupled to the Rhythm of the Stomach during Rest.",
+        "year": 2022
+      },
+      "counterexample_name": "Larger-Sample Follow-Up by M037's Own Authors (N=63): 67% of Gastric Network Is Unimodal Sensory-Motor/Visual With Little Transmodal/Cognitive Coupling",
+      "domain": "pharmacological_clinical",
+      "id": "C086",
+      "recommended_revision": "Explicitly incorporate Rebollo & Tallon-Baudry (2022) alongside M037 so the gastric network is restricted to unimodal sensory-motor/metabolic coupling (not transmodal/DMN 'ME' selfhood), while flagging C084's zero test-retest reliability and C085's sLFO confound.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Consistent at most with low-level metabolic/homeostatic/sensory-motor scaffolding (<=1), NOT higher-order transmodal self-modeling.",
+        "global_integration_bottleneck": "Severely narrows cross-network integration: cognitive and transmodal workspace networks show little gastric coupling (67% confined to somato-motor-auditory + visual RSNs).",
+        "recurrence_feedback_density": "Undirected slow (0.05 Hz) resting coupling remains largely restricted to unimodal sensory-motor cortex rather than transmodal frontoparietal/DMN loops.",
+        "transition_signature": "Not measured (steady-state resting fMRI)."
+      },
+      "target_claim": "M037: The gastric resting-state network broadly anchors transmodal cognitive/self-referential networks (such as DMN and anterior insula salience) underlying 'ME'-ness.",
+      "target_mechanism_ids": [
+        "M037"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Internal narrowing by M037's own authors in a larger cohort (N=63; PubMed PMID:35074866): 67% of the gastric network resides inside primary unimodal sensory-motor RSNs—38% somato-motor-auditory and 29% visual (plus granular insula and minor piriform cortex)—whereas LITTLE gastric-brain coupling occurs in cognitive networks and transmodal regions (the very networks typically linked to autobiographical/narrative 'ME' self-modeling). Note also that acute taVNS (Muller et al. 2022, PMID:36067977) can modulate NTS-midbrain-cortical stomach-brain coupling alongside hunger ratings, linking the effect more closely to metabolic/homeostatic feeding state than to a unified self-awareness switch."
+    },
+    {
+      "citation": {
+        "authors": "Grady FS, Graff SA, Resch JM, Geerling JC",
+        "identifier": "10.1152/jn.00318.2022",
+        "source_db": "pubmed",
+        "title": "Parabrachial-insular stimulation does not wake mice.",
+        "year": 2023
+      },
+      "counterexample_name": "Optogenetic Stimulation of Parabrachial-Insular Axons Fails to Alter Cortical EEG or Awaken Mice",
+      "domain": "pharmacological_clinical",
+      "id": "C087",
+      "recommended_revision": "Sever the assumed direct KF/PBN->insula arousal arrow between M038/C069 and M035. Attribute PBN arousal recovery strictly to non-insular ascending relays (BF, LH, thalamus, SuM) until causal human tract-specific tests exist.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Despite a trend toward aversion, direct PB->insula stimulation produced no statistically significant RTPP avoidance, separating interoceptive projection from overt behavioral valence/wakefulness.",
+        "global_integration_bottleneck": "Cleanly dissociates brainstem arousal routing (subcortical BF/LH/thalamus/SuM) from direct interoceptive PB->insula signaling.",
+        "recurrence_feedback_density": "Activating the direct PB->insular cortical pathway fails to modulate cortical EEG rhythm or reinstate wakeful cortical dynamics.",
+        "transition_signature": "Fails to trigger sleep-to-wake EEG transition; contrasts with Luo 2018 where pan-PBN activation accelerates emergence (recovery) without altering anesthetic induction (asymmetric hysteresis)."
+      },
+      "target_claim": "M038/C069 -> M035 implied bridge: Ascending glutamatergic projections from the parabrachial/Kolliker-Fuse hub directly to the insular cortex drive cortical EEG arousal and wakefulness.",
+      "target_mechanism_ids": [
+        "M038",
+        "M035"
+      ],
+      "threat_level": "requires_narrowing",
+      "what_it_breaks": "Directly breaks the hypothesized anatomical bridge connecting Round 6's brainstem hub (M038 KF/PBN, C069 Fischer 2016) to its cortical insula hub (M035). Using optogenetics and video-EEG in mice (PubMed PMID:36542422), stimulating glutamatergic parabrachial (PB) axons terminating in the midinsular cortex NEITHER altered cortical EEG NOR awakened mice—nor significantly shifted real-time place preference (RTPP). Contrast this with pan-PBN chemogenetic activation (Luo et al. 2018, PMID:30564094, PMC6288364), which shortened recovery from propofol/isoflurane anesthesia (without affecting induction) by recruiting prefrontal cortex, basal forebrain, lateral hypothalamus, thalamus, and supramammillary nucleus. Thus, PB-driven wakefulness routes through subcortical/thalamic/basal-forebrain arousal relays—NOT the direct PB->insula interoceptive projection."
+    },
+    {
+      "citation": {
+        "authors": "Lempka SF, Malone DA, Hu B, Baker KB, Wyant A, Ozinga JG, Plow EB, Pandya M, Kubu CS, Ford PJ, Machado AG",
+        "identifier": "10.1002/ana.24927",
+        "source_db": "pubmed",
+        "title": "Randomized clinical trial of deep brain stimulation for poststroke pain.",
+        "year": 2017
+      },
+      "counterexample_name": "Double-Blind Randomized Placebo-Controlled DBS Trial for Chronic Pain Fails Primary and Secondary Endpoints (N=10)",
+      "domain": "pharmacological_clinical",
+      "id": "C088",
+      "recommended_revision": "Downgrade M038 confidence/causal weight to strictly exploratory historical feasibility (unblinded, mixed-target N=6, zero placebo separation) and note Coffey 2001 (N=196/N=50) & Lempka 2017 (blinded RCT negative primary endpoint) as the benchmark standard.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Exposes decoupling between affective suffering modulation (some MADRS/BDI/affective shifts in Lempka 2017) and primary sensory pain-disability endpoints, proving open-label pain relief (3/6 in M038) cannot stand without blinded sham control.",
+        "global_integration_bottleneck": "Not measured; neither study captures EEG/PCI or consciousness broadcast metrics.",
+        "recurrence_feedback_density": "Not measured in either M038 or blinded pain-DBS clinical endpoints.",
+        "transition_signature": "Fails randomized ON/OFF blinded threshold separation despite prior open-label optimism."
+      },
+      "target_claim": "M038 (Young et al. 1992, N=6 unblinded): Chronic KF/parabrachial electrical stimulation achieves 50% (3/6) excellent clinical relief of intractable pain, establishing causal human pain gating.",
+      "target_mechanism_ids": [
+        "M038"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Exposes severe open-label/placebo/expectation inflation in small-N unblinded pain-DBS case series like M038 (N=6 mixed KF/PBN + PAG/PVG/VPM stimulation). In a prospective, double-blind, randomized, placebo-controlled crossover trial of bilateral VS/ALIC DBS for poststroke pain (PubMed PMID:28380672; 10 enrolled, 9 completed; 3 mo active vs. 3 mo sham), active DBS FAILED both primary (>=50% PDI improvement in 50% of patients) and secondary endpoints—even while shifting affective measures (MADRS, BDI, affective pain ratings). Independently, Coffey (2001, PMID:15102250, two FDA multicenter pain-DBS trials: Model 3380 N=196 and Model 3387 N=50) showed that NEITHER multicenter trial met prospectively defined success criteria (>=50% of patients with >=50% pain relief at 1 yr), preventing FDA approval. Without blinded ON/OFF sham control and solo-target isolation, M038's 3/6 open-label pain-relief claim provides weak causal evidence."
+    },
+    {
+      "citation": {
+        "authors": "Rampil IJ, Mason P, Singh H",
+        "identifier": "PMID:8466071",
+        "source_db": "pubmed",
+        "title": "Anesthetic potency (MAC) is independent of forebrain structures in the rat.",
+        "year": 1993
+      },
+      "counterexample_name": "MAC (Surgical Immobility) Is Independent of the Forebrain and Governed by the Spinal Cord (Decerebration, Goat Bypass & Opioid RCTs)",
+      "domain": "pharmacological_clinical",
+      "id": "C089",
+      "recommended_revision": "Downgrade M039's transition_signature score from 2 (direct_measurement) to null (not_measured for consciousness; reclassify strictly as spinal/descending-analgesia MAC assay). Do not place M039 alongside CL thalamic arousal (M025) as a consciousness-transition gate without isolated-forearm or TMS-EEG PCI measurements.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Reflects spinal/brainstem analgesia suppressing noxious-incision withdrawal—NOT modulation of subjective selfhood or awareness.",
+        "global_integration_bottleneck": "Completely decoupled: global workspace ignition and cortical integration are irrelevant to MAC, which operates via spinal motor-neuron/nociceptive-reflex suppression.",
+        "recurrence_feedback_density": "Completely decoupled: forebrain ablation leaves MAC intact (P=0.14), proving MAC does not measure thalamocortical or long-range cortical recurrent feedback.",
+        "transition_signature": "FATAL to M039's direct_measurement score of 2 on transition_signature: a 71% population MAC shift tracks descending analgesic modulation of a spinal reflex threshold (analogous to remifentanil's 91% MAC drop), NOT a consciousness-state phase transition."
+      },
+      "target_claim": "M039 (Roizen et al. 1985, N=33 RCT): Preoperative PAG stimulation cuts halothane (+60% N2O) MAC by ~71% (0.51+/-0.02% -> 0.15+/-0.05%, p<0.001), evidencing causal brainstem gating of anesthetic loss of consciousness.",
+      "target_mechanism_ids": [
+        "M039"
+      ],
+      "threat_level": "fatal_to_claim",
+      "what_it_breaks": "Classic fatal anesthesiology refutation of interpreting MAC as a proxy for cortical consciousness/awareness gating. In 14 rats (PubMed PMID:8466071, DOI not_returned_by_pubmed), histologically validated precollicular aspiration decerebration—completely removing the forebrain—produced ZERO change in isoflurane MAC compared to controls (1.26+/-0.14% baseline vs. 1.30+/-0.25% control, P = 0.14, up to 11 h post-decerebration; later confirmed after hypothermic spinal cord transection in Rampil 1994, PMID:8141455). Independently, Antognini & Schwartz (1993, PMID:8267200) used carotid-jugular bypass in 6 goats to anesthetize the brain preferentially: cerebral isoflurane MAC jumped from 1.2+/-0.3% (baseline) to 2.9+/-0.7% (brain-only), returning to 1.3+/-0.1% post-bypass—proving volatile-anesthetic immobility is overwhelmingly SPINAL. Furthermore, Lang et al. (1996, PMID:8873541, N=220 RCT) proved remifentanil slashes isoflurane MAC by 77% (at 1.37 ng/mL) and 91% (at 32 ng/mL) purely via descending/spinal opioid analgesia while failing to provide adequate anesthesia alone. Therefore, M039's 71% halothane MAC reduction after PAG stimulation (a canonical descending opioid/antinociceptive hub) measures descending spinal reflex suppression—NOT a consciousness transition switch."
+    },
+    {
+      "citation": {
+        "authors": "Linassi F, Zanatta P, Tellaroli P, Ori C, Carron M",
+        "identifier": "10.1016/j.bja.2018.02.019",
+        "source_db": "pubmed",
+        "title": "Isolated forearm technique: a meta-analysis of connected consciousness during different general anaesthesia regimens.",
+        "year": 2018
+      },
+      "counterexample_name": "Isolated Forearm Technique Meta-Analysis (22 Studies, N=1,131): 34.8% Show Connected Consciousness Under Intended General Anesthesia",
+      "domain": "pharmacological_clinical",
+      "id": "C090",
+      "recommended_revision": "Mandate covert-awareness probing (IFT in anesthesia; active fMRI/EEG command-following or multi-site PCImax in clinical arrest) before accepting any behavioral-arrest (M036) or MAC-reduction (M039) paradigm as evidence of lost conscious experience.",
+      "round": 6,
+      "rubric_decoupling": {
+        "boundary_maintenance_me": "Patients comprehend verbal commands and execute volitional hand squeezes during clinically 'anesthetized' surgery without postoperative explicit recall (decoupling real-time agency from episodic memory encoding).",
+        "global_integration_bottleneck": "Exposes a 34.8% false-negative rate for overt clinical unresponsiveness/immobility in detecting connected consciousness during anesthesia.",
+        "recurrence_feedback_density": "Not directly measured; intact sensorimotor command-following implies preserved conscious cortical responsiveness hidden behind behavioral/motor suppression.",
+        "transition_signature": "Clinically 'anesthetized' thresholds (MAC, routine ABM guidance) do not cleanly demarcate a unified consciousness-off cliff."
+      },
+      "target_claim": "M036 (overt behavioral arrest) & M039 (anesthetic immobility MAC): Absence of spontaneous movement or noxious-incision withdrawal validates loss of unified conscious experience.",
+      "target_mechanism_ids": [
+        "M036",
+        "M039"
+      ],
+      "threat_level": "methodological_artifact",
+      "what_it_breaks": "Systematic review and meta-analysis of the isolated forearm technique (IFT)—the gold-standard probe of connected consciousness during general anesthesia—across 22 adult studies (N=1,131; PubMed PMID:29935574): 393 of 1,131 patients (34.8%) executed positive IFT command-following responses during intended general anesthesia (19.7% [95% CI 17.5-22.1%] during induction; 31.2% [95% CI 27.8-34.8%] during maintenance; 16 of 34 regimens inadequate). Inhalational (0.51 [0.38-0.65]) and IV (0.52 [0.26-0.77]) overall rates were comparable, and processed-EEG brain-monitor guidance failed to abolish responses (maintenance ABM-guided 0.57 [0.34-0.77] vs. non-ABM 0.19 [0.09-0.37]). Paralleling C024 (Bodien 2024 in DoC), this proves that neither surgical immobility/MAC (M039) nor overt unresponsiveness lacking covert command-following (M036) establishes unconsciousness—exposing an acute reportability blind spot across ALL 7 Round 6 entries."
     }
   ]
 }

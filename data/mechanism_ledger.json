@@ -1863,6 +1863,424 @@
       },
       "species_or_population": "Human adults (n=8 long-term Tibetan Buddhist practitioners, 10,000-50,000 h / 15-40 yr; n=10 student controls, 1 wk training)",
       "what_disappeared_or_appeared": "Long-term practitioners exhibited elevated baseline gamma (25-42 Hz) / slow (4-13 Hz) power ratio over medial frontoparietal scalp sites before meditation; during compassion practice, high-amplitude 25-42 Hz oscillations, lateral frontoparietal phase-synchrony, and gamma/slow ratio rose sharply across most scalp electrodes and remained elevated above initial baseline post-meditation."
+    },
+    {
+      "case_name": "Direct Awake Human Anterior Precuneus (aPCu) Electrical Stimulation Detaching Bodily 'ME'",
+      "citation": {
+        "authors": "Lyu D, Stieger JR, Xin C, Ma E, Lusk Z, Aparicio MK, Werbaneth K, Perry CM, Deisseroth K, Buch V, Parvizi J",
+        "identifier": "10.1016/j.neuron.2023.05.013",
+        "source_db": "pubmed",
+        "title": "Causal evidence for the processing of bodily self in the anterior precuneus.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "Focal electrical stimulation of an anterior precuneus (aPCu) hot zone—situated outside canonical default mode network (DMN) boundaries yet reciprocally coupled with it—causally perturbs the bodily self's spatial point of reference across all tested patients (9/9), isolating physical/spatial 'ME' anchoring from the rest of the DMN.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M034",
+        "M035",
+        "M036",
+        "M037",
+        "M030",
+        "M028",
+        "C005",
+        "C069"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if blinded sham-controlled bilateral aPCu stimulation (or focal surgical resection of the aPCu hot zone) fails to alter physical/spatial self-location or leaves bodily-self anchoring entirely intact—or if identical dissociations result solely from current spread into adjacent white-matter tracts or vestibular/somatomotor networks.",
+      "id": "M033",
+      "key_evidence_metric": "Direct intracranial electrical stimulation (iES) + single-pulse electrical stimulation (SPES) effective connectivity + resting-state neuroimaging across bilateral PMC depth electrodes in N=9 awake epilepsy patients (PubMed PMID:37295420, https://pubmed.ncbi.nlm.nih.gov/37295420/; OA PDF not in PMC XML subset—exact mA/Hz parameters, electrode contact counts, CCEP latencies, and verbatim patient transcripts not_reported_in_abstract).",
+      "level": "effective_topology",
+      "paradigm": "Awake human intracranial electrical stimulation mapping, single-pulse effective connectivity (SPES), and resting-state neuroimaging of bilateral posteromedial cortex (precuneus, posterior cingulate, and retrosplenial regions) in 9 neurosurgical epilepsy patients.",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "First-person dissociative changes in physical and spatial domains of the bodily self during direct focal aPCu electrical stimulation",
+          "quantitative_value": "9/9 (100%) participants exhibited dissociative changes in physical and spatial domains during stimulation of specific aPCu sites; exact trial counts, current (mA), and psychometric dissociation ratings not_reported_in_abstract",
+          "rationale": "Directly and causally perturbs the persistent spatial/physical reference frame of the self ('ME') in awake humans using reversible electrical stimulation (score 3, direct_measurement).",
+          "score": 3
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Maps focal aPCu effective and resting-state connectivity with the rest of the brain (noting it lies outside DMN boundaries yet connects reciprocally with it), but does not quantify global workspace ignition, network efficiency, or PCI.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Single-pulse electrical stimulation (SPES) effective connectivity and resting-state connectivity of aPCu hot zone with DMN and whole brain",
+          "quantitative_value": "aPCu hot zones lie outside DMN boundaries yet are reciprocally connected with the DMN (N=9); exact CCEP amplitudes, latencies, and correlation coefficients not_reported_in_abstract",
+          "rationale": "Directly probes causal reciprocal cortico-cortical connectivity via SPES, demonstrating bidirectional coupling between aPCu and DMN; scored conservatively at 2 because whole-brain PCI and thalamocortical loop integrity are not_reported_in_abstract.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Abstract reports dissociative shifts during stimulation of specific aPCu sites without reporting current-titration curves, hysteresis, or criticality exponents.",
+          "score": null
+        }
+      },
+      "species_or_population": "Awake human neurosurgical patients with bilateral PMC intracranial electrodes (N=9)",
+      "what_disappeared_or_appeared": "During focal electrical stimulation of specific anterior precuneus sites, dissociative changes in the physical and spatial domains of the bodily self appeared in all 9/9 participants; baseline bodily-self reference returned outside stimulation (exact offset kinetics not_reported_in_abstract)."
+    },
+    {
+      "case_name": "Direct Awake Human Right Angular Gyrus / TPJ Electrical Stimulation Eliciting Out-of-Body Experiences",
+      "citation": {
+        "authors": "Blanke O, Ortigue S, Landis T, Seeck M",
+        "identifier": "10.1038/419269a",
+        "source_db": "pubmed",
+        "title": "Stimulating illusory own-body perceptions.",
+        "year": 2002
+      },
+      "claim_about_unified_awareness": "Focal perturbation of the right angular gyrus (TPJ) can repeatedly detach the conscious first-person viewpoint from the physical body alongside somatosensory and vestibular illusions, implicating multisensory self-body integration failure in relocating experienced 'ME' into extrapersonal space.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M033",
+        "M035",
+        "M037",
+        "M016",
+        "C031"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if blinded, sham-controlled focal right TPJ stimulation fails to induce illusory own-body dislocation or if out-of-body experiences occur reliably with intact vestibular-somatosensory integration and structurally/functionally spared TPJ.",
+      "id": "M034",
+      "key_evidence_metric": "Awake human focal cortical electrical stimulation of the right angular gyrus (TPJ) in N=1 epilepsy patient (PubMed PMID:12239558, https://pubmed.ncbi.nlm.nih.gov/12239558/; DOI 10.1038/419269a verified via OpenAlex; exact mA/Hz, number of trials, and sham controls not_reported_in_abstract). Verified companion studies: Blanke et al. 2004, Brain (10.1093/brain/awh040, PMID:14662516, N=6 OBE/AS patients, TPJ lesion/dysfunction in 5/6) and De Ridder et al. 2007, NEJM (10.1056/NEJMoa070010, PMID:17978291, N=1 right posterior STG/TPJ stimulation eliciting repeated OBEs with PET activation in angular-supramarginal junction, STG-sulcus, right precuneus, posterior thalamus, and superior vermis).",
+      "level": "effective_topology",
+      "paradigm": "Single-case awake human direct electrical stimulation mapping of the right angular gyrus / temporoparietal junction during presurgical epilepsy evaluation.",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Repeated induction of out-of-body experience (remote viewing position detached from body), complex somatosensory limb transformations, and vestibular whole-body displacements",
+          "quantitative_value": "Repeated OBE induction in N=1 patient (companion Blanke 2004: 5/6 patients localized to TPJ; De Ridder 2007: N=1 repeatable OBE with PET); exact trial counts, stimulation mA/Hz, and sham rates not_reported_in_abstract",
+          "rationale": "Directly and reversibly manipulates felt spatial self-location and body-boundary integrity in an awake human via focal cortical stimulation (score 3, direct_measurement), though low confidence due to N=1 and unblinded clinical mapping.",
+          "score": 3
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No EEG complexity, PCI, or whole-brain workspace ignition metric was collected during stimulation (only subjective report and clinical localization; PET in companion De Ridder 2007 shows regional activation including right precuneus and posterior thalamus, not real-time broadcast dynamics).",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No CCEP/SPES, directional connectivity, or TMS-EEG perturbational assay was performed in Blanke et al. 2002.",
+          "score": null
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No current-intensity dose-response curve, hysteresis, or criticality metrics reported in abstract.",
+          "score": null
+        }
+      },
+      "species_or_population": "Awake human epilepsy surgery patient (N=1; companion series Blanke 2004 N=6, De Ridder 2007 N=1)",
+      "what_disappeared_or_appeared": "During focal electrical stimulation of the right angular gyrus (TPJ), the patient repeatedly experienced detachment of conscious viewpoint from the body (OBE), illusory arm/leg transformations, and vestibular whole-body displacements."
+    },
+    {
+      "case_name": "Large-Scale Awake Human Operculo-Insular Electrical Stimulation Mapping of Somatic Pain (with Berthier 1988 Pain Asymbolia Companion)",
+      "citation": {
+        "authors": "Mazzola L, Isnard J, Peyron R, Mauguière F",
+        "identifier": "10.1093/brain/awr265",
+        "source_db": "pubmed",
+        "title": "Stimulation of the human cortex and the experience of pain: Wilder Penfield's observations revisited.",
+        "year": 2012
+      },
+      "claim_about_unified_awareness": "Across 4,160 cortical stimulations in 164 awake humans, direct somatic pain is elicited exclusively from the deep medial parietal operculum and posterior insula—never from SI, ACC/MCC, frontal, posterior parietal, or SMA cortex—while complementary insular lesions in Berthier et al. (1988) sever pain sensation from emotional suffering and protective withdrawal (pain asymbolia), demonstrating a specialized cortical pain-and-homeostatic interface separable from general awareness.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M033",
+        "M036",
+        "M037",
+        "M038",
+        "M039",
+        "C069",
+        "C011"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if blinded direct electrical stimulation outside the medial parietal operculum and posterior insula (e.g., SI, ACC/MCC, or PFC) reliably reproduces acute somatic pain in large consecutive human cohorts, OR if bilateral complete destruction of the insula preserves both acute pain sensation and normal affective pain suffering without compensatory subcortical/SII/cingulate reorganization (directly contested by Agent 2's Patient Roger audit).",
+      "id": "M035",
+      "key_evidence_metric": "4,160 intracerebral depth-electrode cortical stimulations across all cortical lobes in N=164 consecutive presurgical epilepsy patients over 12 years (PubMed PMID:22036962, https://pubmed.ncbi.nlm.nih.gov/22036962/; closed OA—exact current mA/Hz and rostrocaudal threshold numbers not_reported_in_abstract). Pain responses: 1.4% overall (approx. 58/4,160 calculated only from rounded 1.4%; exact count not_reported_in_abstract), 10% inside medial parietal operculum / posterior insula, 0% in SI, lateral SII, ACC/MCC, anterior frontal, posterior parietal, and SMA. Verified companions: Berthier, Starkstein & Leiguarda 1988, Ann Neurol (10.1002/ana.410240109, PMID:3415199, N=6 pain asymbolia patients: 4 left, 2 right hemispheric lesions, insula invariably damaged in 6/6, lacking withdrawal/emotional reaction despite intact primary sensation) and Mazzola, Mauguière & Isnard 2019, Rev Neurol (10.1016/j.neurol.2018.12.003, PMID:30827578, bipolar posterior-pain vs. anterior-visceral insula map).",
+      "level": "effective_topology",
+      "paradigm": "Retrospective 12-year consecutive series analyzing subjective reports and videotaped behavior following 4,160 intracerebral electrical stimulations across all lobes in 164 awake epilepsy patients.",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Direct elicitation of localized somatic pain in medial parietal operculum / posterior insula (plus companion lesion dissociation of pain sensation vs. emotional suffering)",
+          "quantitative_value": "Pain evoked in 1.4% of 4,160 total stimulations (N=164) and 10% of stimulations within medial parietal operculum / posterior insula; 0% in SI, lateral SII, ACC/MCC, anterior frontal, posterior parietal, SMA; companion Berthier 1988: 6/6 pain asymbolia patients had insular lesions",
+          "rationale": "Captures cortical tagging of bodily damage/pain (score 1: basic homeostatic/damage tagging per rubric), rather than efference copy or full spatial self-model manipulation; exact affective 'ME hurting' metrics are inferred from companion Berthier 1988 rather than directly quantified in Mazzola 2012 abstract.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Authors hypothesize posterior insula/operculum triggers the wider pain network, but do not directly measure whole-brain workspace ignition, connectivity spread, or PCI during pain-evoking vs. null stimulations.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No CCEP/SPES, directional connectivity, or TMS-EEG perturbational feedback metric reported.",
+          "score": null
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Reports a spatial rostrocaudal decrement in pain threshold within posterior insula/medial operculum, but does not quantify continuous phase-transition curves, hysteresis, or criticality exponents.",
+          "score": null
+        }
+      },
+      "species_or_population": "Awake human consecutive presurgical epilepsy patients (N=164; 4,160 cortical stimulations; companion Berthier 1988 N=6)",
+      "what_disappeared_or_appeared": "Somatic pain appeared strictly during stimulation of deep medial parietal operculum and posterior insula (10% site yield; 1.4% overall) and was absent everywhere else tested (SI, lateral SII, ACC/MCC, frontal, posterior parietal, SMA); in companion Berthier 1988, insular lesions caused protective withdrawal and emotional suffering to disappear despite preserved primary pain detection."
+    },
+    {
+      "case_name": "Direct Human Left Claustrum / Anterior-Dorsal Insula Electrical Stimulation Halting Responsiveness",
+      "citation": {
+        "authors": "Koubeissi MZ, Bartolomei F, Beltagy A, Picard F",
+        "identifier": "10.1016/j.yebeh.2014.05.027",
+        "source_db": "pubmed",
+        "title": "Electrical stimulation of a small brain area reversibly disrupts consciousness.",
+        "year": 2014
+      },
+      "claim_about_unified_awareness": "Electrical stimulation of a single contact between the left claustrum and anterior-dorsal insula reproducibly arrested volitional behavior, responsiveness, and memory alongside increased frontoparietal nonlinear EEG synchrony (h2), proposing a small focal gate for unified awareness—yet its N=1 basis leaves it highly vulnerable to non-replication, white-matter current-spread confounds, and motor/output-vs-experience decoupling.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M033",
+        "M035",
+        "M025",
+        "M023",
+        "C024",
+        "C050",
+        "C069"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified as a universal human consciousness 'off-switch' if independent direct claustrum/anterior-insula stimulation cohorts fail to replicate reversible loss of responsiveness (explicitly targeted by Agent 2's Bickel & Parvizi 2019 N=5 non-replication), or if the arrest stems from white-matter/after-discharge spread or pure motor/aphasic output block with preserved covert awareness (cf. C024 Bodien 2024).",
+      "id": "M036",
+      "key_evidence_metric": "Depth-electrode electrical stimulation mapping + intracranial EEG nonlinear regression (h2 coefficient) in N=1 patient (54-year-old woman; PubMed PMID:24967698, https://pubmed.ncbi.nlm.nih.gov/24967698/; green-OA record at UNIGE; exact mA/Hz, number of trials, and h2 numerical values not_reported_in_abstract). Neighboring contacts within 5 mm produced no consciousness disruption. Verified large-scale cortical stimulation benchmark: Fox et al. 2020, Nature Human Behaviour (NOTE—not PNAS; 10.1038/s41562-020-0910-1, PMID:32632334, PMC7572705, N=67, 1,537 sites; elicitation rates: somatomotor 55%, visual 52%, salience 50%, DAN 39%, FPCN 32%, limbic 24%, DMN 21%; insula and hippocampus explicitly excluded).",
+      "level": "effective_topology",
+      "paradigm": "Single-case awake human depth-electrode electrical stimulation between left claustrum and anterior-dorsal insula comparing consciousness-disrupting vs. lower-current asymptomatic stimulation of the identical electrode (no epileptiform after-discharges reported).",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Assesses volitional behavior arrest, responsiveness, and amnesia; does not assay bodily self-location, efference copy, or ego dissolution.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Reversible arrest of volitional behavior, unresponsiveness, and amnesia paired with elevated frontoparietal EEG synchrony (h2)",
+          "quantitative_value": "N=1; neighboring electrodes within 5 mm null; exact trial count and h2 values not_reported_in_abstract",
+          "rationale": "Consistent with a hypersynchronous frontoparietal disruption of shared broadcast (paralleling M004/M023), yet scored conservatively at 2 (inferred_from_paradigm) because N=1 lacks independent PCI or covert-command-following verification of internal experience loss.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Nonlinear regression EEG interdependency (h2 coefficient) between medial parietal and posterior frontal intracranial channels",
+          "quantitative_value": "Significant increase in h2 interaction correlation affecting medial parietal and posterior frontal channels during disrupting vs. asymptomatic lower-current stimulations (exact h2, p, and directional asymmetry values not_reported_in_abstract)",
+          "rationale": "Directly quantifies inter-regional intracranial EEG nonlinear coupling during the perturbation vs. sub-threshold control; scored 2 (direct_measurement) without full PCI or directionality data in abstract.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Current-intensity and spatial (5 mm) threshold separating asymptomatic stimulation from complete behavioral arrest terminating at stimulation offset",
+          "quantitative_value": "Higher current at one electrode produced reproducible arrest without outlasting stimulation or after-discharges; lower current at same electrode and contacts within 5 mm had no effect; exact mA threshold not_reported_in_abstract",
+          "rationale": "Describes a sharp discrete onset/offset threshold across stimulation current and 5 mm space, but lacks continuous titration, hysteresis, or criticality exponents (scored conservatively at 2, inferred_from_paradigm).",
+          "score": 2
+        }
+      },
+      "species_or_population": "Awake human intractable epilepsy patient (N=1; 54-year-old female)",
+      "what_disappeared_or_appeared": "During stimulation between left claustrum and anterior-dorsal insula (but not at lower current or contacts within 5 mm), volitional behavior, responsiveness, and subsequent memory disappeared abruptly alongside elevated medial parietal–posterior frontal h2 EEG synchrony, and returned immediately when stimulation stopped (without epileptiform discharges)."
+    },
+    {
+      "case_name": "Gastric-Brain 0.05 Hz Stomach-Rhythm Delayed-Connectivity Resting-State Network (Non-Causal Visceral Anchor)",
+      "citation": {
+        "authors": "Rebollo I, Devauchelle AD, Béranger B, Tallon-Baudry C",
+        "identifier": "10.7554/eLife.33321",
+        "source_db": "europepmc",
+        "title": "Stomach-brain synchrony reveals a novel, delayed-connectivity resting-state network in humans.",
+        "year": 2018
+      },
+      "claim_about_unified_awareness": "An intrinsic 0.047 Hz visceral pacemaker rhythm generated by the stomach phase-locks across 12 cortical body-map nodes (explaining ~12–16.9% of resting BOLD variance with a ~3.3 s somatomotor-to-dorsal-precuneus/EBA sequence)—establishing an anatomical/functional gut-to-cortex anchor, YET crucially anterior insula did NOT survive whole-brain coupling and the study is purely observational/undirected (PLV), NOT a causal intervention.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M033",
+        "M034",
+        "M035",
+        "M022",
+        "C044",
+        "C045",
+        "C046",
+        "C063"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified as a causal visceral anchor for 'ME' if vagotomy, high spinal transection, gastric pacing/disruption, or concurrent end-tidal CO2/respiratory/motion-artifact regression abolishes the gastric-BOLD network—or if intact stomach-brain coupling persists unchanged during propofol/xenon unconsciousness or NREM slow-wave sleep.",
+      "id": "M037",
+      "key_evidence_metric": "Simultaneous 3T resting-state fMRI (TR=2,000 ms, 450 vols, 900 s) + 4-channel bipolar electrogastrogram (EGG) + ECG in N=30 healthy humans (PMCID:PMC5935486, PMID:29561263, https://europepmc.org/article/PMC/PMC5935486). Mean EGG peak: 0.047±0.003 Hz (range 0.041–0.053 Hz; unchanged outside scanner in n=29: 0.046±0.006 Hz, t(28)=0.35, p=0.725, BF<0.001). 12 significant nodes (voxel p<0.01, cluster Monte-Carlo p<0.05): mean Cohen's d=1.19±0.21 (0.80 dOcc to 1.62 rSII); shared variance 12% (left anterior dPrec) to 16.9% (pCS), ~15% overall. Anterior insula FAILED whole-brain coupling; post-hoc ROI analysis found ONLY right posterior insula significant (t(29)=2.78, p=0.043 Bonferroni, d=0.84 vs. right dAI 0.61, right vAI 0.54, left pI 0.60, left dAI 0.41, left vAI 0.52). Delayed FC (40.8±8%) > instantaneous FC (30.2±11%), t(29)=9.02, p<10^-10; temporal sequence delay ~3.3 s (SI/SII -> dPrec/EBA). 17% overlap with pupil-diameter correlates (n=20; shared pupil-EGG variance 9.7±2.5%). NOTE: Strictly observational, undirected PLV, no causal perturbation, and no end-tidal CO2/PetCO2 measurement noted in retrieved Methods.",
+      "level": "effective_topology",
+      "paradigm": "Observational resting-state 3T fMRI (open eyes, 900 s fixation) with concurrent bipolar EGG and ECG (no PetCO2, no gastric pacing, no vagal stimulation, no state contrast against anesthesia/sleep).",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Phase coupling between intrinsic 0.047 Hz gastric pacemaker rhythm and cortical body-space/visceral maps (SIr, SII, MWM, EBA, dPrec, post-hoc rPI)",
+          "quantitative_value": "Shared variance 12% (l-dPrec) to 16.9% (pCS), mean ~15%; mean Cohen's d=1.19±0.21; rPI post-hoc d=0.84 (p=0.043 Bonferroni); all anterior insula subdivisions non-significant (d=0.41–0.61)",
+          "rationale": "Indexes continuous coupling of an internal visceral pacemaker to cortical body maps, consistent with basic homeostatic/bodily anchoring (score 1: inferred_from_paradigm), without testing causal agency, efference copy, or self-location shift.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Delayed functional connectivity across 12 cross-RSN cortical nodes and synchronized slow fluctuations of time-varying gastric-BOLD PLV",
+          "quantitative_value": "Delayed FC 40.8±8% vs. instantaneous FC 30.2±11% (t(29)=9.02, p<10^-10); node-pair time-varying PLV correlation mean r=0.129±0.075 (t(29)=9.22, p<10^-10)",
+          "rationale": "Directly measures a coherent delayed network cutting across canonical resting-state networks (scored 2: coupled cross-network coordination), but slow 0.047 Hz (20 s cycle) resting synchrony does not demonstrate a real-time unified ignition bottleneck.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Undirected phase-locking value (PLV) between 0.047 Hz EGG and TR=2,000 ms BOLD signal",
+          "quantitative_value": "0.047±0.003 Hz (20 s cycle), ~3.3 s peak-to-peak lag across 12 nodes; authors explicitly state PLV provides 'no indication on the directionality of interactions'",
+          "rationale": "Slow undirected phase synchrony cannot resolve ascending vs. descending loops or fast recurrent cortical feedback (scored conservatively at 1, direct_measurement).",
+          "score": 1
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Steady-state 900 s resting-state recording with no conscious-state transition, perturbation, hysteresis, or criticality assay.",
+          "score": null
+        }
+      },
+      "species_or_population": "Healthy human adult volunteers (N=30; pupil subset n=20; out-of-scanner EGG n=29)",
+      "what_disappeared_or_appeared": "Delayed-connectivity analysis revealed a 12-node cortical network synchronized to the 0.047 Hz stomach rhythm (~15% shared BOLD variance, ~3.3 s cycle delay from SI/SII to dPrec/EBA) invisible to instantaneous zero-lag FC; notably, the anterior insula did NOT appear at whole-brain threshold (only right posterior insula passed post-hoc)."
+    },
+    {
+      "case_name": "Chronic Awake Human Kölliker-Fuse / Parabrachial Nucleus Region Electrical Stimulation for Intractable Pain (Bridging C069)",
+      "citation": {
+        "authors": "Young RF, Tronnier V, Rinaldi PC",
+        "identifier": "10.3171/jns.1992.76.6.0979",
+        "source_db": "pubmed",
+        "title": "Chronic stimulation of the Kölliker-Fuse nucleus region for relief of intractable pain in humans.",
+        "year": 1992
+      },
+      "claim_about_unified_awareness": "Provides rare direct human surgical evidence targeting the Kölliker-Fuse / parabrachial pontine tegmentum—the exact rostral dorsolateral pontine zone implicated by C069 (Fischer et al. 2016) in human coma—showing causal pain modulation (3/6 excellent relief), directly motivating modern causal spinoparabrachial/PBN dissection of intertwined nociception, visceral malaise, and arousal.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "C069",
+        "C050",
+        "M039",
+        "M035",
+        "M025"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified as a selective parabrachial/Kölliker-Fuse pain-and-arousal gate if blinded ON/OFF human DBS of tractography-verified KF/PBN shows no separation from placebo, PAG/PVG co-stimulation, or adjacent spinothalamic/lemniscal fiber spread—or if selective silencing of human PBN spares both arousal and affective pain distress.",
+      "id": "M038",
+      "key_evidence_metric": "Stereotactic chronic electrical stimulation of the Kölliker-Fuse / parabrachial nucleus region (alone or combined with PAG/PVG or sensory thalamus) in N=6 intractable chronic pain patients (PubMed PMID:1588433, https://pubmed.ncbi.nlm.nih.gov/1588433/; DOI 10.3171/jns.1992.76.6.0979 verified via OpenAlex; exact mA/Hz, blinding, follow-up duration, validated pain scores, autonomic/arousal measures, and solo-vs-combined breakdown not_reported_in_abstract). Rodent mechanistic context (not scored here): Campos et al. 2018, Nature (10.1038/nature25511, PMID:29562230, PMC6129987; mouse CGRP^PBN responds to cutaneous shock/heat/itch + visceral LPS + conditioned threat) and Chiang et al. 2020, Neuron (10.1016/j.neuron.2020.03.014, PMID:32289251; divergent mouse lPBN->VMH/lPAG escape vs. lPBN->BNST/CeA aversive memory pathways).",
+      "level": "anatomical_substrate",
+      "paradigm": "Unblinded clinical stereotactic neurosurgical implantation and chronic electrical stimulation of the human Kölliker-Fuse / parabrachial region (alone or co-stimulated with PAG/PVG or VPM/VPL thalamus) for refractory nociceptive or central pain.",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Clinical modulation of chronic intractable nociceptive or central pain via KF/parabrachial stimulation",
+          "quantitative_value": "3/6 (50%) patients achieved excellent pain relief (alone or combined with PAG/PVG or sensory thalamus); quantitative pain scales not_reported_in_abstract",
+          "rationale": "Targets a core ascending interoceptive/nociceptive pontine relay associated with basic homeostatic/damage tagging (score 1: inferred_from_paradigm); no self-model, agency, or emotional-suffering psychometric assay reported.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No EEG, fMRI, PCI, or consciousness/arousal broadcast measurement collected.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No effective connectivity, CCEP, or cortical feedback assay performed.",
+          "score": null
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No current-titration threshold curve, onset/offset kinetics, or hysteresis reported in abstract.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human patients with intractable chronic pain of nociceptive or central origin (N=6)",
+      "what_disappeared_or_appeared": "Chronic electrical stimulation of the Kölliker-Fuse / parabrachial nucleus region (alone or paired with PAG/PVG/sensory thalamus) suppressed refractory pain in 3 of 6 patients; arousal, sleep-wake, or visceral-malaise shifts were not_reported_in_abstract."
+    },
+    {
+      "case_name": "Randomized Controlled Human Periaqueductal Gray (PAG) Electrical Stimulation Lowering Anesthetic MAC Threshold",
+      "citation": {
+        "authors": "Roizen MF, Newfield P, Eger EI, Hosobuchi Y, Adams JE, Lamb S",
+        "identifier": "10.1097/00000542-198502000-00004",
+        "source_db": "pubmed",
+        "title": "Reduced anesthetic requirement after electrical stimulation of periaqueductal gray matter.",
+        "year": 1985
+      },
+      "claim_about_unified_awareness": "Provides causal human RCT evidence (N=33) that stimulating the midbrain PAG—the immediate rostral partner of the parabrachial/pontine tegmentum hub (C069/M038)—drastically reduces the halothane + 60% N2O concentration required to abolish incision-evoked movement (MAC dropped ~71%), highlighting a critical sign ambiguity: brainstem pain-suppression stimulation lowers anesthetic MAC (analgesic/suppressant effect), unlike central-lateral thalamic stimulation (M025) which drives wakeful arousal.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M038",
+        "C069",
+        "C050",
+        "M004",
+        "M010",
+        "M025",
+        "M035"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if blinded randomized PAG stimulation with concurrent cortical awareness monitoring (isolated forearm technique / TMS-EEG PCI) shows zero change in subjective loss-of-consciousness concentration (Cp50_LOC) despite lowered incision-evoked immobility MAC—confirming a spinal/nociceptive-reflex analgesia confound rather than direct consciousness-state gating.",
+      "id": "M039",
+      "key_evidence_metric": "Randomized controlled trial (N=33: n=16 preoperative PAG electrical stimulation 1 h prior to surgery vs. n=17 no stimulation) measuring halothane + 60% N2O minimum alveolar concentration (MAC) (PubMed PMID:3970361, https://pubmed.ncbi.nlm.nih.gov/3970361/; DOI 10.1097/00000542-198502000-00004 verified via OpenAlex; stimulation mA/Hz, blinding details, and cortical EEG/PCI not_reported_in_abstract). Halothane MAC: 0.15±0.05% (SEM, stim) vs. 0.51±0.02% (no stim), p<0.001. Companion human autonomic DBS context: Sverrisdóttir et al. 2014, Hypertension (10.1161/HYPERTENSIONAHA.113.02970, PMID:24516109, N=17 ON/OFF DBS showing differentiated vlPAG vs. dlPAG sympathetic baroreflex modulation).",
+      "level": "dynamical_regime",
+      "paradigm": "Human randomized controlled surgical trial comparing preoperative PAG electrical stimulation (1 h prior, n=16) vs. unstimulated control (n=17) on halothane + 60% N2O MAC during receiver-connection surgery.",
+      "round": 6,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Descending midbrain PAG modulation of nociceptive surgical-incision reactivity under anesthesia",
+          "quantitative_value": "n=16 stimulated vs. n=17 control; authors explicitly note nonspecific opioid-like, specific pain-pathway, or neurotransmitter arousal mechanisms remain indistinguishable",
+          "rationale": "Modulates nociceptive/homeostatic reactivity at the brainstem level (score 1: inferred_from_paradigm); no self-model, agency, or subjective pain-suffering report collected under anesthesia.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "MAC assays motor withdrawal to surgical incision rather than cortical workspace ignition, isolated-forearm responsiveness, or PCI.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No EEG, CCEP, or cortical feedback connectivity measured.",
+          "score": null
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Causal shift in population halothane + 60% N2O minimum alveolar concentration (MAC) threshold between PAG-stimulated and unstimulated cohorts",
+          "quantitative_value": "Halothane MAC (with 60% N2O): 0.15±0.05% SEM (n=16 PAG-stimulated) vs. 0.51±0.02% SEM (n=17 unstimulated), P<0.001 (~71% reduction)",
+          "rationale": "Directly measures a large, statistically robust shift in an anesthetic population threshold parameter (MAC); scored conservatively at 2 (NOT 3) because MAC measures spinal/brainstem immobility rather than critical slowing, hysteresis, or verified loss of subjective awareness.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human surgical patients with previously implanted PAG electrodes (N=33; n=16 stimulated, n=17 control)",
+      "what_disappeared_or_appeared": "One hour of preoperative PAG electrical stimulation lowered the halothane (+60% N2O) MAC required to suppress surgical movement from 0.51±0.02% to 0.15±0.05% (p<0.001); subjective wakefulness vs. unconsciousness (CP50_LOC) was not measured."
     }
   ]
 }
