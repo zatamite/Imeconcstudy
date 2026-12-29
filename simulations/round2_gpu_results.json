@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "backend": "PyTorch CUDA",
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "elapsed_seconds": 52.29,
+    "ensemble_runs": 20,
+    "oscillators_N": 500
+  },
+  "exp_a1_standard_kuramoto": {
+    "note": "Overdamped 500-oscillator Lorentzian Kuramoto (gamma=1.0, theoretical K_c=2.0). Tests whether M004 baseline exhibits continuous 2nd-order transition or hysteresis.",
+    "hysteresis_loop_area": 0.1269,
+    "peak_ac1_at_K": 1.0256,
+    "peak_ac1": 0.9906,
+    "peak_var": 0.00103,
+    "r_fwd_samples": {
+      "0.0": 0.0384,
+      "1.0256": 0.0636,
+      "2.0513": 0.1561,
+      "3.0769": 0.5986,
+      "4.1026": 0.7294,
+      "6.1538": 0.8369,
+      "8.0": 0.8849
+    },
+    "r_bwd_asc_samples": {
+      "0.0": 0.0408,
+      "1.0256": 0.0491,
+      "2.0513": 0.2804,
+      "3.0769": 0.6027,
+      "4.1026": 0.7281,
+      "6.1538": 0.8372,
+      "8.0": 0.8843
+    }
+  },
+  "exp_a2_inertial_kuramoto": {
+    "note": "Second-order inertial Kuramoto (m=2.0). Tests genuine first-order bistable hysteresis loop.",
+    "hysteresis_loop_area": 1.7467,
+    "peak_ac1_at_K": 0.4103,
+    "peak_ac1": 0.9917,
+    "peak_var": 0.000813,
+    "r_fwd_samples": {
+      "0.0": 0.0402,
+      "1.0256": 0.0402,
+      "2.0513": 0.0486,
+      "3.0769": 0.05,
+      "4.1026": 0.1346,
+      "6.1538": 0.6113,
+      "8.0": 0.6963
+    },
+    "r_bwd_asc_samples": {
+      "0.0": 0.0371,
+      "1.0256": 0.0458,
+      "2.0513": 0.2047,
+      "3.0769": 0.5841,
+      "4.1026": 0.665,
+      "6.1538": 0.6856,
+      "8.0": 0.2054
+    }
+  },
+  "exp_a3_bimodal_c003_proxy": {
+    "note": "Two-cluster Lorentzian population (delta_omega=4.0, proxy for C003 propofol 11 Hz alpha vs dexmedetomidine 13 Hz spindle divergence).",
+    "weak_intercluster_ratio_0.15": {
+      "R_global_at_K4": 0.5313,
+      "R_11Hz_at_K4": 0.8411,
+      "R_13Hz_at_K4": 0.8434,
+      "R_global_at_K8": 0.586,
+      "R_11Hz_at_K8": 0.9392,
+      "R_13Hz_at_K8": 0.9408
+    },
+    "strong_intercluster_ratio_0.80": {
+      "R_global_at_K4": 0.843,
+      "R_11Hz_at_K4": 0.9082,
+      "R_13Hz_at_K4": 0.9112,
+      "R_global_at_K8": 0.9722,
+      "R_11Hz_at_K8": 0.9855,
+      "R_13Hz_at_K8": 0.9856
+    }
+  },
+  "exp_a4_passive_ar1_control": {
+    "note": "Purely linear AR(1) filter with NO nonlinearity or bifurcation. Demonstrates that AC1 and variance rise smoothly toward 1 and infinity solely from spectral bandwidth narrowing.",
+    "rows": [
+      {
+        "ar1_pole_a": 0.1,
+        "measured_var": 1.007,
+        "theoretical_var": 1.01,
+        "measured_ac1": 0.0981
+      },
+      {
+        "ar1_pole_a": 0.178,
+        "measured_var": 1.029,
+        "theoretical_var": 1.033,
+        "measured_ac1": 0.1678
+      },
+      {
+        "ar1_pole_a": 0.256,
+        "measured_var": 1.07,
+        "theoretical_var": 1.07,
+        "measured_ac1": 0.2566
+      },
+      {
+        "ar1_pole_a": 0.335,
+        "measured_var": 1.126,
+        "theoretical_var": 1.126,
+        "measured_ac1": 0.3297
+      },
+      {
+        "ar1_pole_a": 0.413,
+        "measured_var": 1.202,
+        "theoretical_var": 1.205,
+        "measured_ac1": 0.4084
+      },
+      {
+        "ar1_pole_a": 0.491,
+        "measured_var": 1.316,
+        "theoretical_var": 1.318,
+        "measured_ac1": 0.4897
+      },
+      {
+        "ar1_pole_a": 0.569,
+        "measured_var": 1.473,
+        "theoretical_var": 1.479,
+        "measured_ac1": 0.5659
+      },
+      {
+        "ar1_pole_a": 0.647,
+        "measured_var": 1.71,
+        "theoretical_var": 1.721,
+        "measured_ac1": 0.6421
+      },
+      {
+        "ar1_pole_a": 0.725,
+        "measured_var": 2.076,
+        "theoretical_var": 2.111,
+        "measured_ac1": 0.72
+      },
+      {
+        "ar1_pole_a": 0.804,
+        "measured_var": 2.788,
+        "theoretical_var": 2.824,
+        "measured_ac1": 0.8002
+      },
+      {
+        "ar1_pole_a": 0.882,
+        "measured_var": 4.383,
+        "theoretical_var": 4.496,
+        "measured_ac1": 0.8772
+      },
+      {
+        "ar1_pole_a": 0.96,
+        "measured_var": 11.789,
+        "theoretical_var": 12.755,
+        "measured_ac1": 0.9548
+      }
+    ]
+  },
+  "exp_b_langevin_neural_inertia": {
+    "note": "2000-trajectory stochastic two-well bistable potential vs linear single-well (no barrier) ramp-rate/PK-lag control.",
+    "sweeps": [
+      {
+        "n_traj": 2000,
+        "ramp_steps": 150,
+        "noise_D": 0.08,
+        "double_well": true,
+        "ec50_induction": 2.3138,
+        "ec50_emergence": NaN,
+        "delta_ec50": null,
+        "hill_induction": 8.274,
+        "hill_emergence": NaN
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 150,
+        "noise_D": 0.08,
+        "double_well": false,
+        "ec50_induction": 1.5556,
+        "ec50_emergence": 0.9401,
+        "delta_ec50": 0.6154,
+        "hill_induction": 8.344,
+        "hill_emergence": 7.284
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 150,
+        "noise_D": 0.2,
+        "double_well": true,
+        "ec50_induction": 2.0587,
+        "ec50_emergence": NaN,
+        "delta_ec50": null,
+        "hill_induction": 4.908,
+        "hill_emergence": NaN
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 150,
+        "noise_D": 0.2,
+        "double_well": false,
+        "ec50_induction": 1.5897,
+        "ec50_emergence": 0.9049,
+        "delta_ec50": 0.6848,
+        "hill_induction": 8.906,
+        "hill_emergence": 4.854
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 400,
+        "noise_D": 0.08,
+        "double_well": true,
+        "ec50_induction": 1.8541,
+        "ec50_emergence": 0.1193,
+        "delta_ec50": 1.7347,
+        "hill_induction": 13.02,
+        "hill_emergence": 0.838
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 400,
+        "noise_D": 0.08,
+        "double_well": false,
+        "ec50_induction": 1.3591,
+        "ec50_emergence": 1.1134,
+        "delta_ec50": 0.2457,
+        "hill_induction": 19.956,
+        "hill_emergence": 12.084
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 400,
+        "noise_D": 0.2,
+        "double_well": true,
+        "ec50_induction": 1.5639,
+        "ec50_emergence": 0.4092,
+        "delta_ec50": 1.1547,
+        "hill_induction": 7.488,
+        "hill_emergence": 3.396
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 400,
+        "noise_D": 0.2,
+        "double_well": false,
+        "ec50_induction": 1.3871,
+        "ec50_emergence": 1.1409,
+        "delta_ec50": 0.2463,
+        "hill_induction": 13.726,
+        "hill_emergence": 4.37
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1200,
+        "noise_D": 0.08,
+        "double_well": true,
+        "ec50_induction": 1.5574,
+        "ec50_emergence": 0.4358,
+        "delta_ec50": 1.1216,
+        "hill_induction": 16.432,
+        "hill_emergence": 5.852
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1200,
+        "noise_D": 0.08,
+        "double_well": false,
+        "ec50_induction": 1.2927,
+        "ec50_emergence": 1.2151,
+        "delta_ec50": 0.0776,
+        "hill_induction": 18.6,
+        "hill_emergence": 34.966
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1200,
+        "noise_D": 0.2,
+        "double_well": true,
+        "ec50_induction": 1.2587,
+        "ec50_emergence": 0.7475,
+        "delta_ec50": 0.5112,
+        "hill_induction": 15.696,
+        "hill_emergence": 8.604
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1200,
+        "noise_D": 0.2,
+        "double_well": false,
+        "ec50_induction": 1.2844,
+        "ec50_emergence": 1.2041,
+        "delta_ec50": 0.0803,
+        "hill_induction": 18.48,
+        "hill_emergence": 2.31
+      }
+    ]
+  }
+}

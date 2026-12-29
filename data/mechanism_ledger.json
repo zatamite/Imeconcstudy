@@ -1,0 +1,1510 @@
+{
+  "schema_version": "2.0",
+  "core_inquiry": "Across radically different scales and states, what physical or informational shift forces a system to transition from simply processing signals to unified, self-boundarying experience?",
+  "seed_question": "Across infant development, propofol/ketamine anesthesia, and minimal animal connectomes, what is the single structural feature that disappears every time unified awareness stops—and reappears the moment it returns?",
+  "domains": [
+    "developmental",
+    "pharmacological_clinical",
+    "minimal_biological"
+  ],
+  "rubric_axes": [
+    "recurrence_feedback_density",
+    "global_integration_bottleneck",
+    "boundary_maintenance_me",
+    "transition_signature"
+  ],
+  "entries": [
+    {
+      "case_name": "Human Infant Perceptual Ignition (Late Slow-Wave ERP)",
+      "citation": {
+        "authors": "Kouider S, Stahlhut C, Gelskov SV, Barbosa LS, Dutat M, de Gardelle V, Christophe A, Dehaene S, Dehaene-Lambertz G",
+        "identifier": "10.1126/science.1232509",
+        "source_db": "pubmed",
+        "title": "A neural marker of perceptual consciousness in infants.",
+        "year": 2013
+      },
+      "claim_about_unified_awareness": "Thresholded nonlinear cortical ignition—an electrophysiological marker of conscious perceptual access—is already functional by 5 months of age and undergoes gradual developmental acceleration rather than abrupt de novo appearance.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M002",
+        "M003",
+        "M004"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if a comparable late nonlinear slow wave occurs during deep propofol/xenon unresponsiveness without subjective experience, or if it arises purely from local feedforward/adaptation dynamics without long-range cortical broadcast.",
+      "id": "M001",
+      "key_evidence_metric": "High-density scalp ERP late slow wave (~900 ms at 5 mo -> ~750 ms at 12-15 mo; adult reference ~300 ms) exhibiting a nonlinear profile across masked face visibility thresholds (N = 80).",
+      "level": "dynamical_regime",
+      "paradigm": "Visual backward-masked faces at graded visibility durations with scalp ERPs in 5-, 12-, and 15-month-old infants (PubMed PMID:23599498).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Passive visual backward-masking face-perception ERP paradigm does not assay self/world distinction, efference copy, body ownership, or agency.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Nonlinear late slow-wave cortical ERP response across perceptual masking thresholds",
+          "quantitative_value": "nonlinear threshold response present in all age groups (5, 12, and 15 months; N = 80); adult reference ~300 ms; exact ERP amplitude values not_reported_in_abstract",
+          "rationale": "Directly replicates the nonlinear all-or-none ignition signature associated with global conscious access in adults, indicating a shared thresholded broadcast dynamic already present by 5 months (albeit ~2.5-3x slower).",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Latency and persistence of late slow-wave ERP component following brief masked visual stimuli",
+          "quantitative_value": "late slow wave starts ~900 ms at 5 months, shifting to more sustained ~750 ms at 12-15 months (N = 80); amplitude/PCI not_reported_in_abstract",
+          "rationale": "A late sustained cortical slow wave beyond early feedforward sensory latencies is classically interpreted as recurrent processing, though scalp ERP alone does not directly measure directional thalamocortical coupling or PCI; scored conservatively at 2.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "ERP response profile plotted against graded face visibility/masking duration",
+          "quantitative_value": "nonlinear profile at expected perceptual thresholds across 5-, 12-, and 15-month cohorts; exact threshold duration (ms) not_reported_in_abstract",
+          "rationale": "Demonstrates a sharp nonlinear jump (ignition threshold) rather than smooth linear scaling with stimulus duration.",
+          "score": 3
+        }
+      },
+      "species_or_population": "Human infants (5-, 12-, and 15-month-olds, N = 80)",
+      "what_disappeared_or_appeared": "Above the perceptual masking threshold, a weak/delayed (~900 ms at 5 mo) or faster/sustained (~750 ms at 12-15 mo) nonlinear late slow wave appeared; below threshold, this late ignition component was absent."
+    },
+    {
+      "case_name": "Neonatal Functional Thalamocortical Specialization and Integration (Preterm vs. Term)",
+      "citation": {
+        "authors": "Toulmin H, Beckmann CF, O'Muircheartaigh J, Ball G, Nongena P, Makropoulos A, Ederies A, Counsell SJ, Kennea N, Arichi T, Tusor N, Rutherford MA, Azzopardi D, Gonzalez-Cinca N, Hajnal JV, Edwards AD",
+        "identifier": "10.1073/pnas.1422638112",
+        "source_db": "pubmed",
+        "title": "Specialization and integration of functional thalamocortical connectivity in the human infant.",
+        "year": 2015
+      },
+      "claim_about_unified_awareness": "Early human functional integration rests on overlapping topographic organization within the thalamus linking salience, executive, and association cortices—an effective topology vulnerable to premature extrauterine disruption.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M001",
+        "M003"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if infants with severely disrupted prefrontal/insular/ACC thalamocortical overlap nevertheless exhibit intact late nonlinear perceptual ignition (M001) and complex TMS-evoked responses (M003).",
+      "id": "M002",
+      "key_evidence_metric": "Resting-state BOLD fMRI thalamic segmentation from cortical ICA components in 66 infants (47 preterm <33 wk GA, 19 term), showing overlapping heteromodal thalamic representations.",
+      "level": "effective_topology",
+      "paradigm": "Resting-state BOLD fMRI with cortical ICA parcellation and seed-based thalamic functional segmentation (PubMed PMID:25941391).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Resting-state neonatal fMRI does not assay sensorimotor efference copy, body-boundary discrimination, or predictive self-modeling.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Spatial overlap of heteromodal association vs. primary sensory cortical projections in thalamic parcellation",
+          "quantitative_value": "heteromodal association cortex exhibited more widespread and overlapping thalamic representations than primary sensory cortex; exact overlap metrics not_reported_in_abstract",
+          "rationale": "Shows early integrative hub overlap within the thalamus, especially for salience/executive/association networks, but resting-state BOLD does not demonstrate real-time unified ignition.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Resting-state BOLD fMRI functional thalamocortical correlation",
+          "quantitative_value": "N = 66 (47 preterm <33 wk GA, 19 term); near-facsimile of adult thalamic parcellation at term-equivalent age; exact correlation r-values not_reported_in_abstract",
+          "rationale": "Directly maps coupled thalamocortical BOLD dynamics across sensory and heteromodal networks, though slow undirected fMRI correlation cannot resolve fast directed feedback loops or PCI.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Gradient of thalamocortical functional connectivity alteration with degree of prematurity (<33 wk GA)",
+          "quantitative_value": "more extreme prematurity associated with increased thalamus-lateral primary sensory and reduced thalamus-PFC/insula/ACC connectivity; effect sizes not_reported_in_abstract",
+          "rationale": "Reports graded maturational modulation with prematurity rather than a sharp phase transition or hysteresis threshold.",
+          "score": 1
+        }
+      },
+      "species_or_population": "Human infants (N = 66: 47 preterm born <33 wk GA, 19 term)",
+      "what_disappeared_or_appeared": "By term-equivalent age, near-adult functional thalamocortical parcellation and overlapping heteromodal integration had emerged; extreme prematurity reduced prefrontal, insular, and anterior cingulate thalamocortical coupling while increasing lateral primary sensory coupling."
+    },
+    {
+      "case_name": "Propofol & Xenon vs. Ketamine Unresponsiveness (TMS-EEG Complexity & Dreaming)",
+      "citation": {
+        "authors": "Sarasso S, Boly M, Napolitani M, Gosseries O, Charland-Verville V, Casarotto S, Rosanova M, Casali AG, Brichant JF, Boveroux P, Rex S, Tononi G, Laureys S, Massimini M",
+        "identifier": "10.1016/j.cub.2015.10.014",
+        "source_db": "pubmed",
+        "title": "Consciousness and Complexity during Unresponsiveness Induced by Propofol, Xenon, and Ketamine.",
+        "year": 2015
+      },
+      "claim_about_unified_awareness": "Behavioral responsiveness is dissociable from unified experience; what vanishes reliably whenever consciousness ceases ('lights out') is differentiated, globally propagating causal complexity—not anatomical wiring and not global activation amplitude per se.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M001",
+        "M004",
+        "M005"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if a pharmacological or neurological state yields confirmed vivid conscious experience during low-complexity local or global stereotypical TMS-EEG responses (or complete absence of experience during sustained wakefulness-like high PCI).",
+      "id": "M003",
+      "key_evidence_metric": "Frontal and parietal TMS-EEG perturbational complexity during propofol, xenon, and ketamine unresponsiveness paired with emergence dream reports (N = 18).",
+      "level": "dynamical_regime",
+      "paradigm": "TMS-evoked EEG cortical perturbation assay across propofol, xenon, and ketamine anesthesia with post-emergence retrospective experience reports (PubMed PMID:26752078).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Paradigm records presence/absence of dream reports upon emergence but does not quantify efference copy, body boundarying, or ego-dissolution scores.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Co-occurrence of distributed spatial spread and differentiated spatiotemporal complexity paired with subjective reports",
+          "quantitative_value": "propofol: local activation, low complexity, no report; xenon: global stereotypical slow wave, low complexity, no report; ketamine: wakefulness-like complex activation, long vivid dreams. C002 (Casarotto et al. 2016, 10.1002/ana.24779) benchmark PCI*: 0.31; propofol median 0.26 [0.23-0.31], xenon 0.23 [0.11-0.31], midazolam 0.30 [0.23-0.31], ketamine 0.43 [0.36-0.52], REM 0.48 [0.36-0.56], healthy wake PCImax 0.39-0.70 (median 0.53).",
+          "rationale": "Decisively separates raw global spread (present in xenon without consciousness) from integrated AND differentiated causal dynamics (preserved in ketamine with disconnected dreaming).",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Spatiotemporal complexity of frontal/parietal TMS-evoked EEG cortical responses",
+          "quantitative_value": "N = 18 healthy volunteers; wakefulness-like complex spatiotemporal activation under ketamine vs. low-complexity local (propofol) or global stereotypical (xenon) slow wave; benchmark PCI ranges added from C002 (Casarotto et al. 2016, 10.1002/ana.24779): PCI* = 0.31; propofol 0.26 [0.23-0.31], xenon 0.23 [0.11-0.31], ketamine 0.43 [0.36-0.52], wake single-site min 0.24 / PCImax median 0.53.",
+          "rationale": "Directly probes effective recurrent cortical causal interaction via TMS perturbation: intact complex propagation scores 3 (wakefulness/ketamine) and collapses under propofol and xenon while physical anatomy remains unchanged.",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Samples discrete steady-state anesthetic endpoints rather than continuous dose titration, critical slowing, or induction/emergence hysteresis.",
+          "score": null
+        }
+      },
+      "species_or_population": "Healthy human volunteers (N = 18)",
+      "what_disappeared_or_appeared": "During propofol and xenon unresponsiveness (no experience reported), complex spatiotemporal propagation disappeared—replaced by a local slow wave (propofol) or a global stereotypical slow wave (xenon); during ketamine unresponsiveness, wakefulness-like complex spatiotemporal activation persisted alongside vivid internal dreams."
+    },
+    {
+      "case_name": "Propofol Brain Network Phase Transition & Kuramoto Order-Disorder Model",
+      "citation": {
+        "authors": "Pullon RM, Warnaby CE, Sleigh JW",
+        "identifier": "10.1097/ALN.0000000000004095",
+        "source_db": "europepmc",
+        "title": "Propofol-induced Unresponsiveness Is Associated with a Brain Network Phase Transition.",
+        "year": 2022
+      },
+      "claim_about_unified_awareness": "Waking responsiveness operates near a macroscopic phase-transition / critical regime; propofol pushes the network across an order-disorder boundary where both asynchronous complexity (2 Hz) and hypersynchronous 10 Hz phase-locking lose statistical complexity.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M001",
+        "M003",
+        "M005"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if high-resolution propofol titration yields purely smooth linear declines in 2 Hz power-envelope efficiency and complexity without critical slowing, or if a non-critical linear-gain model reproduces the simultaneous 2 Hz collapse and 10 Hz wPLI surge.",
+      "id": "M004",
+      "key_evidence_metric": "Multiscale 31-channel EEG global efficiency & Jensen-Shannon complexity (2 Hz power envelope & 10 Hz wPLI) across propofol titration (N = 16), matched to a 500-oscillator Kuramoto model.",
+      "level": "dynamical_regime",
+      "paradigm": "Slow propofol effect-site concentration ramp with 31-channel EEG (1-20 Hz) multiscale phase and power-envelope functional connectivity vs. in silico Kuramoto simulation (PMCID:PMC8834166, PMID:35120195).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Assays behavioral responsiveness to sensory cues under propofol titration; does not measure self-model, ego dissolution, or efference copy.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Global network efficiency and Jensen-Shannon statistical complexity (2 Hz power envelope & 10 Hz wPLI)",
+          "quantitative_value": "2 Hz global efficiency dropped 0.64 +/- 0.15 -> 0.29 +/- 0.28 (medium, P < 0.001) and 0.47 +/- 0.13 -> 0.24 +/- 0.21 (long, P < 0.001); network complexity dropped 0.44 +/- 0.13 -> 0.23 +/- 0.08 (10 Hz) and 0.73 +/- 0.08 -> 0.40 +/- 0.13 (2 Hz)",
+          "rationale": "Directly quantifies abrupt collapse of long-timescale network integration and statistical complexity at loss of responsiveness, paired with hypersynchronous 10 Hz locking.",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "31-channel EEG 10 Hz weighted phase lag index (wPLI) and multiscale power-envelope mutual information",
+          "quantitative_value": "10 Hz wPLI global efficiency rose 0.30 +/- 0.20 -> 0.72 +/- 0.06 (P < 0.001) at LOR; undirected metrics rather than directional transfer entropy or TMS-EEG PCI",
+          "rationale": "Captures whole-scalp phase and envelope coupling across milliseconds to minutes, but uses undirected statistical coupling rather than direct causal perturbation or directional feedback.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Critical slowing and abrupt network efficiency/complexity divergence across narrow propofol effect-site window; matched to Kuramoto order-disorder phase transition",
+          "quantitative_value": "abrupt shift over ~0.2 to 0.4 ug/ml estimated propofol effect-site concentration, mirrored at regain of responsiveness; Kuramoto model: N = 500 Lorentzian oscillators, coupling 0 to 8 (50 steps), 20 runs x 10,000 pts",
+          "rationale": "Directly demonstrates critical slowing followed by an abrupt order-disorder-like phase transition at LOR and mirrored reversal at ROR (cites prior hysteresis literature rather than directly quantifying delta-EC50 hysteresis in this cohort).",
+          "score": 3
+        }
+      },
+      "species_or_population": "Healthy human volunteers (N = 16) + 500-oscillator in silico Kuramoto network model",
+      "what_disappeared_or_appeared": "Across a narrow ~0.2-0.4 ug/ml propofol window around LOR, critical slowing preceded an abrupt collapse of long-timescale 2 Hz power-envelope efficiency and network complexity alongside an abrupt surge in hypersynchronous 10 Hz phase-based efficiency; these reversed at ROR."
+    },
+    {
+      "case_name": "Psychedelic & Ketamine Elevated MEG Signal Diversity & Ego Dissolution",
+      "citation": {
+        "authors": "Schartner MM, Carhart-Harris RL, Barrett AB, Seth AK, Muthukumaraswamy SD",
+        "identifier": "10.1038/srep46421",
+        "source_db": "europepmc",
+        "title": "Increased spontaneous MEG signal diversity for psychoactive doses of ketamine, LSD and psilocybin.",
+        "year": 2017
+      },
+      "claim_about_unified_awareness": "Neural signal diversity and self-boundary maintenance decouple: ego dissolution occurs in a high-complexity, high-entropy regime above normal wakefulness, proving that collapsing the narrator is mechanistically distinct from collapsing awareness (propofol/xenon).",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M003",
+        "M004"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if elevated spontaneous MEG LZ complexity under psychedelics/ketamine is entirely explained by uncorrected muscular/spectral artifacts or yields no replicable dissociation from ego-dissolution scores across prospective within-scan ratings.",
+      "id": "M005",
+      "key_evidence_metric": "Source-level 90-channel MEG Lempel-Ziv complexity (LZsN, LZcN), coalition entropy (ACE, SCE), and phase coherence paired with ego-dissolution VAS ratings across KET (n=19), LSD (n=15), and PSIL (n=14).",
+      "level": "dynamical_regime",
+      "paradigm": "Resting-state source-reconstructed MEG (90 channels, 600 Hz, 2 s epochs) comparing IV ketamine, LSD, and psilocybin against placebo, plus subjective ego-dissolution VAS ratings (PMCID:PMC5396066, PMID:28422113).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Retrospective 14-item visual analogue scale including ego dissolution ('disintegration of my self or ego')",
+          "quantitative_value": "KET: strong correlations (r > 0.5) between LZcN/LZsN/ACEN and ego-dissolution, vividness, and total intensity; LSD & PSIL: post-scan ego-dissolution correlations weaker/inconsistent (exact r values in Fig. 4, not_reported_in_text)",
+          "rationale": "Polarity-corrected after Round 1 audit: per protocol.md, score 3 denotes a persistent predictive self-model. Peak ketamine/LSD/psilocybin ego dissolution reflects collapse of the narrator/self-boundary toward minimal residual boundary maintenance (1/3), decoupling low ME-ness from elevated spontaneous signal diversity.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Amplitude/synchrony coalition entropy (ACE, SCE) and phase coherence (PC) across 90 MEG sources",
+          "quantitative_value": "ACE, LZc, and LZs significantly higher for KET and LSD vs placebo (p < 0.05 Bonferroni); PSIL non-significant; phase coherence (PC) showed no significant difference vs placebo for any drug",
+          "rationale": "Multichannel temporal/coalition entropy increases above normal wakefulness without any increase in global phase coherence—consistent with expanded dynamical repertoire rather than tighter unified workspace bottlenecking.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Phase-randomization normalized single-channel and multichannel Lempel-Ziv complexity (LZsN, LZcN, LZs, LZc)",
+          "quantitative_value": "LZsN higher vs placebo in 86% (PSIL, n=14), 100% (KET, n=19), and 93% (LSD, n=15) of participants (p < 0.05 Bonferroni for KET & LSD); exact Table 1 means not_reported_in_text",
+          "rationale": "Spontaneous LZ diversity reliably drops under propofol and rises above wakefulness under all three drugs even after spectral control, though spontaneous MEG lacks TMS causal perturbation to verify directed recurrence.",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares fixed-dose drug condition against placebo (LSD 75 ug IV, PSIL 2 mg IV, KET 0.25 mg/kg bolus + 0.375 mg/h) without dose-sweep criticality or hysteresis mapping.",
+          "score": null
+        }
+      },
+      "species_or_population": "Healthy human volunteers (LSD n = 15, ketamine n = 19, psilocybin n = 14)",
+      "what_disappeared_or_appeared": "Above-wakefulness spontaneous neural signal diversity (LZsN higher in 86%-100% of participants) appeared across ketamine, LSD, and psilocybin alongside alpha-power decrease and unchanged phase coherence, while subjective ego/self-boundary integrity diminished ('no narrator' without 'lights out')."
+    },
+    {
+      "case_name": "Drosophila Mushroom Body Recurrent MBON-DAN Feedback & Valence Flipping",
+      "citation": {
+        "authors": "Felsenberg J, Barnstedt O, Cognigni P, Lin S, Waddell S",
+        "identifier": "10.1038/nature21716",
+        "source_db": "europepmc",
+        "title": "Re-evaluation of learned information in Drosophila.",
+        "year": 2017
+      },
+      "claim_about_unified_awareness": "Recurrent, hierarchical evaluation loops and bistable valence flipping operate cleanly in a tiny ~10^5-neuron insect brain without neocortex or thalamocortical anatomy, placing recurrent error-correcting feedback well below the threshold of complex human global workspace.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M007",
+        "M002"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if extinction/reconsolidation switching in Drosophila occurs solely through purely feedforward synaptic decay without requiring recurrent MBON-to-DAN feedback signaling.",
+      "id": "M006",
+      "key_evidence_metric": "Causal genetic silencing mapping recurrent MBON-to-DAN feedback circuits that toggle learned odor valence between extinction and reconsolidation (n = 10 to n >= 23 per condition).",
+      "level": "effective_topology",
+      "paradigm": "Cell-type-specific genetic silencing and olfactory reward-memory reactivation driving extinction vs. reconsolidation in Drosophila (PMCID:PMC5392358, PMID:28379939).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Prediction-error-driven updating using internal reward expectation vs. sensory outcome omission",
+          "quantitative_value": "CS-only reactivation triggers endogenous aversive DAN feedback when expected reward is absent; no efference copy or self-model assayed",
+          "rationale": "Reflects basic internal homeostatic/valence tagging and expectation tracking (score 1) rather than active sensorimotor self-vs-world gating (score 2).",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Convergence of competing appetitive and aversive memory compartments into net mushroom body output skew",
+          "quantitative_value": "net learned odor preference (approach vs. avoidance) integrates original reward trace with newly written aversive extinction trace in neighboring MB zones; exact behavioral index values not_reported_in_abstract",
+          "rationale": "Compartment-spanning output skew acts as a local behavioral-valence bottleneck resolving conflicting evidence, though restricted to associative olfactory circuitry rather than a whole-brain workspace.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Causal necessity of recurrent & hierarchical MBON-to-DAN feedback loops during memory retrieval",
+          "quantitative_value": "alpha/alpha' MBONs drive negative-valence DANs in neighboring zones (extinction); gamma2alpha'1 MBONs recruit negative-valence DANs then re-engage positive-valence DANs (reconsolidation); behavioral assays n = 10 to n >= 23",
+          "rationale": "Directly demonstrates multi-layer closed-loop recurrent feedback between mushroom body output neurons and dopaminergic teaching neurons modulating stored memory valence.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Discrete outcome switching between extinction and cold-shock-sensitive reconsolidation lability window",
+          "quantitative_value": "reactivated memory enters labile state and returns to cold-shock-resistant state by 90 min (n = 10); blocking MB-MV1 DANs during CS- reactivation abolishes 6 h learned approach (n >= 12); exact threshold parameter not_reported_in_text",
+          "rationale": "Shows state-dependent switching between opposing memory trajectories (extinction vs. reconsolidation) with temporal bistability, though not mapped onto a physical criticality curve.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Drosophila melanogaster (adult)",
+      "what_disappeared_or_appeared": "Silencing alpha/alpha' MBONs or neighboring negative-valence DANs prevented extinction (opposing valence neutralization), while silencing gamma2alpha'1 MBONs or MB-MV1 DANs during CS- reactivation prevented reconsolidation of the original reward memory."
+    },
+    {
+      "case_name": "Octopus vulgaris Vertical Lobe Feedforward Memory Connectome",
+      "citation": {
+        "authors": "Bidel F, Meirovitch Y, Schalek RL, Lu X, Pavarino EC, Yang F, Peleg A, Wu Y, Shomrat T, Berger DR, Shaked A, Lichtman JW, Hochner B",
+        "identifier": "10.7554/eLife.84257",
+        "source_db": "europepmc",
+        "title": "Connectomics of the Octopus vulgaris vertical lobe provides insight into conserved and novel principles of a memory acquisition network.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "High-capacity associative memory acquisition in a behaviorally advanced cephalopod evolved on a predominantly feedforward fan-out/fan-in substrate rather than dense local recurrence, demonstrating that anatomical wiring motifs in learning hubs do not map 1:1 onto recurrent cortical architectures.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M006",
+        "M002"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if full-brain (non-VL) Octopus connectomics or in vivo multi-area electrophysiology reveals dominant long-range recurrent loops driving vertical-lobe memory acquisition and behavioral state transitions.",
+      "id": "M007",
+      "key_evidence_metric": "Serial-section EM connectome (260 x 390 x 27 um) quantifying sparse feedforward expansion (~1.8x10^6 -> ~25x10^6 VL cells), CAM balancing inhibition, and near-absence of SAM recurrence (N = 1/271).",
+      "level": "anatomical_substrate",
+      "paradigm": "Serial-section electron microscopy dense synaptic reconstruction of one lateral lobule of the Octopus vulgaris vertical lobe (PMCID:PMC10325715, PMID:37410519).",
+      "round": 1,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Static EM connectomics of a memory-acquisition lobe does not measure sensorimotor efference copy, body boundarying, or self-referential agency.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Complex amacrine (CAM) multi-input integration, ~400:1 AM-to-LN convergence, and global extrasynaptic neuromodulation",
+          "quantitative_value": "CAMs (1.6% of VL cells) integrate multiple input axons and SAMs for balancing feedforward inhibition; ~25 x 10^6 AMs converge ~400:1 onto LNs; dense-core vesicles (60-200 nm) indicate global extrasynaptic neuromodulation",
+          "rationale": "Sharpens stimulus-specific VL output via global activity monitoring and ~400:1 convergence, functioning as an associative bottleneck without cortical global workspace ignition.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Directed synaptic motif census across reconstructed SAM, CAM, SFL, AF, and LN neurons",
+          "quantitative_value": "~1.8 x 10^6 input axons innervate ~25 x 10^6 VL cells (89.3% SAMs, 1.6% CAMs; ~12 +/- 3.4 SAMs/axon); only 1/271 SAM presynaptic sites was self-recurrent (35% -> LN, 25% -> CAM, 26% -> climbing AF/NM); occasional reciprocal SFL-SAM/AF-SAM contacts",
+          "rationale": "Overwhelmingly feedforward fan-out/fan-in wiring rather than dense recurrent loops; scored 1 (not 0) solely due to rare self-recurrent and occasional reciprocal synaptic contacts plus dense-core neuromodulation.",
+          "score": 1
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Static ultrastructural reconstruction; physiological LTP thresholds, criticality, or state transitions are not dynamically recorded.",
+          "score": null
+        }
+      },
+      "species_or_population": "Octopus vulgaris (serial-section EM of one lateral lobule, vertical lobe)",
+      "what_disappeared_or_appeared": "Ultrastructural reconstruction revealed a newly identified complex amacrine (CAM) population (1.6%) mediating global feedforward balancing inhibition alongside sparse LTP-capable SAMs (89.3%), with near-zero direct SAM-to-SAM recurrent loops."
+    },
+    {
+      "case_name": "No-Report Infant Metacontrast Masking (3-8 Months, Habituation Paradigm)",
+      "citation": {
+        "authors": "Nakashima Y, Kanazawa S, Yamaguchi MK",
+        "identifier": "10.1016/j.cognition.2023.105666",
+        "source_db": "pubmed",
+        "title": "Metacontrast masking is ineffective in the first 6 months of life.",
+        "year": 2024
+      },
+      "claim_about_unified_awareness": "A behavioral no-report masking signature linked in adults to disruption of recurrent visual processing (metacontrast masking) is absent in infants under 7 months—suggesting early infant visual awareness operates with weaker/immature recurrent inhibitory masking dynamics than older infants and adults, without relying on P3b report ERPs.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M001",
+        "C001",
+        "C010",
+        "M009"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if simultaneous EEG/MEG during infant metacontrast masking reveals intact early recurrent feedback disruption before 7 months despite behavioral visibility, or if post-7-month masking fails without changing oculomotor/looking-time sensitivity.",
+      "id": "M008",
+      "key_evidence_metric": "Behavioral visual habituation / looking-time metacontrast masking assay across 3- to 8-month-old infants (N = 168), PubMed PMID:37984131 (https://pubmed.ncbi.nlm.nih.gov/37984131/).",
+      "level": "dynamical_regime",
+      "paradigm": "No-report visual habituation paradigm testing non-overlapping backward metacontrast masking across ages 3-8 months, eliminating verbal-report and P3b task-demand confounds (PMID:37984131).",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Passive visual habituation masking paradigm does not assay efference copy, body ownership, self-other contingency, or agency.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No neurophysiological recording (EEG/MEG/fMRI) was collected to measure global workspace broadcast, PCI, or cross-area integration.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Developmental onset of non-overlapping metacontrast masking susceptibility (behavioral proxy for recurrent visual processing disruption)",
+          "quantitative_value": "N = 168 infants (3-8 mo); metacontrast ineffective < 7 mo (younger infants perceive masked targets older infants cannot); exact looking-time/SOA statistics not_reported_in_abstract",
+          "rationale": "Metacontrast masking is classically interpreted as disrupting feedback/recurrent cortical processing; its ineffectiveness prior to 7 months indicates immature or weaker recurrent visual masking loops (scored conservatively at 1 for <7 mo developmental floor, rising toward 2 after 7 mo), though inference is strictly behavioral without direct electrophysiology.",
+          "score": 1
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Age-linked shift from ineffective to effective metacontrast masking across 3-8 months",
+          "quantitative_value": "qualitative developmental shift reported around 7 months of age; exact age-slope / inflection curve not_reported_in_abstract",
+          "rationale": "Reports a distinct developmental boundary (~7 mo) separating masking-resistant from masking-sensitive regimes, rather than direct measurement of a physical criticality curve or hysteresis loop.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human infants (3- to 8-month-olds, N = 168)",
+      "what_disappeared_or_appeared": "Before 7 months, metacontrast masking failed to suppress perception of the non-overlapping target (younger infants perceived a masked target older infants could not); effective metacontrast disruption appeared only after ~6-7 months."
+    },
+    {
+      "case_name": "Infant Emerging Sense of Agency (Action-Effect MMN & Limb-Specific Extinction Burst)",
+      "citation": {
+        "authors": "Zaadnoordijk L, Meyer M, Zaharieva M, Kemalasari F, van Pelt S, Hunnius S",
+        "identifier": "10.1016/j.dcn.2020.100760",
+        "source_db": "europepmc",
+        "title": "From movement to action: An EEG study into the emerging sense of agency in early infancy.",
+        "year": 2020
+      },
+      "claim_about_unified_awareness": "Active sensorimotor causal self-action modeling (boundary_maintenance_me) begins to emerge heterogeneously around 3-4.5 months—manifesting jointly as a neural violation-of-expectation MMN and a limb-specific behavioral extinction burst when self-caused contingencies cease—decoupling early agency from mere motor arousal or reflex learning.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M001",
+        "M002",
+        "M008",
+        "M013"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if a non-predictive model-free reinforcement/arousal circuit reproduces both the 200-350 ms ERP mismatch negativity and the trigger-arm-specific extinction burst slope difference (relative to contralateral arm) upon contingency cessation.",
+      "id": "M009",
+      "key_evidence_metric": "Contingency-cessation EEG mismatch negativity (200-350 ms) paired with limb-specific (trigger arm vs. contralateral arm) movement extinction burst in 3- to 4.5-month-old infants (n = 36 behavioral; n = 22 EEG; PMCID:PMC7013163, PMID:32072933, https://europepmc.org/article/PMC/PMC7013163).",
+      "level": "effective_topology",
+      "paradigm": "Three-phase baseline/connect/disconnect audiovisual action-effect contingency paradigm recording simultaneous infant movement kinematics and scalp EEG (MMN subgroup n = 10 vs. positive-waveform subgroup n = 12).",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Causal action-effect model indexed jointly by disconnect-phase EEG mismatch response and limb-specific (trigger vs. contralateral arm) behavioral extinction burst",
+          "quantitative_value": "Overall disconnect movement increase B = 15.04, SE = 2.90, t(60.774) = 5.19, p < 0.001, 95% CI [9.24, 20.84]; MMN subgroup (n = 10, 113.40 +/- 13.95 d) vs. positive-waveform subgroup (n = 12, 119.42 +/- 15.01 d): higher trigger-arm frequency in connect (B = 2.46, t(1154.72) = 3.52, p < 0.001) and disconnect (B = 5.45, t(1157.44) = 5.71, p < 0.001), and stronger limb-specific extinction-burst shape (B = 0.26, SE = 0.06, t(1248.13) = 4.32, p < 0.001, 95% CI [0.14, 0.39]); no connect-phase linear-increase difference (p = 0.836)",
+          "rationale": "Directly measures emerging self-generated action-effect prediction and limb-specific attribution in early infancy (score 2: active sensorimotor self-world contingency gating, below persistent narrative self-model = 3), while honestly noting it appeared only in the 10/22 MMN subgroup rather than all infants.",
+          "score": 2
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Targets focal action-effect prediction error (200-350 ms MMN) and limb movement counts rather than whole-brain global broadcast, workspace ignition, or PCI.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Presence of 200-350 ms mismatch negativity (MMN) upon omission of expected audiovisual action consequence",
+          "quantitative_value": "Whole-sample 200-350 ms MMN null (t(21) = -1.05, p = 0.847, one-tailed; 956 baseline / 1193 disconnect trials); subgroup split yielded n = 10 MMN vs. n = 12 positive-deflection infants",
+          "rationale": "An action-effect MMN implies top-down motor-to-sensory predictive feedback loops, but because polarity split post-hoc and directional coupling was not directly measured (and whole-sample MMN was null), scored conservatively at 2 (inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Heterogeneous subgroup split across 3- to 4.5-month-old infants during developmental emergence of agency",
+          "quantitative_value": "10/22 MMN vs. 12/22 positive-waveform infants at mean age ~116.7 +/- 14.5 d; no longitudinal transition curve measured",
+          "rationale": "Cross-sectional developmental heterogeneity indicates gradual maturation of causal agency rather than an experimentally titrated sharp phase transition or hysteresis loop.",
+          "score": 1
+        }
+      },
+      "species_or_population": "Human infants (3- to 4.5-month-olds; n = 36 behavioral, n = 22 EEG)",
+      "what_disappeared_or_appeared": "Upon sudden removal of the audiovisual contingency, overall limb movement increased, but only the 10/22 infants exhibiting a 200-350 ms MMN violation-of-expectation response displayed a significantly stronger limb-specific extinction burst in the trigger arm—marking an emerging causal action-effect model."
+    },
+    {
+      "case_name": "Multi-Drug Anesthetic Network Hysteresis & Explosive Synchronization (Sevoflurane & Ketamine)",
+      "citation": {
+        "authors": "Kim H, Moon JY, Mashour GA, Lee U",
+        "identifier": "10.1371/journal.pcbi.1006424",
+        "source_db": "europepmc",
+        "title": "Mechanisms of hysteresis in human brain networks during transitions of consciousness and unconsciousness: Theoretical principles and empirical evidence.",
+        "year": 2018
+      },
+      "claim_about_unified_awareness": "Loss and recovery of responsiveness under mechanistically distinct anesthetics (sevoflurane and ketamine) follow asymmetric clockwise trajectories in EEG network strength-vs-topography space—peaking in the 9-11 Hz alpha band—consistent with first-order explosive synchronization hysteresis rather than simple path-independent monotonic dampening.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M003",
+        "M004",
+        "C003",
+        "M011"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if pharmacokinetic effect-site equilibration and passive linear-filter/ramp-rate controls (cf. Kuizenga et al. 2018 PMID:29452809; local RTX GPU exp_b_langevin_neural_inertia) fully eliminate the clockwise alpha-band network hysteresis area across both drugs.",
+      "id": "M010",
+      "key_evidence_metric": "High-density EEG Phase Lag Index (PLI) average node degree vs. topographic similarity hysteresis area across baseline/induction/unconscious/emergence for ketamine (n = 15, 128-ch) and sevoflurane (n = 7, 64-ch) paired with anatomically informed explosive-synchronization simulations (PMCID:PMC6135517, PMID:30161118, https://europepmc.org/article/PMC/PMC6135517).",
+      "level": "dynamical_regime",
+      "paradigm": "Two independent human anesthetic titration datasets: ketamine (0.5 mg/kg subanesthetic over 40 min + 1.5 mg/kg bolus; n = 15) and sevoflurane (0.4% -> 0.6% -> 0.8%+ -> 0.6%; n = 7), with verbal command response every 30 s and Kuramoto/explosive-synchronization network modeling (200 configurations per parameter set).",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Behavioral state transitions are defined by binary hand-squeeze verbal command responsiveness; self-model, efference copy, and ego dissolution are not assayed.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Global PLI functional network average node degree and topographic similarity referenced to baseline",
+          "quantitative_value": "ketamine n = 15 (128-ch EEG) and sevoflurane n = 7 (64-ch EEG); emergence maintained higher topographic similarity than induction at matched average node degree across both drugs; exact per-band numeric areas in S1/S2 Tables (not_reported_in_text)",
+          "rationale": "Directly tracks whole-scalp network integration strength and hub-topography preservation across anesthetic transitions, showing structure reconfigures asymmetrically relative to coupling strength.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Phase Lag Index (PLI) phase-synchronization network degree across 0.1-31 Hz (2 Hz bins)",
+          "quantitative_value": "2-min epochs, 10-s moving windows; PLI is undirected phase locking rather than directed transfer entropy, Granger causality, or TMS-EEG PCI",
+          "rationale": "Captures distributed oscillatory phase coupling across 64/128 scalp channels, but undirected PLI cannot directly distinguish recurrent feedback from common-drive or volume-independent shared input.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "2D network parameter-space hysteresis area (induction vs. emergence path divergence) compared to explosive-synchronization model",
+          "quantitative_value": "alpha band (9-11 Hz) hysteresis area ~5-fold larger than smallest high-frequency band in both ketamine and sevoflurane; clockwise trajectories (higher baseline topographic similarity during emergence at equal strength); statistical threshold alpha = 0.05 Tukey-Kramer (exact p-values in S1/S2 Tables)",
+          "rationale": "Directly quantifies state-transition path dependence/hysteresis across two distinct anesthetic classes (NMDA antagonist + volatile GABAergic) and maps it to discontinuous first-order explosive synchronization; caveat noted that small sevoflurane n = 7 and PK/ramp-rate lags require explicit control (compare Kuizenga et al. 2018, PMID:29452809, which found no human propofol C50 neural inertia but significant sevoflurane hysteresis, and Friedman et al. 2010, PMC2912772).",
+          "score": 2
+        }
+      },
+      "species_or_population": "Healthy human volunteers (ketamine n = 15, sevoflurane n = 7) + anatomically informed oscillator network model",
+      "what_disappeared_or_appeared": "During both ketamine and sevoflurane transitions, functional network trajectories followed clockwise hysteresis loops (widest in the 9-11 Hz alpha band, ~5x larger than high frequencies), such that network topography remained closer to baseline during emergence than during induction at identical average connection strength."
+    },
+    {
+      "case_name": "Sub-Anesthetic Ketamine: Preserved TMS-EEG PCI vs. Elevated Spontaneous EEG Diversity & 11D-ASC",
+      "citation": {
+        "authors": "Farnes N, Juel BE, Nilsen AS, Romundstad LG, Storm JF",
+        "identifier": "10.1371/journal.pone.0242056",
+        "source_db": "europepmc",
+        "title": "Increased signal diversity/complexity of spontaneous EEG, but not evoked EEG responses, in ketamine-induced psychedelic state in humans.",
+        "year": 2020
+      },
+      "claim_about_unified_awareness": "Sub-anesthetic psychedelic/dissociative ketamine sharply decouples causal perturbational capacity (TMS-EEG PCI, unchanged from wakefulness) from spontaneous signal diversity (LZc/ACE/SCE, elevated above wakefulness and correlated with eyes-open state and subjective alterations), indicating PCI tracks the capacity for consciousness while spontaneous diversity tracks richness/entropy of ongoing content.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M003",
+        "M005",
+        "C002",
+        "C012",
+        "M012"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if a larger double-blind placebo-controlled cohort with dose-matched spectral controls finds significant TMS-EEG PCI elevation/collapse tracking psychedelic ego-dissolution scores, or finds spontaneous LZc/ACE/SCE elevation vanishes after controlling for spectral/ocular artifacts.",
+      "id": "M011",
+      "key_evidence_metric": "62-channel TMS-EEG Perturbational Complexity Index (PCI) vs. spontaneous EEG LZc, ACE, and SCE plus 11D-ASC questionnaire before and during sub-anesthetic ketamine infusion (N = 10; PMCID:PMC7682856, PMID:33226992, https://europepmc.org/article/PMC/PMC7682856).",
+      "level": "dynamical_regime",
+      "paradigm": "Open-label within-subject baseline vs. steady-state sub-anesthetic IV ketamine (median 0.7 mg/kg/hr, range 0.5-1.0 mg/kg/hr) with TMS-EEG and eyes-open/eyes-closed spontaneous 62-ch EEG plus retrospective 11D-ASC ratings.",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "11D-ASC questionnaire subscales (including experience of unity, disembodiment, anxiety) correlated with EEG complexity metrics",
+          "quantitative_value": "experience of unity vs. ACE (eyes open) r = -0.52, p = 0.13 (n.s.); anxiety vs. LZc (eyes open) r = 0.72, p < 0.05; complex imagery vs. LZc (eyes closed) r = -0.59, p = 0.07; mean 11D-ASC subscale totals not_extracted_from_fulltext",
+          "rationale": "Assays self/unity dissolution via validated 11D-ASC during sub-anesthetic dissociation (consistent with M005 polarity correction: reduced habitual self-boundary scored 1 rather than 3), though small N = 10 left the unity correlation non-significant.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Spontaneous amplitude/synchrony coalition entropy (ACE, SCE) and LZc alongside TMS-evoked PCI",
+          "quantitative_value": "Main effect of ketamine: LZc F(1,9) = 11.13, p < 0.05, r = 0.75 (+0.01 +/- 0.003); ACE F(1,9) = 10.67, p < 0.05, r = 0.74 (+0.02 +/- 0.005); SCE F(1,9) = 11.79, p < 0.05, r = 0.75 (+0.01 +/- 0.003). Eyes open > eyes closed: LZc F(1,9) = 20.83, r = 0.84; ACE F(1,9) = 17.78, r = 0.81; SCE F(1,9) = 16.71, r = 0.81 (all p < 0.05)",
+          "rationale": "Shows spontaneous multichannel coalition diversity rises above baseline wakefulness without any change in TMS-evoked causal integration (PCI), replicating M005's expanded-repertoire regime in the exact same cohort tested with TMS-EEG.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "TMS-evoked Perturbational Complexity Index (PCI; source entropy threshold 0.08, SNR > 2)",
+          "quantitative_value": "normal wakefulness mean PCI = 0.53 (SE = 0.02) vs. sub-anesthetic ketamine mean PCI = 0.55 (SE = 0.03), t(9) = -0.87, p = 0.41, r = 0.27; ICC = 0.31 for PCI vs. 0.88 for spatiotemporal activation; no dose correlation (rs = -0.04, p = 0.90)",
+          "rationale": "Directly confirms full wakefulness-level long-range causal perturbational complexity (score 3) persists unchanged during sub-anesthetic ketamine dissociation.",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Two-state baseline vs. fixed steady-state infusion design without continuous dose ramp, critical slowing, or hysteresis measurements.",
+          "score": null
+        }
+      },
+      "species_or_population": "Healthy human volunteers (N = 10; 7M/3F, median age 27.5, range 21-44)",
+      "what_disappeared_or_appeared": "All three spontaneous EEG signal-diversity metrics (LZc, ACE, SCE) increased significantly during sub-anesthetic ketamine (and were higher eyes-open than eyes-closed), whereas TMS-evoked PCI showed no significant change relative to normal wakefulness (0.55 vs. 0.53, p = 0.41)."
+    },
+    {
+      "case_name": "DMT-Induced Subcritical Shifts (DFA & fE/I) Correlate with Self-Dissolution",
+      "citation": {
+        "authors": "Irrmischer M, Aqil M, Luan L, Wang T, Engelbregt H, Carhart-Harris R, Linkenkaer-Hansen K, Timmermann C",
+        "identifier": "10.1523/JNEUROSCI.0344-25.2025",
+        "source_db": "europepmc",
+        "title": "DMT-Induced Shifts in Criticality Correlate with Self-Dissolution.",
+        "year": 2026
+      },
+      "claim_about_unified_awareness": "Dissolution of the usual sense of self/ego under DMT correlates directly with moving cortical oscillations AWAY from near-critical pink-noise (1/f) dynamics into a subcritical, higher-entropy / lower-complexity white-noise-like regime—resolving the apparent contradiction between elevated psychedelic 'entropy' (M005/M011) and criticality-based complexity maximization (M004/C004).",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M004",
+        "M005",
+        "M011",
+        "C004",
+        "C012"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if spectral-slope/muscle-artifact confounds explain the alpha/theta DFA and fE/I reductions, or if direct perturbational complexity (PCI) rises simultaneously above baseline in the same DMT participants while fE/I shifts subcritically.",
+      "id": "M012",
+      "key_evidence_metric": "31-channel EEG Detrended Fluctuation Analysis (DFA LRTCs) and functional excitatory-inhibitory ratio (fE/I) paired with ego/self-dissolution VAS ratings across placebo vs. IV DMT (N = 27; PMCID:PMC12809620, PMID:41285580, https://europepmc.org/article/PMC/PMC12809620).",
+      "level": "dynamical_regime",
+      "paradigm": "Combined within-subject placebo-controlled IV DMT EEG dataset (Study 1: n = 12 dose-finding 7-20 mg; Study 2: n = 15 counterbalanced 20 mg DMT fumarate vs. saline; 31-ch EEG cleaned with ICA) quantifying DFA, fE/I, and self-dissolution VAS.",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Visual Analog Scale (VAS) self-dissolution item ('I experienced a disintegration of my usual sense of self or ego') correlated with delta-DFA",
+          "quantitative_value": "theta DFA vs. self-dissolution: r(25) = -0.61, p = 0.001; alpha DFA vs. self-dissolution: r(25) = -0.56, p = 0.005 (widespread across scalp electrodes)",
+          "rationale": "Directly quantifies graded breakdown of habitual self-boundary (polarity-aligned with M005/M011: diminished self-boundary during peak dissolution scored 1 vs. persistent predictive self-model = 3) and ties it quantitatively to departure from near-critical temporal correlations.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Analyzes single-electrode oscillation amplitude-envelope LRTCs (DFA) and local fE/I ratio rather than inter-areal network efficiency, global workspace ignition, or PCI.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Resting-state 31-ch EEG without causal perturbation (TMS) or directed connectivity (Granger/TE); fE/I captures local E/I balance rather than directed long-range recurrent loops.",
+          "score": null
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Detrended Fluctuation Analysis (DFA) long-range temporal correlations and functional E/I ratio (fE/I) measuring distance and direction from criticality",
+          "quantitative_value": "N = 27 (12F, mean age 34.1 +/- 8.7 yr). DMT minus placebo DFA: theta delta = -0.06 (p < 0.0001), alpha delta = -0.09 (p < 0.0001), beta delta = -0.06 (p = 0.0004). Functional E/I ratio: alpha delta = -0.18 (p = 0.0003, parietal/occipital), beta delta = -0.14 (p = 0.0005, left occipital)",
+          "rationale": "Directly measures both proximity to criticality (DFA drop toward 0.5 white-noise) and directionality (fE/I drop into subcritical regime), demonstrating that increased randomness/entropy can coincide with reduced statistical complexity and departure from criticality.",
+          "score": 3
+        }
+      },
+      "species_or_population": "Healthy human volunteers (N = 27: 12F, mean age 34.1 +/- 8.7 yr)",
+      "what_disappeared_or_appeared": "Under IV DMT, long-range temporal correlations (DFA exponents) collapsed across theta, alpha, and beta bands while fE/I dropped significantly in alpha and beta bands—shifting oscillations away from near-critical pink-noise complexity into a subcritical, higher-entropy/lower-complexity regime tightly correlated with subjective self-dissolution."
+    },
+    {
+      "case_name": "Drosophila Cellular Efference Copy Cancelling Self-Generated Optic Flow",
+      "citation": {
+        "authors": "Kim AJ, Fitzgerald JK, Maimon G",
+        "identifier": "10.1038/nn.4083",
+        "source_db": "pubmed",
+        "title": "Cellular evidence for efference copy in Drosophila visuomotor processing.",
+        "year": 2015
+      },
+      "claim_about_unified_awareness": "Active sensorimotor self-vs-world boundarying (efference copy cancelling self-generated sensory flow during voluntary action) is implemented at the single-neuron circuit level in an insect brain (~10^5 neurons), establishing score 2/3 boundary_maintenance_me well below vertebrate neocortex.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M006",
+        "M009",
+        "M014",
+        "C011"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if silencing motor-command pathways leaves the sign-and-latency-matched optic-flow suppression intact purely via delayed peripheral proprioceptive reafference during voluntary flight turns.",
+      "id": "M013",
+      "key_evidence_metric": "Direct electrophysiological recordings from Drosophila visual motion-processing (optic flow) neurons during rapid voluntary flight turns, PubMed PMID:26237362 (https://pubmed.ncbi.nlm.nih.gov/26237362/).",
+      "level": "effective_topology",
+      "paradigm": "In vivo patch-clamp/electrophysiology in tethered flying Drosophila measuring motor-related inputs and latency relative to voluntary saccade-like flight turns (PMID:26237362).",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Sign- and latency-matched internal motor-related predictive suppression of self-generated optic flow during voluntary turns",
+          "quantitative_value": "optic-flow visual neurons receive motor-related inputs arriving with sign and latency calibrated to cancel expected visual drive from voluntary turns; exact latency (ms) and cell counts not_reported_in_abstract",
+          "rationale": "Exact rubric prototype for score 2 (active sensorimotor gating / efference copy separating self-action from external world motion), without implying a persistent reflective narrative self-model (score 3).",
+          "score": 2
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Single-neuron recordings in visual motion cells do not measure whole-brain integration or a global workspace bottleneck.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Directed internal motor-to-visual predictive feedback inputs during intended locomotion",
+          "quantitative_value": "motor-related inputs target optic-flow neurons with sign/latency matching expected reafference (small object-selective neurons may reflect proprioception or internal signals); exact amplitudes not_reported_in_abstract",
+          "rationale": "Directly documents real-time closed-loop internal motor-to-sensory feedback modulating visual gain across flight maneuvers, echoing vertebrate saccadic suppression across phyla.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Measures discrete turn-locked predictive cancellations rather than phase transitions, criticality, or hysteresis across a control parameter.",
+          "score": null
+        }
+      },
+      "species_or_population": "Drosophila melanogaster (adult, tethered flight)",
+      "what_disappeared_or_appeared": "During intended rapid flight turns, optic-flow visual neurons received internal motor-related predictive inputs of the sign and latency required to cancel self-generated visual motion, preventing voluntary turns from being misread as external world rotation."
+    },
+    {
+      "case_name": "Drosophila Isoflurane Preferentially Impairs Low-Frequency Feedback Connectivity (Granger Causality)",
+      "citation": {
+        "authors": "Cohen D, van Swinderen B, Tsuchiya N",
+        "identifier": "10.1523/ENEURO.0329-17.2018",
+        "source_db": "europepmc",
+        "title": "Isoflurane Impairs Low-Frequency Feedback but Leaves High-Frequency Feedforward Connectivity Intact in the Fly Brain.",
+        "year": 2018
+      },
+      "claim_about_unified_awareness": "Spectrally asymmetric hierarchical routing—low-frequency (0.1-5 Hz) center-to-periphery feedback versus high-frequency (10-45 Hz) periphery-to-center feedforward—is conserved from insects to mammals, and general anesthesia selectively disrupts low-frequency feedback even in a ~10^5-neuron invertebrate brain lacking neocortex or thalamus.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M003",
+        "M006",
+        "M013",
+        "C008",
+        "C010"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if heartbeat/movement artifacts or SNR loss fully account for the 0.1-5 Hz DAI collapse after amplitude/phase controls, or if structurally non-hierarchical circuits exhibit identical frequency-specific DAI reversal under 0.6% isoflurane.",
+      "id": "M014",
+      "key_evidence_metric": "Multi-electrode LFP (14 bipolar channels) Granger causality and directed asymmetry index (DAI) spanning peripheral optic lobes to central Drosophila brain at 0% vs. 0.6% isoflurane (N = 13 flies; PMCID:PMC5846228, PMID:29541686, https://europepmc.org/article/PMC/PMC5846228).",
+      "level": "effective_topology",
+      "paradigm": "Simultaneous 15-site multielectrode LFP recordings (bipolar-rereferenced to 14 channels, 1000 Hz) in awake (0%) vs. isoflurane-anesthetized (0.6%, air-puff unresponsive) tethered Drosophila on an air-supported ball, analyzed with Granger causality and 200 phase-randomized surrogates per channel/epoch.",
+      "round": 2,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Air-puff responsiveness is used strictly as a binary anesthesia-depth endpoint; no efference copy, self-other gating, or homeostatic valence is assayed.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Cross-hierarchy directed communication spanning peripheral optic lobes to central brain (14 differential channels)",
+          "quantitative_value": "N = 13 flies; 18-s resting no-visual-stimulus window after 180-s isoflurane equilibration; cluster-corrected across frequencies (p < 0.05)",
+          "rationale": "Demonstrates hierarchically segregated cross-area communication between peripheral and central insect brain regions (score 1: cross-talk/hierarchical coupling between neighboring subsystems without mammalian whole-cortex global ignition).",
+          "score": 1
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Spectrally segregated Granger causality (GC) and Directed Asymmetry Index (DAI) between center and periphery",
+          "quantitative_value": "0.1-5 Hz mediates center-to-periphery feedback (FB); 10-45 Hz mediates periphery-to-center feedforward (FF). At 0.6% isoflurane: low-frequency FB dominance over FF was abolished (DAI 0.1-5 Hz significantly increased, p < 0.05), while high-frequency FF dominance remained intact (DAI 10-45 Hz, p = 0.8)",
+          "rationale": "Directly measures directed recurrent feedback loops across hierarchical brain areas and confirms selective collapse of low-frequency feedback under general anesthesia—paralleling mammalian cortical findings (M003/M004) without neocortex or thalamus.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares discrete 0% awake and 0.6% isoflurane blocks rather than sweeping concentration continuously to resolve criticality, critical slowing, or hysteresis.",
+          "score": null
+        }
+      },
+      "species_or_population": "Drosophila melanogaster (adult, tethered on air-supported ball, N = 13)",
+      "what_disappeared_or_appeared": "During 0.6% isoflurane unresponsiveness, both FF and FB GC magnitudes dropped, but low-frequency (0.1-5 Hz) center-to-periphery feedback dominance disappeared selectively (DAI significantly shifted, p < 0.05) while high-frequency (10-45 Hz) feedforward dominance remained intact (p = 0.8)."
+    },
+    {
+      "case_name": "Newborn MEG Hierarchical \"Local-Global\" Rule Learning Gated by Autonomic Arousal (HRV)",
+      "citation": {
+        "authors": "Moser J, Schleger F, Weiss M, Sippel K, Dehaene-Lambertz G, Preissl H",
+        "identifier": "10.1016/j.dcn.2020.100871",
+        "source_db": "europepmc",
+        "title": "Magnetoencephalographic signatures of hierarchical rule learning in newborns.",
+        "year": 2020
+      },
+      "claim_about_unified_awareness": "Second-order hierarchical temporal integration—a no-report marker of primary conscious rule learning bridging fetal (>35 wk GA, C019) to 3-5 mo infant paradigms (M001, M008)—is already functional from term birth onward, but is strictly gated by endogenous autonomic arousal state (high HRV / active sleep vs. low HRV / quiet sleep).",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M001",
+        "M008",
+        "C019",
+        "M016"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if a preregistered newborn MEG cohort shows intact 720-745 ms second-order global rule-violation responses during verified low-HRV quiet sleep, or if full-sample HRV correlations vanish after controlling for total spectral power/ERR amplitude and movement artifacts.",
+      "id": "M015",
+      "key_evidence_metric": "Newborn auditory \"local-global\" oddball MEG (N = 20 usable newborns from 27 recorded / 50 datasets) quantifying early 200-400 ms MMR vs. late 720-745 ms second-order global violation stratified by heart rate variability SDNN (PMCID:PMC7585041, PMID:33122158, https://europepmc.org/article/PMC/PMC7585041).",
+      "level": "dynamical_regime",
+      "paradigm": "Passive no-report MEG auditory sequence paradigm (500/750 Hz, 200 ms tones, 4-tone sequences ssss/sssd) in term newborns in the first weeks of life, split by autonomic state via HRV SDNN (high HRV active N = 5, M = 24.04 +/- 2.53 ms vs. low HRV quiet N = 5, M = 13.4 +/- 3.33 ms; overall SDNN 9.37-27.79 ms).",
+      "round": 3,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Passive auditory oddball listening with autonomic HRV staging does not measure self/world distinction, efference copy, body ownership, or causal agency.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Late second-order global rule-violation MEG response (720-745 ms) integrating across consecutive 2-s tone sequences and 30 learning trials",
+          "quantitative_value": "HRV x global rule interaction F(1, 25.54) = 11.69, p = 0.002; high-HRV (N = 5) global effect F(1, 10.93) = 41.44, p < 0.001 vs. low-HRV (N = 5) F(1, 9.54) = 0.11, p = 0.747; full-sample Pearson r with HRV significant in ssss block (r = 0.55, p = 0.022) and non-significant in sssd block (r = 0.32, p = 0.19)",
+          "rationale": "Directly demonstrates vigilance-gated integration across multi-second blocks (scored 2 rather than 3 because the late window was narrow [720-745 ms], high-variance, extreme-group N = 5 vs. 5, and one block correlation [sssd] was non-significant).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Dissociation between early first-order local violation MMR (200-400 ms) and late second-order global violation response (720-745 ms)",
+          "quantitative_value": "Early 200-400 ms local violation main effect F(1, 46.08) = 12.84, p < 0.001 (global main effect p = 0.433, interaction p = 0.328); only double-deviant sssD differed from both standards (pfdr = 0.011); late global effect emerged >700 ms only in high-HRV state",
+          "rationale": "Hierarchical sequence updating across multiple seconds implies recurrent/predictive cortical loops beyond bottom-up sensory adaptation, though scalp MEG lacks causal perturbation or directional connectivity measures.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Autonomic arousal state (HRV SDNN) gating presence vs. absence of the late second-order global response",
+          "quantitative_value": "All-or-none subgroup divergence between high-HRV (p < 0.001) and low-HRV (p = 0.747) groups alongside graded linear correlation across N = 20 in ssss block (r = 0.55, p = 0.022); no continuous phase-transition curve measured",
+          "rationale": "Reflects state-dependent gating between quiet and active newborn vigilance states (consistent with metastable switching), without direct titration of criticality or hysteresis.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human term newborns (N = 20 usable datasets from 27 recorded)",
+      "what_disappeared_or_appeared": "Early local mismatch responses (200-400 ms) persisted regardless of global rule, whereas the late (>700 ms) second-order global rule-violation response appeared robustly only in high-HRV active newborns and disappeared completely in low-HRV quiet newborns."
+    },
+    {
+      "case_name": "Infant Cross-Modal Visuo-Tactile Peripersonal Space Boundarying (4- & 8-Month SEPs)",
+      "citation": {
+        "authors": "Orioli G, Parisi I, van Velzen JL, Bremner AJ",
+        "identifier": "10.1038/s41598-023-45897-4",
+        "source_db": "europepmc",
+        "title": "Visual objects approaching the body modulate subsequent somatosensory processing at 4 months of age.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "Cross-modal representation of the body's spatial boundary (peripersonal space linking unattended visual trajectory to subsequent hand touch) is already neurally functional at 4 months of age—offering a cleaner, non-post-hoc neurophysiological marker of early body-world boundarying than mobile-paradigm MMN splits (M009/C018)—and reorganizes continuously toward surprise-weighted processing across 8 months.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M009",
+        "C018",
+        "M015",
+        "M020"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if non-body-directed visual motion controls (lateral motion matched for looming velocity/contrast) produce identical 202-700 ms SEP enhancements at 4 months, or if the exploratory Condition x Age reversal in 8-month-olds fails preregistered longitudinal replication.",
+      "id": "M016",
+      "key_evidence_metric": "128-channel EEG somatosensory evoked potentials (SEPs) to hand vibrotactile stimuli preceded by unattended 3D approaching vs. receding visual motion in 4-month-olds (n = 20) and 8-month-olds (n = 20) (PMCID:PMC10663495, PMID:37989781, https://europepmc.org/article/PMC/PMC10663495).",
+      "level": "effective_topology",
+      "paradigm": "Passive cross-modal EEG paradigm: infants fixated an upper-screen attention-getter while an unattended 3D red ball approached or receded in the lower visual field (333 ms), followed by a 333-ms blank gap and a 200-ms vibrotactile pulse to the infant's hands (30 cm from screen); 31 four-month-olds and 34 eight-month-olds were excluded for restlessness/artifacts/error.",
+      "round": 3,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Differential cortical somatosensory processing (202-700 ms SEPs) driven by body-approaching vs. receding unattended visual trajectories",
+          "quantitative_value": "4 mo (n = 20, 125 +/- 9.24 d): all 5 collapsed-localizer SEP components enhanced by approaching vs. receding motion (Table 1: P286 t(19) = 3.717, p = 0.001, dz = 0.831; N398 t(19) = 3.803, p = 0.001, dz = 0.850; P446 t(19) = 3.463, p = 0.003, dz = 0.774; N560 t(19) = 2.518, p = 0.021, dz = 0.563; P622 t(19) = 2.490, p = 0.022, dz = 0.557; note prose also labels P446/P622 as P506/P662). 8 mo (n = 20, 248 +/- 8.06 d): group paired t-tests null (p = 0.361-0.630), but LMM Condition x Age-in-days significant (P240 t(18) = 2.662, p = 0.016; N362 t(18) = 2.916, p = 0.009; P470 t(18) = 2.135, p = 0.047)",
+          "rationale": "Directly measures cross-modal multisensory self-body-boundary encoding distinguishing looming threats/contacts from receding objects in peripersonal space (score 2: active sensorimotor/peripersonal body-boundary gating, below persistent narrative self-model = 3; note it is receptive/predictive rather than motor efference copy).",
+          "score": 2
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Cross-modal spatiotemporal integration bridging unattended visual motion and delayed tactile processing across a 333-ms gap",
+          "quantitative_value": "Autocorrelation-corrected sample-by-sample divergence spanned 202-700 ms post-tactile onset across grand-average SEPs in 4-month-olds (n = 20); no whole-brain global workspace or PCI metric computed",
+          "rationale": "Demonstrates sustained cross-modal visual-somatosensory cortical integration over >600 ms total delay, though without whole-brain graph integration or TMS perturbational testing.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Late sustained cross-modal SEP modulation (202-700 ms) following a 333-ms blank interval post-visual motion",
+          "quantitative_value": "Five distinct significant late components from 202 to 700 ms (dz = 0.557-0.850 at 4 mo); undirected scalp ERPs without directed Granger/TE or TMS perturbation",
+          "rationale": "Sustained modulation across a 333-ms stimulus gap and late 202-700 ms cortical components imply cross-modal predictive/recurrent circuitry, but lacks directional effective-connectivity proof.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Cross-sectional developmental reorganization between 4 and 8 months via continuous Age-in-days LMM",
+          "quantitative_value": "Exploratory LMM showed continuous shift with age in days across 230-257 d from approaching-enhanced toward receding-enhanced (unexpected) SEPs (p = 0.009-0.047); no abrupt cliff or hysteresis measured",
+          "rationale": "Indicates graded developmental maturation/re-weighting of peripersonal prediction rather than a sharp phase transition.",
+          "score": 1
+        }
+      },
+      "species_or_population": "Human infants (4-month-olds n = 20, 8-month-olds n = 20; 128-ch EEG)",
+      "what_disappeared_or_appeared": "At 4 months, unattended approaching visual motion robustly enhanced subsequent hand-tactile SEPs (202-700 ms, all 5 components p <= 0.022); by 8 months, the group-average enhancement disappeared and progressively reversed with age in days toward enhanced SEPs after receding (unexpected) visual motion."
+    },
+    {
+      "case_name": "PhiID Synergistic Global Workspace Breakdown Across Propofol Anesthesia & Chronic DoC",
+      "citation": {
+        "authors": "Luppi AI, Mediano PAM, Rosas FE, Allanson J, Pickard J, Carhart-Harris RL, Williams GB, Craig MM, Finoia P, Owen AM, Naci L, Menon DK, Bor D, Stamatakis EA",
+        "identifier": "10.7554/eLife.88173",
+        "source_db": "europepmc",
+        "title": "A synergistic workspace for human consciousness revealed by Integrated Information Decomposition.",
+        "year": 2024
+      },
+      "claim_about_unified_awareness": "Classical Integrated Information Decomposition (PhiID / revised non-negative PhiR) localizes a convergent loss-of-consciousness breakdown—shared across both propofol anesthesia and chronic severe brain injury—specifically to synergistic gateway hubs in the default mode network (precuneus, mPFC, bilateral IPC), distinguishing true synergistic integration from redundancy-contaminated whole-minus-sum Phi and empirically linking GNWT-style broadcasting with IIT-style integration.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M003",
+        "M004",
+        "C005",
+        "C022",
+        "C028",
+        "M018"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if the PhiR DMN-gateway collapse disappears under sub-second electrophysiological (EEG/iEEG/MEG) PhiID sampling, fails to track covert awareness in cognitive motor dissociation (C024), or is reproduced identically by linear Gaussian surrogate networks matched for static covariance and spectral power (cf. unfolding-argument hierarchy critique, C028).",
+      "id": "M017",
+      "key_evidence_metric": "454-region (Schaefer-400 + Tian-54) resting-state fMRI Integrated Information Decomposition (PhiID), synergy/redundancy participation coefficients, and revised integrated information (PhiR vs. whole-minus-sum Phi) across HCP (N = 100), propofol anesthesia/recovery (N = 15), and chronic DoC (N = 22) (PMCID:PMC11257694, PMID:39022924, https://europepmc.org/article/PMC/PMC11257694).",
+      "level": "effective_topology",
+      "paradigm": "Three resting-state fMRI datasets: (i) HCP healthy controls (N = 100), (ii) propofol general anesthesia (Marsh 3-compartment target-controlled infusion, 0.3 ug/mL steps to Ramsay 5, clinicians unblinded; Awake / Deep / Recovery, N = 15), and (iii) chronic DoC patients (N = 22, UWS/MCS from 71 recruited cohort). Corroborated conceptually by companion PhiID causal-emergence study Luppi et al. 2023 (10.1016/j.neuroimage.2023.119926, PMID:36740030; DoC ANOVA F(2,37) = 26.08, p < 0.001).",
+      "round": 3,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Resting-state fMRI during Ramsay 5 propofol anesthesia and chronic DoC does not assay efference copy, body boundarying, or self-dissolution scores.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "PhiID synergistic global workspace (DMN gateway nodes vs. ECN broadcaster nodes) and consciousness-specific PhiR edge reductions shared by anesthesia and DoC",
+          "quantitative_value": "Overall PhiR balance favored reduced integrated information during unconsciousness (sum of F-scores across significant edges = -25.37), concentrated in DMN gateways (bilateral precuneus, mPFC, bilateral IPC, plus left temporal cortex), restored on propofol recovery; original whole-minus-sum Phi failed to show consistent reductions (exact edge-wise p-values and DOC UWS/MCS subgroup counts not_extracted_from_fulltext)",
+          "rationale": "Directly measures an information-theoretic global workspace architecture (synergistic gateways + redundant broadcasters) whose integrated information breaks down across both reversible pharmacology and permanent brain injury and restores on recovery.",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Time-delayed multivariate PhiID / revised PhiR information integration across 454 cortical and subcortical ROIs",
+          "quantitative_value": "454 ROIs (Schaefer-400 + Tian-54); quantifies temporal synergy/redundancy/unique information transfer across consecutive fMRI TRs; slow BOLD sampling cannot resolve millisecond recurrent spikes or causal perturbation (TMS/PCI)",
+          "rationale": "Directly captures time-lagged bidirectional statistical integration across whole-brain networks, though slow hemodynamic BOLD resolution and observational (non-perturbational) design cap score at 2.",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares discrete Awake, Ramsay 5 Deep, and Recovery steady-state fMRI scans plus chronic DoC without continuous dose-ramp critical slowing, hysteresis, or phase-transition estimation.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human adults (HCP N = 100; propofol anesthesia N = 15; chronic DoC N = 22)",
+      "what_disappeared_or_appeared": "Across both propofol-induced unconsciousness and chronic disorders of consciousness, revised integrated information (PhiR) collapsed preferentially inside synergistic workspace gateway nodes (DMN: precuneus, mPFC, bilateral IPC; net F-score sum = -25.37) and restored upon anesthetic recovery—whereas redundant broadcaster nodes and original whole-minus-sum Phi did not consistently track loss of consciousness."
+    },
+    {
+      "case_name": "Resting-State EEG Avalanche Criticality & 0-1 Chaos Predict Individual TMS-EEG PCImax Across Propofol, Xenon, and Ketamine",
+      "citation": {
+        "authors": "Maschke C, O'Byrne J, Colombo MA, Boly M, Gosseries O, Laureys S, Rosanova M, Jerbi K, Blain-Moraes S",
+        "identifier": "10.1038/s42003-024-06613-8",
+        "source_db": "europepmc",
+        "title": "Critical dynamics in spontaneous EEG predict anesthetic-induced loss of consciousness and perturbational complexity.",
+        "year": 2024
+      },
+      "claim_about_unified_awareness": "Individual causal perturbational complexity (PCImax) is directly predictable from spontaneous resting-state EEG proximity to avalanche criticality and the edge of chaos across propofol, xenon, and ketamine (6.5% LOSO error; perfect separation at 0.35), unifying criticality theory with TMS-EEG PCI—while revealing that propofol/xenon shift avalanche branching DOWN (subcritical) yet push low-frequency 0-1 chaoticity, LLE, and delta Hurst exponent UP, confirming non-equivalence of criticality metrics (cf. M012 vs. C017; round3_gpu_results.json Exp C).",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M003",
+        "M004",
+        "M011",
+        "M012",
+        "C002",
+        "C017",
+        "C023"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if an independent larger cohort (with spectral/AR(1) surrogate controls matching round3_gpu_results.json Exp C, where narrowband AR(1) yields K_01 = 0.973-0.979) fails to reproduce LOSO PCImax prediction accuracy (<10% MAE) or shows conscious states far from both avalanche criticality and edge-of-chaos thresholds.",
+      "id": "M018",
+      "key_evidence_metric": "Secondary reanalysis of Sarasso et al. 2015 (M003; N = 15: propofol n = 5, xenon n = 5, ketamine n = 5) pairing 60-ch resting-state EEG avalanche criticality, modified 0-1 chaos (K-median), LLE, Hurst exponent, LZC, and MSE against each subject's TMS-EEG PCImax (PMCID:PMC11300875, PMID:39103539, https://europepmc.org/article/PMC/PMC11300875).",
+      "level": "dynamical_regime",
+      "paradigm": "Within-subject secondary reanalysis of the Sarasso et al. 2015 (M003) dataset (NOT an independent replication cohort): 10-min pre-TMS 60-ch resting-state EEG followed by 6-8 min TMS-EEG (PCImax) during wakefulness and propofol (n = 5), xenon (n = 5), or ketamine (n = 5) unresponsiveness (ketamine retained vivid dreams). Ridge regression with LOSO cross-validation (n = 15 splits) predicts individual PCImax.",
+      "round": 3,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Binary conscious (wake/ketamine dreaming) vs. unconscious (propofol/xenon) classification from retrospective reports; does not measure ego dissolution, body boundarying, or efference copy.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Avalanche spatial pattern repertoire size and diversity paired with individual TMS-EEG PCImax",
+          "quantitative_value": "Repertoire size decreased under propofol (t(4) = 3.17, p = 0.034) and xenon (t(4) = 6.35, p = 0.006); diversity decreased under propofol (t(4) = 5.22, p = 0.019) and xenon (t(4) = 8.86, p = 0.003), unchanged under ketamine; threshold 0.35 gave perfect separation of true and predicted PCImax (n = 15)",
+          "rationale": "Directly links whole-scalp resting-state avalanche repertoire diversity to globally propagating causal perturbational complexity (PCImax) across dissociated unresponsiveness.",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Individual TMS-EEG PCImax predicted by spontaneous EEG ridge regression model (LOSO cross-validation)",
+          "quantitative_value": "In-sample mean error 0.02 (avg deviation 0.038 +/- 0.028); LOSO (n = 15 splits) mean error 0.065 / 6.5% (avg deviation 0.065 +/- 0.042); per-condition LOSO mean errors: xenon 0.04, propofol 0.04, ketamine 0.06, wake 0.05. All criticality/chaos features correlated with PCImax (p < 0.01) except PCF",
+          "rationale": "Directly grounds spontaneous dynamics against causal TMS-EEG perturbational complexity (PCImax) in the same individuals—scored 3 while transparently noting dataset reuse from M003 (N = 15, n = 5/drug).",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Dual-framework criticality battery: avalanche criticality (power-law slopes, branching ratio, Fano factor) + edge of chaos (modified 0-1 chaos K-median, LLE, covariance width) + LRTC Hurst exponent",
+          "quantitative_value": "Propofol: branching ratio t(4) = 5.26 (p = 0.019), Fano factor t(4) = 6.18 (p = 0.014), size slope t(4) = -7.18 (p = 0.006), LLE t(4) = -7.56 (p = 0.005), cov width t(4) = -2.96 (p = 0.042), LZC t(4) = 6.75 (p = 0.005), delta Hurst t(4) = -4.76 (p = 0.036, increased LRTC), MSE t(4) = -9.46 (p = 0.003, increased), 0-1 chaos increased <=4 Hz (p < 0.05). Xenon: branching ratio t(4) = 10.73 (p = 0.002), Fano t(4) = 20.50 (p < 0.001), LLE t(4) = -6.65 (p = 0.008), 0-1 chaos increased 4-7 Hz (p < 0.05), alpha Hurst decreased t(4) = 5.55 (p = 0.021). Ketamine: no significant difference in branching ratio, Fano, 0-1 chaos, LLE, LZC, or MSE vs. wake",
+          "rationale": "Directly quantifies BOTH avalanche criticality and edge-of-chaos criticality plus Hurst LRTC in the same recordings, revealing opposite sign shifts across metrics and bands (critical caveat against scalar criticality labels!).",
+          "score": 3
+        }
+      },
+      "species_or_population": "Healthy human volunteers (N = 15, secondary reanalysis of M003: n = 5 propofol, n = 5 xenon, n = 5 ketamine)",
+      "what_disappeared_or_appeared": "Under propofol and xenon unconsciousness (but NOT ketamine dreaming), resting-state EEG departed simultaneously from avalanche criticality (lower branching ratio, Fano factor, repertoire diversity) and from the edge of chaos (higher low-frequency 0-1 chaos K-median, LLE, and covariance width), while delta Hurst and MSE rose—and these spontaneous features jointly predicted individual TMS-EEG PCImax within 6.5% LOSO error."
+    },
+    {
+      "case_name": "Rodent Intracranial Electrical Stimulation PCIST Across Propofol, Sevoflurane, and Ketamine",
+      "citation": {
+        "authors": "Arena A, Comolatti R, Thon S, Casali AG, Storm JF",
+        "identifier": "10.1523/ENEURO.0343-20.2021",
+        "source_db": "europepmc",
+        "title": "General Anesthesia Disrupts Complex Cortical Dynamics in Response to Intracranial Electrical Stimulation in Rats.",
+        "year": 2021
+      },
+      "claim_about_unified_awareness": "Causal perturbational complexity (PCIST) generalizes directly from humans to lissencephalic rodents (Rattus norvegicus): propofol and sevoflurane abolish complex cortico-cortical propagation via brief activity-dependent high-frequency suppression (neuronal silence / bistable down-states) even as initial excitation scales linearly, whereas ketamine retains late wake-like complexity despite total behavioral unresponsiveness.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M003",
+        "M011",
+        "M014",
+        "C002",
+        "C027",
+        "M018"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if pharmacological prevention of the 0.08-0.18 s high-frequency suppression during propofol/sevoflurane anesthesia fails to restore PCIST and 5-14 Hz ISPC cluster degree, or if comparable high-PCIST responses arise in an isolated rodent cortical slab lacking thalamocortical loops.",
+      "id": "M019",
+      "key_evidence_metric": "First in vivo non-human animal PCI assay: 16-channel epidural EEG Perturbational Complexity Index state-transition (PCIST) following right M2 bipolar electrical stimulation in rats across wakefulness, propofol (n = 9), sevoflurane (n = 10), and ketamine (n = 8) (PMCID:PMC8354715, PMID:34301724, https://europepmc.org/article/PMC/PMC8354715).",
+      "level": "effective_topology",
+      "paradigm": "Head-fixed chronic 16-screw epidural EEG in adult rats with 1-ms bipolar electrical stimulation (50 uA, plus 40-100 uA sweep in n = 5) in right M2 across wakefulness and randomized days of propofol (~1.1 mg/kg/min IV), sevoflurane (5%), or ketamine (~1.8 mg/kg/min IV) at doses abolishing pain withdrawal. (Complements non-human primate CL-thalamic bidirectional Phi* studies Afrasiabi et al. 2021 PMID:33730543 and Redinbaugh et al. 2022 PMID:35816488.)",
+      "round": 3,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Head-fixed passive cortical stimulation assay using pain-withdrawal absence as anesthetic endpoint; does not measure efference copy, body boundarying, or self-modeling.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "PCIST principal-component dimensionality and inter-areal 5-14 Hz ISPC functional connectivity cluster degree (CD) across 16 bilateral epidural electrodes",
+          "quantitative_value": "Number of surviving PCs dropped wake 4.44 +/- 0.18 -> propofol 1.55 +/- 0.24 (mean diff = -2.89 [95% CI -3.44, -2.33], Wilcoxon p = 0.004); 5-14 Hz CD significantly higher in wake vs. propofol (n = 9) and sevoflurane (n = 10) across 0.08-0.3 s, conserved with ketamine (n = 7)",
+          "rationale": "Directly measures spatial differentiation and bilateral inter-areal connectivity across a lissencephalic rodent cortex (scored 2 rather than 3 because no behavioral/frontoparietal global workspace ignition is demonstrated).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Causal intracranial stimulation-evoked EEG complexity (PCIST, 0.08-0.6 s window) and stimulation-depth dependence",
+          "quantitative_value": "Propofol (n = 9): PCIST dropped wake 42.35 +/- 3.47 -> propofol 6.63 +/- 1.38 (mean diff = -35.7 [95% CI -41.16, -29.93], Wilcoxon p = 0.004); NST dropped 9.42 +/- 0.48 -> 4.14 +/- 0.57 (p = 0.004). Sevoflurane (n = 10): similarly low PCIST (no diff vs. propofol) with HF suppression -1.04 +/- 0.40 dB at 0.075 +/- 0.005 s. Ketamine (n = 8): intermediate early PCIST converging with wake from 0.44 s to 1.1 s. Depth correlation (L1-upper L5, n = 6): wake R2 = 0.908 (p = 0.003), ketamine R2 = 0.922 (p = 0.002)",
+          "rationale": "Direct in vivo causal probe of long-range recurrent cortical dynamics establishing conserved cross-species sensitivity to propofol/sevoflurane vs. ketamine, plus laminar deep-layer dependence.",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Activity-dependent high-frequency (HF) suppression onset across graded electrical pulse intensities (40-100 uA) under propofol",
+          "quantitative_value": "Early ERP rms scaled linearly with intensity in wake (R2 = 0.988, p = 0.006) and propofol (R2 = 0.968, p = 0.016; no difference between states, p = 0.917), whereas propofol drove linear deepening of 0.08-0.18 s HF suppression (wake +4.13 +/- 0.59 dB -> propofol -0.79 +/- 0.25 dB, diff -4.92 dB, p = 0.004; intensity fit R2 = 0.969, p = 0.015)",
+          "rationale": "Reveals a bistability/neuronal-silence mechanism truncating recurrent dynamics despite intact initial excitation, though drug concentration itself was held at discrete steady-state anesthesia rather than swept continuously for hysteresis/criticality.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Rattus norvegicus (adult rats; propofol n = 9, sevoflurane n = 10, ketamine n = 8)",
+      "what_disappeared_or_appeared": "Propofol and sevoflurane abolished late sustained HF activation, reduced 5-14 Hz ISPC connectivity, and collapsed PCIST (42.35 -> 6.63 under propofol) via a deep 0.08-0.18 s activity-dependent HF suppression even as early excitation remained linearly intact; ketamine preserved sustained phase-locking and late wake-like PCIST from 0.44 s onward despite total loss of pain withdrawal."
+    },
+    {
+      "case_name": "Cleaner Fish (Labroides dimidiatus) Mirror Mark Test & Composite Self-Face Photograph Recognition",
+      "citation": {
+        "authors": "Kohda M, Bshary R, Kubo N, Awata S, Sowersby W, Kawasaka K, Kobayashi T, Sogawa S",
+        "identifier": "10.1073/pnas.2208420120",
+        "source_db": "europepmc",
+        "title": "Cleaner fish recognize self in a mirror via self-face recognition like humans.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "Beyond local peripheral corollary-discharge anti-desensitization (M013, C020), a non-cortical teleost fish (~10^7-10^8 neurons, lacking mammalian 6-layer neocortex) passes both the mirror mark test and a motionless marked self-face photograph test—supporting the controversial hypothesis of a persistent internal visual self-image ('private self-awareness') independent of online kinesthetic-visual contingency matching.",
+      "confidence": "low",
+      "cross_reference_ids": [
+        "M013",
+        "C020",
+        "C010",
+        "M016"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if independent multi-lab blinded replications show throat-scraping fails under automated mirror-free/sham-mark/unfamiliar-face-matched brightness controls, or if cleaner fish generalize the self-face inhibition to any mirror-habituated conspecific photograph without forming a persistent body-linked self-representation.",
+      "id": "M020",
+      "key_evidence_metric": "Mirror mark test (n = 10), composite self-face/unfamiliar-body vs. unfamiliar-face/self-body photograph aggression tests (n = 10), familiar-face control (n = 8), and mark-naive motionless marked self-photograph test (n = 8) in Labroides dimidiatus (PMCID:PMC9963968, PMID:36745814, https://europepmc.org/article/PMC/PMC9963968).",
+      "level": "effective_topology",
+      "paradigm": "Behavioral multi-experiment paradigm in captive cleaner wrasse (61-69 mm TL): 7-d mirror habituation followed by subcutaneous brown VIE throat mark test, laminated reversed composite photograph aggression assays (SS, SU, US, UU; 5-min windows), and motionless marked self-photo vs. marked familiar-photo mark tests. Blinded dual-observer subset (5/16 videos): throat-scraping r = 0.999 (P < 0.0001), body-scraping r = 1.00 (P < 0.002).",
+      "round": 3,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Self-directed throat-scraping to mirror/photo marks and selective facial-identity aggression suppression on motionless composite photographs",
+          "quantitative_value": "Mirror mark test (n = 10): throat scraping 2.85 +/- 0.40 SEM/h (mark + mirror) vs. 0.00 +/- 0.00 (unmarked mirror & marked no-mirror), chi2 = 20.00, df = 2, P < 0.0001; throat-observing posture 70.50 +/- 5.70 vs. 22.50 +/- 2.50 s/10 min (P = 0.002). Composite photos (n = 10, Exp 3): total aggression Friedman chi2(5) = 36.51, P < 0.0001, Kendall W = 0.730 (UU before MSR 20.2 +/- 4.6 vs. SS 1.4 +/- 0.3 [note: source prose contains a 'before MSR' typo where context describes post-MSR SS]; exact post-MSR SU/US means in Fig. 3 not_reported_in_text). Familiar vs. self vs. stranger composite (n = 8): chi2(2) = 16.00, P < 0.001, Kendall W = 1.000. Motionless marked self-photo (n = 8 mark-naive): 6/8 (75%) scraped throat vs. 0/8 unmarked self-photo and 0/8 marked familiar photo",
+          "rationale": "Directly tests a persistent internal self-image decoupled from online motor-visual contingency matching (scoring 3 per the experimental operationalization—distinct from local efference copy = 2 in M013/C020), while confidence stays 'medium' pending adversarial scrutiny of cleaner-wrasse self-model controversies, single-lab provenance, and small n = 8-10.",
+          "score": 3
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Purely behavioral experiment with no neural recording (EEG/LFP/imaging) assessing cross-area integration or global workspace dynamics.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "No neurophysiological recording, lesion, or perturbation of teleost telencephalic/pallial circuits was conducted.",
+          "score": null
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares discrete pre- vs. post-MSR exposure blocks without continuous dynamical phase-transition or criticality profiling.",
+          "score": null
+        }
+      },
+      "species_or_population": "Labroides dimidiatus (cleaner wrasse, adult; n = 8-10 per experiment)",
+      "what_disappeared_or_appeared": "After passing the mirror mark test (10/10), aggression toward motionless self-face photographs (SS and composite self-face/unfamiliar-body SU) disappeared while aggression toward unfamiliar-face photographs (UU and US) persisted; strikingly, 6/8 mark-naive fish also executed self-directed throat-scraping when viewing a motionless marked self-photograph (0/8 for marked familiar photo), implying retention of a static visual self-face image beyond online contingency matching."
+    },
+    {
+      "case_name": "Preverbal Infant Attentional Blink & Global Workspace Bottleneck (Saccades, Pupil, 10 Hz SSVEP, P400 Fly-By)",
+      "citation": {
+        "authors": "Leroy F, Naik S, Gulbinaite R, Palu M, Battaglia D, Dehaene-Lambertz G",
+        "identifier": "10.1073/pnas.2526752123",
+        "source_db": "europepmc",
+        "title": "Dynamics of the attentional blink in preverbal infants.",
+        "year": 2026
+      },
+      "claim_about_unified_awareness": "By 4 months postterm—without relying on P3b report ERPs, active verbal tasks, or looking-time-only PPS paradigms—human infants exhibit a serial central-access bottleneck (attentional blink) across saccades, pupillometry, and 10 Hz SSVEP modulation, gated trial-by-trial by depth of engagement with T1 despite identical physical input.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M001",
+        "M008",
+        "C001",
+        "C029",
+        "C030",
+        "C032"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if replication in a larger low-attrition infant cohort shows the 400 ms T2 deficit and Early-vs-Late P400 T2_I difference vanish after controlling for low-level retinal masking, gaze-jitter artifacts, and prestimulus arousal (baseline pupil size).",
+      "id": "M021",
+      "key_evidence_metric": "Simultaneous 128-ch EEG (10 Hz flickering-background SSVEP, P400 fly-by latency, variability quenching, TED), Tobii TX300 saccades, and pupil dilation in 4-month-old infants (N = 19 included, 23 excluded; PMCID:PMC12974409, PMID:41770915, https://europepmc.org/article/PMC/PMC12974409).",
+      "level": "dynamical_regime",
+      "paradigm": "Non-report visual attentional blink: central teddy bear (T1) followed by lateralized face + scrambled face (T2) at SOAs of 400, 800, or 1,200 ms on a luminance-matched 10 Hz salt-and-pepper flickering background, followed by T3 face after 1,600 ms. Includes within-SOA High-T2 P400 fly-by median split (Early vs. Late T1 engagement).",
+      "round": 4,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Visual attentional-blink paradigm does not assay efference copy, interoception, body ownership, or self-other discrimination.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Converging serial T1-T2 attentional-blink bottleneck across saccades, pupil dilation, 10 Hz SSVEP modulation, and T3 N290 suppression, plus within-SOA T1 P400 fly-by split",
+          "quantitative_value": "N = 19 final (mean age 15.4 wk [13.1-17 wk]; 23 additional infants excluded, 54.8% attrition). Pupil T2 > no-T2 (1000-1600 ms): T2 x SOA LME 95% CI [0.01, 0.10], P = 0.01 (400 ms t(18) < 1; 800 ms t(18) = 1.7, P = 0.11; 1200 ms t(18) = 2.6, P = 0.02). SSVEP 10 Hz drop (300-800 ms): T2 x SOA LME 95% CI [-0.47, -0.04], P = 0.02 (400 ms t(18) = -1.1, P = 0.28; 800 ms t(18) < 1; 1200 ms t(18) = -3, P = 0.008). Saccade orientation to face at 1200 ms: t(18) = 1.7, P = 0.05 one-tailed. Composite z-index Left > Right hemifield at 800 ms: t(18) = 3.2, Pcorr = 0.015. T3 N290 reduced at 1200 ms: t(18) = 2.8, Pcorr = 0.036. High-T2 P400 fly-by split: composite T2_I Early > Late, t(18) = 2.1, P = 0.049 (individual dataset x T2 interactions n.s.).",
+          "rationale": "Directly demonstrates a non-P3b serial central-access bottleneck across three independent output channels, scored conservatively at 2 (rather than 3) because right-hemifield face clearance lagged left-hemifield clearance (1200 vs. 800 ms, indicating asymmetric/immature integration), composite T2_I reached P = 0.049 with n.s. individual interactions, and infant attrition was 54.8%.",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Sustained T1 N290-P400 complex, variability quenching (VQ), and anticipatory temporal expectation dipole (TED)",
+          "quantitative_value": "Late P400 set showed preceding N290 (290-410 ms, Cohen's d = -1.5, P = 0.01) and delayed VQ (490-620 ms, d = -0.8, P = 0.02 vs. Early VQ 390-500 ms, d = -0.9, P = 0.04); TED trend larger in Early P400 no-T2 trials (1500-2100 ms, d = -0.96, P = 0.08). No directional connectivity or TMS-EEG PCI measured.",
+          "rationale": "Sustained P400 attraction/VQ dynamics and anticipatory TED reflect multi-layer recurrent maintenance rather than purely feedforward reflexes, but scalp EEG without directed coupling or causal perturbation constrains inference to 2 (inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Temporal clearance threshold across SOAs (400 / 800 / 1200 ms) and prestimulus pupil/fly-by state split predicting T2 access",
+          "quantitative_value": "400 ms SOA: no significant pupil, SSVEP, or face-orientation effect; 800 ms SOA: left-hemifield (right-hemisphere) clearance only (t(18) = 3.2, Pcorr = 0.015); 1200 ms SOA: bilateral detection. Pre-T1 pupil size larger on Late vs. Early P400 trials (F(1,18) = 4.8, P = 0.042), followed by stronger constriction (t(18) = -2.33, P = 0.031).",
+          "rationale": "Directly captures state-dependent access switching across discrete SOAs and fluctuating prestimulus attentional states (metastable resource gating), without claiming a fitted physical criticality exponent.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Human infants (4-month-old full-term, N = 19 included / 42 tested)",
+      "what_disappeared_or_appeared": "At 400 ms SOA, behavioral and neural markers of T2 face access disappeared (no pupil dilation, no 10 Hz SSVEP suppression, no face-directed saccade preference); they reappeared selectively for left-hemifield faces at 800 ms and bilaterally at 1,200 ms, and—at identical a-priori visible SOAs—were suppressed on trials with deep Late P400 engagement to T1."
+    },
+    {
+      "case_name": "5-Month Infant Interoceptive Sensitivity (iBEAT Cardiac-Audiovisual Synchrony & Frontal HEP Emotion Modulation)",
+      "citation": {
+        "authors": "Maister L, Tang T, Tsakiris M",
+        "identifier": "10.7554/eLife.25318",
+        "source_db": "pubmed",
+        "title": "Neurobehavioral evidence of interoceptive sensitivity in early infancy.",
+        "year": 2017
+      },
+      "claim_about_unified_awareness": "Implicit internal-vs-external bodily boundary tracking (interoceptive cardiac sensitivity) is already functional by 5 months of age—independently of voluntary motor-contingency loops (M009/C018) or CFS looming (M016/C031)—and links directly to frontal cortical heartbeat-evoked potentials (HEPs) modulated by observed negative emotion.",
+      "confidence": "medium",
+      "cross_reference_ids": [
+        "M009",
+        "M016",
+        "C018",
+        "C031",
+        "C032"
+      ],
+      "domain": "developmental",
+      "falsification_condition": "Falsified if preregistered replication with automated R-peak jitter controls eliminates the synchronous-vs-asynchronous looking-time difference or the r = 0.52 HEP-to-iBEAT correlation, or shows the HEP shift is fully explained by respiratory/autonomic heart-rate variability changes or residual ECG volume conduction.",
+      "id": "M022",
+      "key_evidence_metric": "Online 3-lead ECG-locked sequential looking task (iBEAT: N = 29 of 41 tested) paired with 64-ch EEG Heartbeat-Evoked Potential (HEP, 150-300 ms post-R-wave; N = 22) during emotional face viewing (PMCID:PMC5548485, PMID:28784203, https://pubmed.ncbi.nlm.nih.gov/28784203/).",
+      "level": "effective_topology",
+      "paradigm": "Infant Heartbeat Task (iBEAT): animated character moves synchronously vs. asynchronously (+/-10% speed) with infant's real-time ECG R-peaks during Tobii T120 eye-tracking. Separate 64-ch EEG block measures frontal/central/parietal HEPs (150-300 ms post-R-wave) while infants observe fearful, angry, happy, and neutral faces, with ECG cardiac-field and stimulus-locked ERP controls.",
+      "round": 4,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Implicit discrimination of own-heartbeat-synchronous vs. +/-10% asynchronous audiovisual stimuli (iBEAT) coupled with subject-wise frontal HEP amplitude correlation",
+          "quantitative_value": "41 infants tested (mean age 5.10 +/- 0.29 mo; 7 unable to start). iBEAT final N = 29 (17 males, 5.13 +/- 0.29 mo; 29.3% attrition vs. 41): M_ASYNCH = 5194 +/- 2697 ms vs. M_SYNCH = 4170 +/- 2167 ms, t(28) = -3.267, p = 0.0029, Cohen's d = 0.40 (synch < -10% slower p = 0.029 and < +10% faster p = 0.0025, one-tailed). HEP-iBEAT positive regression (N = 22): Monte-Carlo cluster p = 0.019; r = 0.52, p = 0.013.",
+          "rationale": "Directly demonstrates visceral internal-state tracking and cross-modal integration of the infant's own cardiac rhythm with exteroceptive stimuli, avoiding babybot motor-contingency confounds (C018). Scored strictly at 1 (homeostatic/interoceptive internal-state tagging per protocol.md) rather than 2 (voluntary motor efference copy) because heartbeat is autonomic rather than motor-commanded.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Evaluates focal frontal/central/parietal HEP ROIs and cardiac-audiovisual looking time rather than whole-brain global workspace broadcast, PCI, or cross-network integration.",
+          "score": null
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Modulation of frontal 150-300 ms post-R-wave HEP by visual emotional expressions with ECG and stimulus-ERP controls",
+          "quantitative_value": "N = 22 infants: frontal ROI positive cluster for fear vs. neutral (p = 0.0015, TSUM = 1842.2) and anger vs. neutral (p = 0.002, TSUM = 1994.8); happiness vs. neutral, parietal/central ROIs, ECG-channel control, and stimulus-locked ERP control all non-significant.",
+          "rationale": "Top-down/exteroceptive modulation of cortical afferent cardiac processing (HEP) implies coupled interoceptive-affective feedback loops, but lacks directional connectivity or perturbation metrics (scored 2, inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Cross-sectional single-age study (~5.1 mo) without longitudinal trajectory, stimulus titration, or phase-transition profiling.",
+          "score": null
+        }
+      },
+      "species_or_population": "Human infants (5-month-old full-term; 41 tested, N = 29 iBEAT, N = 22 HEP)",
+      "what_disappeared_or_appeared": "Infants systematically looked away from cardiac-synchronous stimuli in favor of +/-10% asynchronous audiovisual rhythms (d = 0.40), and frontal cortical HEPs (150-300 ms post-R-wave) selectively amplified during fear and anger observation—scaling linearly with individual cardiac-discrimination ability (r = 0.52)."
+    },
+    {
+      "case_name": "Typical Absence Seizures: Impaired vs. Spared Awareness During 3-4 Hz Spike-Wave Discharges",
+      "citation": {
+        "authors": "Guo JN, Kim R, Chen Y, Negishi M, Jhun S, Weiss S, Ryu JH, Bai X, Xiao W, Feeney E, Rodriguez-Fernandez J, Mistry H, Crunelli V, Crowley MJ, Mayes LC, Constable RT, Blumenfeld H",
+        "identifier": "10.1016/S1474-4422(16)30295-2",
+        "source_db": "pubmed",
+        "title": "Impaired consciousness in patients with absence seizures investigated by functional MRI, EEG, and behavioural measures: a cross-sectional study.",
+        "year": 2016
+      },
+      "claim_about_unified_awareness": "Within the exact same pathological 3-4 Hz bilateral spike-wave discharge phenotype, behavioral loss vs. sparing of awareness depends on global physiological intensity across all three major large-scale networks (DMN, task-positive, sensorimotor-thalamic) and widespread EEG leads—already diverging at or even preceding electrographic seizure onset—falsifying purely duration-based or focal-lesion accounts.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M003",
+        "M004",
+        "C004",
+        "C024",
+        "M025"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if prospective high-density intracranial recordings show identical pre-onset/onset widespread network intensity between behaviorally impaired and spared 3-4 Hz absence seizures, or if spared awareness persists during maximal whole-brain spike-wave power across all three networks.",
+      "id": "M023",
+      "key_evidence_metric": "Simultaneous 3-T fMRI, 32-lead carbon-wire EEG (plus out-of-scanner 256-lead hdEEG), and Continuous Performance / Repetitive Tapping Tasks (CPT/RTT) capturing 1,032 absence seizures in 39 patients (93 enrolled, ages 6-19; PMCID:PMC5504428, PMID:27839650, https://pubmed.ncbi.nlm.nih.gov/27839650/).",
+      "level": "dynamical_regime",
+      "paradigm": "Cross-sectional pediatric/adolescent absence epilepsy study (59 US practices) comparing behavioral impairment vs. sparing on 1 Hz visual CPT ('press on X') and RTT ('press on any letter') during 3-4 Hz generalized bilateral spike-wave discharges.",
+      "round": 4,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Tests external visuomotor responsiveness (CPT/RTT button press) during ictal events; does not assess subjective self-model, efference copy, or ego boundaries.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Simultaneous fMRI amplitude across 3 validated large-scale networks (DMN, task-positive, sensorimotor-thalamic) and regional fractional EEG power comparing impaired vs. spared seizures",
+          "quantitative_value": "1,032 seizures in 39/93 patients. Impaired vs. spared fMRI amplitude: DMN 0.57 +/- 0.26% vs. 0.40 +/- 0.16% (diff 0.17%, 95% CI 0.11-0.23, p < 0.0001); task-positive 0.53 +/- 0.29% vs. 0.39 +/- 0.15% (diff 0.14%, 95% CI 0.08-0.21, p < 0.0001); sensorimotor-thalamic 0.41 +/- 0.25% vs. 0.34 +/- 0.14% (diff 0.07%, 95% CI 0.01-0.13, p = 0.02). Fractional EEG power: frontal 50.4 +/- 15.2 vs. 24.8 +/- 6.5 (diff 25.6, p < 0.0001); middle 35.4 +/- 6.5 vs. 13.3 +/- 3.4 (diff 22.1, p < 0.0001); posterior 41.6 +/- 5.3 vs. 24.6 +/- 8.6 (diff 17.0, p < 0.0001).",
+          "rationale": "Directly demonstrates that collapse of real-time behavioral awareness tracks simultaneous global intensity across DMN, task-positive, and sensorimotor-thalamic networks rather than a single isolated node (score 3, direct_measurement).",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Generalized 3-4 Hz bilateral spike-wave corticothalamic discharge power and sequential network fMRI engagement",
+          "quantitative_value": "All captured seizures exhibited typical 3-4 Hz bilateral spike-wave discharges on normal background; higher fractional power predicted impairment across frontal (50.4 vs. 24.8), middle (35.4 vs. 13.3), and posterior (41.6 vs. 24.6) leads; no directional connectivity or TMS-EEG PCI measured.",
+          "rationale": "3-4 Hz generalized spike-wave discharges classically represent hypersynchronous thalamocortical loop hijacking (cf. Angelman delta paradox C004), but this study did not compute directional coupling or perturbational complexity (scored conservatively at 2, inferred_from_paradigm).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Seizure duration and pre-onset/onset fMRI and EEG amplitude divergence separating impaired from spared seizures",
+          "quantitative_value": "Mean duration 7.9 +/- 6.6 s (impaired) vs. 3.8 +/- 3.0 s (spared), diff 4.1 s, 95% CI 3.0-5.3 s, p < 0.0001. Larger fMRI and EEG amplitudes occurred already at seizure outset or preceding electrographic onset in impaired seizures.",
+          "rationale": "Demonstrates an initiation-state dynamical vulnerability (state-dependent threshold/bifurcation at onset rather than mere cumulative duration), scored conservatively at 2 because no continuous order-parameter criticality curve or hysteresis loop was fitted.",
+          "score": 2
+        }
+      },
+      "species_or_population": "Humans (ages 6-19 years, childhood or juvenile absence epilepsy; 93 enrolled, 1,032 seizures in 39 patients)",
+      "what_disappeared_or_appeared": "When 3-4 Hz spike-wave seizures impaired CPT/RTT responsiveness vs. spared it, significantly greater fMRI signal amplitude appeared sequentially across DMN, task-positive, and sensorimotor-thalamic networks alongside roughly doubled fractional EEG power across frontal, middle, and posterior leads—already visible at or preceding seizure onset."
+    },
+    {
+      "case_name": "Double-Blind Placebo-Controlled TMS-EEG PCI / PCI-ST vs. Spontaneous LZc Under Psilocybin",
+      "citation": {
+        "authors": "Ort A, Smallridge JW, Sarasso S, Casarotto S, von Rotz R, Casanova A, Seifritz E, Preller KH, Tononi G, Vollenweider FX",
+        "identifier": "10.1016/j.isci.2023.106589",
+        "source_db": "pubmed",
+        "title": "TMS-EEG and resting-state EEG applied to altered states of consciousness: oscillations, complexity, and phenomenology.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "Classic 5-HT2A psychedelic alteration (psilocybin 15 or 20 mg) cleanly dissociates spontaneous signal diversity from causal perturbational complexity: resting eyes-closed LZc rises and 10/11 11D-ASC dimensions (including Unity and Disembodiment) surge, yet source-level PCI, time-resolved PCI(t), and sensor-level PCI-ST remain unaltered—and neither complexity metric correlates with self-dissolution (|r| < 0.5), whereas TMS-evoked PM 10-25 Hz power does.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M003",
+        "M005",
+        "M011",
+        "M012",
+        "M017",
+        "C033",
+        "C034"
+      ],
+      "domain": "pharmacological_clinical",
+      "falsification_condition": "Falsified if higher-dose classic psychedelics (e.g., high-dose DMT breakthrough or 30+ mg psilocybin) with matched auditory-evoked masking produce a statistically significant elevation or collapse of source-level PCI or PCI-ST relative to placebo, or if PCI delta strongly correlates (|r| >= 0.5) with ego-dissolution scores.",
+      "id": "M024",
+      "key_evidence_metric": "Double-blind, placebo-controlled randomized crossover 64-ch TMS-EEG (PCI, PCI(t), PCI-ST, GMFP, ERSP) across 3 stimulation sites (PM, M1, S1; 200 trials/site) plus resting-state EO/EC LZc, LZs, LZsN, and 11D-ASC ratings (N = 22; PMCID:PMC10149373, PMID:37138774, https://pubmed.ncbi.nlm.nih.gov/37138774/).",
+      "level": "dynamical_regime",
+      "paradigm": "Two randomized double-blind recording days (2-week interval) comparing oral psilocybin (15 or 20 mg) vs. placebo in healthy adults (N = 22). Resting-state EEG (eyes open and eyes closed) followed by neuronavigated TMS-EEG at premotor (BA 6), M1 (BA 4), and S1 (BA 1-3) with individually titrated white noise + randomized TMS click masking to suppress AEPs.",
+      "round": 4,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "11D-ASC questionnaire (11 second-order scales including Unity and Disembodiment) correlated with relative change in TMS-evoked 10-25 Hz ERSP power, PCI, and LZc",
+          "quantitative_value": "10/11 11D-ASC subscales significantly increased under psilocybin (Bonferroni-corrected; only Anxiety n.s.), including Disembodiment and Unity. PM TMS-evoked 10-25 Hz ERSP power correlated with Blissfulness (R = -0.924, p < 10^-6) and Unity (N = 17, R = -0.7, p = 0.001; multicollinear across subscales). Neither PCI/PCI-ST nor resting LZc showed |r| >= 0.5 with any 11D-ASC score.",
+          "rationale": "Per protocol.md polarity (3 = persistent predictive self-model), peak psilocybin Unity and Disembodiment reflect weakened self-boundary integrity (1/3), directly measured via 11D-ASC and demonstrably decoupled from unaltered PCI/PCI-ST.",
+          "score": 1
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Source-modeled TMS-EEG Perturbational Complexity Index (PCI), time-resolved PCI(t), and channel-level PCI-ST across PM, M1, and S1",
+          "quantitative_value": "One-way ANOVA on pairwise PCI change (psilocybin minus placebo) across sites: SS = 0.003, df = 2, MS = 0.002, F = 0.31, p = 0.73; pairwise t-tests n.s. for all 3 sites; RM-ANOVA on 50 ms PCI(t) bins (8-300 ms): all interactions p > 0.1; PCI-ST similarly unchanged. Exact per-site PCI means/SDs are in Table S1 (not_reported_in_text).",
+          "rationale": "Directly establishes that wake-level integrated AND differentiated causal spatiotemporal spread remains intact across frontal-to-parietal stimulation sites during a classic psychedelic state, cleanly dissociating causal integration from elevated spontaneous signal diversity (EC LZc p < 10^-3).",
+          "score": 3
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Causal TMS-evoked spatiotemporal complexity (PCI, PCI-ST) and evoked spectral power (10-25 Hz ERSP, 20-200 ms) vs. spontaneous LZc/LZs/LZsN",
+          "quantitative_value": "No significant PCI or PCI-ST change across PM, M1, S1 (all p > 0.1); M1 10-25 Hz ERSP power significantly increased (p < 0.01). Spontaneous resting-state LZc increased eyes-closed (p < 10^-3) but not eyes-open; placebo EC < EO LZc drop (p < 10^-4) vanished under psilocybin (p > 0.1); phase-shuffled LZsN survived only on sparse channels.",
+          "rationale": "Gold-standard direct causal probe of recurrent effective cortical interactions (score 3), additionally exposing that phase-shuffling removes most psilocybin single-channel LZs effects and that spontaneous diversity exceeds baseline without altering causal perturbational complexity.",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Compares fixed oral doses (15 or 20 mg) against placebo without continuous dose-sweep criticality, hysteresis, or temporal switching thresholds.",
+          "score": null
+        }
+      },
+      "species_or_population": "Healthy human adults (N = 22, randomized double-blind crossover)",
+      "what_disappeared_or_appeared": "Under psilocybin, the normal eyes-closed drop in spontaneous LZc disappeared (EC LZc rose vs. placebo, p < 10^-3), 10/11 11D-ASC dimensions including Disembodiment and Unity surged, and M1 TMS-evoked 10-25 Hz power increased (p < 0.01), while causal PCI, PCI(t), and PCI-ST remained unchanged relative to placebo."
+    },
+    {
+      "case_name": "Causal Central-Lateral (CL) Thalamic 50 Hz Stimulation Restoring Arousal & Deep-Layer Frontoparietal Feedback in Anesthetized Macaques",
+      "citation": {
+        "authors": "Redinbaugh MJ, Phillips JM, Kambi NA, Mohanta S, Andryk S, Dooley GL, Afrasiabi M, Raz A, Saalmann YB",
+        "identifier": "10.1016/j.neuron.2020.01.005",
+        "source_db": "pubmed",
+        "title": "Thalamus Modulates Consciousness via Layer-Specific Control of Cortex.",
+        "year": 2020
+      },
+      "claim_about_unified_awareness": "Directly refuting slice-only skepticism (C038) and clarifying upper-brainstem/diencephalic accounts (C027), causal 50 Hz electrical stimulation centered specifically in the central lateral thalamus (CL) wakes anesthetized macaques across two distinct anesthetics (propofol and isoflurane) while selectively restoring deep-layer cortex-CL recurrence and frontoparietal alpha/gamma coherence—including deep-FEF to superficial-LIP feedback.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M002",
+        "M003",
+        "M019",
+        "C027",
+        "C038",
+        "C039",
+        "M023"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if multi-subject blinded replication shows 50 Hz CL stimulation produces identical wake-like arousal scores when targeted outside CL (adjacent thalamic nuclei) or at non-50 Hz frequencies, or restores arousal without reinstating deep-layer FEF-to-superficial-LIP alpha feedback coherence (cf. C039 carbachol paradox).",
+      "id": "M025",
+      "key_evidence_metric": "Simultaneous laminar extracellular recordings (845 neurons + bipolar LFPs across FEF, LIP, and CL) + causal frequency/location-specific CL DBS across 261 stimulation blocks in 2 Macaca mulatta during wake, NREM sleep, isoflurane, and propofol (PMID:32053769, https://pubmed.ncbi.nlm.nih.gov/32053769/). Complements Afrasiabi et al. 2021 (PMID:33730543; Phi* 84.3% decoder accuracy) and Redinbaugh et al. 2022 (PMID:35816488; bidirectional CL DBS inducing VPC).",
+      "level": "effective_topology",
+      "paradigm": "Two male rhesus macaques (Macaca mulatta, 4.3-5.5 y, 7.63-10.30 kg) maintained >=2 h at stable anesthesia (arousal score 0-1) under propofol or isoflurane; multi-microelectrode CL stimulation varied by exact Euclidian proximity to CL center and frequency while monitoring behavioral arousal (0-9 scale) and laminar frontoparietal/thalamocortical LFP coherence.",
+      "round": 4,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "not_measured",
+          "metric": "not_measured",
+          "quantitative_value": "not_measured",
+          "rationale": "Uses behavioral arousal scale (eye opening, reaches/withdrawals, reflexes, vital signs) under general anesthesia; does not assay efference copy, body boundarying, or self-modeling.",
+          "score": null
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Frontoparietal feedforward (superficial LIP-superficial/middle FEF) and feedback (deep FEF-superficial LIP) laminar LFP coherence selectively restored by effective CL stimulation",
+          "quantitative_value": "Feedforward (sLIP-s/mFEF): delta T = -4.05, N = 2799, p = 8.6x10^-4; alpha T = 6.87, N = 2799, p = 1.46x10^-10; low gamma T = 4.45, N = 2799, p = 1.50x10^-4; high gamma (60-90 Hz) T = 3.03, N = 2799, p = 0.027. Feedback (dFEF-sLIP) alpha: T = 3.97, N = 1617, p = 0.001 (dFEF-dLIP interaction n.s.). Companion Afrasiabi et al. 2021 (PMID:33730543) shows Phi* interaction t(326) = 4.03, p = 2.06x10^-4 and 84.3% decoding accuracy.",
+          "rationale": "Directly demonstrates causal restoration of coordinated long-range frontoparietal communication across laminar hierarchies in vivo (scored conservatively at 2 because only FEF, LIP, and CL were sampled—not a whole-brain global-workspace ignition assay or report task).",
+          "score": 2
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "CL-deep cortical layer spiking and intracolumnar/inter-areal bidirectional coherence across wake, sleep, isoflurane, propofol, and effective vs. ineffective 50 Hz CL stim",
+          "quantitative_value": "845 neurons recorded (FEF, LIP, CL). CL firing dropped in anesthesia (T = -4.67, N = 282, p = 3.0x10^-5) and NREM sleep (F = 16.40, N = 83, p = 0.001). Intracolumnar superficial-deep >4 Hz coherence collapsed under anesthesia (T >= 10.05, N = 8725, p < 1.0x10^-10), as did corticocortical >4 Hz coherence (|T| >= 6.04, N >= 4030, p <= 1.6x10^-9). Effective 50 Hz CL stim selectively reinstated dFEF-sLIP alpha feedback (T = 3.97, p = 0.001).",
+          "rationale": "Provides direct causal in vivo proof of high-order recurrent thalamocortical-intracolumnar loops sustaining wake-like cortical processing across two distinct molecular anesthetics and natural sleep (score 3, direct_measurement).",
+          "score": 3
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Frequency-specific (50 Hz) and spatial-proximity-specific causal threshold driving time-locked behavioral arousal switching from 0-1 to >= 3",
+          "quantitative_value": "261 stimulation blocks: arousal vs. pre F = 119.28 (p < 1.0x10^-10) and vs. post F = 124.64 (p < 1.0x10^-10). Effective sites (arousal >= 3: N = 55, M = 4.70, SD = 1.70) vs. ineffective (N = 171, M = 0.77, SD = 0.74). Euclidian proximity to CL predicted arousal (linear T = -3.39, N = 225, p = 0.00082; quadratic depth T = -2.92, N = 225, p = 0.00393). At effective sites, only 50 Hz reliably increased arousal (T = 3.91, N = 44, p = 0.00035).",
+          "rationale": "Directly shows a sharp, reversible, frequency- and site-specific state switch time-locked to CL stimulation onset and offset across stable continuous anesthesia (score 3; note N = 2 macaques).",
+          "score": 3
+        }
+      },
+      "species_or_population": "Macaca mulatta (2 adult male rhesus macaques; 261 stimulation blocks, 845 neurons)",
+      "what_disappeared_or_appeared": "During propofol/isoflurane anesthesia (and NREM sleep), CL and deep-layer firing dropped and >4 Hz intracolumnar, corticocortical, and thalamocortical coherence collapsed while delta coherence rose; 50 Hz stimulation centered specifically in CL causally restored eye opening, limb reaches, reflexes, vital-sign shifts, feedforward alpha/gamma coherence, and deep-FEF to superficial-LIP alpha feedback coherence—all reversing upon stimulation offset."
+    },
+    {
+      "case_name": "Freely Behaving Electric Fish (Gnathonemus petersii) Multi-State Internal Model Canceling Self-Generated Electrosensory Reafference",
+      "citation": {
+        "authors": "Wallach A, Sawtell NB",
+        "identifier": "10.1016/j.neuron.2023.05.019",
+        "source_db": "pubmed",
+        "title": "An internal model for canceling self-generated sensory input in freely behaving electric fish.",
+        "year": 2023
+      },
+      "claim_about_unified_awareness": "Going far beyond hardwired single-interneuron corollary discharge (M013, C020) and avoiding mirror-test construct controversies (M020, C041), a non-mammalian teleost fish (Gnathonemus petersii) learns and instantaneously switches between multiple opposite-polarity internal predictive models ('negative images') of self-generated electrosensory reafference inside cerebellum-like hindbrain circuitry conditioned on remote body/environmental state.",
+      "confidence": "high",
+      "cross_reference_ids": [
+        "M013",
+        "M020",
+        "C020",
+        "C041",
+        "M022"
+      ],
+      "domain": "minimal_biological",
+      "falsification_condition": "Falsified if silencing preeminential-nucleus remote-state feedback fails to abolish instantaneous Probe-a to Probe-b polarity switching of negative images, or if equivalent polarity-switching cancellation occurs purely via peripheral receptor adaptation or chemical self-inhibition without motor corollary discharge.",
+      "id": "M026",
+      "key_evidence_metric": "Underwater freely behaving neural recordings (n = 37 LFPs; Type 1 n = 9, Type 2 n = 26) + closed-loop immobilized pairing/probe manipulation in ELL output cells (E-type n = 21, I-type n = 27) in Gnathonemus petersii (PMID:37321221, https://pubmed.ncbi.nlm.nih.gov/37321221/).",
+      "level": "effective_topology",
+      "paradigm": "Two-part design: (1) miniaturized underwater headstage recordings in freely swimming mormyrid electric fish tracking tail-position-dependent reafference maps; (2) neuromuscularly paralyzed closed-loop preparation pairing the fish's intact EOD motor command with opposite-polarity local face stimuli conditioned on a remote extra-receptive-field electrosensory 'state' cue (>1.5 h pairing followed by sensory-off Probe a / Probe b / Control probe).",
+      "round": 4,
+      "rubric": {
+        "boundary_maintenance_me": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Motor corollary-discharge-driven, sensory-state-conditioned 'negative image' cancellation of self-generated electrosensory reafference in ELL output cells",
+          "quantitative_value": "Freely swimming tail-reafference slope variance vs. position-shuffled control: p = 7.54x10^-11 (Wilcoxon signed-rank, n = 37 LFPs); LFP vs. Type 1/2 unit response separation p = 2x10^-5 (LFP n = 40, Type 1 n = 9, Type 2 n = 26). Closed-loop multi-state cancellation: E-type (n = 21 Pair/Probe, n = 13 Control) and I-type (n = 27 Pair/Probe, n = 16 Control) output cells generated opposite-polarity negative images to the exact same EOD motor command depending on remote state cue; absent for unpaired control remote cue.",
+          "rationale": "Textbook direct demonstration of active sensorimotor self-vs-world gating (score 2 per protocol.md) upgraded with multi-state context-dependent internal models—while rigorously staying below 3 (persistent cross-modal narrative self-model over time) because it operates within a specialized cerebellum-like sensory-cancellation circuit.",
+          "score": 2
+        },
+        "global_integration_bottleneck": {
+          "evidence_basis": "inferred_from_paradigm",
+          "metric": "Convergence of widely distributed remote extra-receptive-field electrosensory state cues (putatively via preeminential nucleus feedback) with local motor corollary discharge in ELL",
+          "quantitative_value": "Remote cues delivered to widely distributed body regions outside the recorded receptive field switched polarity only after prior pairing; no whole-brain recording across pallium/telencephalon performed.",
+          "rationale": "Demonstrates cross-zone sensory-context integration into a local hindbrain cancellation bottleneck (score 1: cross-talk between neighboring/distributed sensory subsystems, not a unified global workspace).",
+          "score": 1
+        },
+        "recurrence_feedback_density": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Closed-loop pairing of emitted EOD motor corollary discharge with sensory-state feedback generating adaptive negative images in cerebellum-like ELL circuitry",
+          "quantitative_value": "Plastic state-specific negative images emerged rapidly (minutes; paired >1.5 h) and persisted during Probe trials with receptive-field sensory input turned off (E-type n = 21, I-type n = 27); exact cancellation % / correlation r-values not_reported_in_text.",
+          "rationale": "Directly demonstrates multi-layer adaptive closed-loop feedback combining internal motor commands, error-driven plasticity, and spatially distributed descending sensory-state feedback (score 2, direct_measurement).",
+          "score": 2
+        },
+        "transition_signature": {
+          "evidence_basis": "direct_measurement",
+          "metric": "Instantaneous polarity switching of neural negative images upon toggling the remote sensory-state cue (Probe a vs. Probe b)",
+          "quantitative_value": "Removing the remote cue in Probe b caused immediate switch from negative image of Pair a to opposite-polarity negative image of Pair b for both E-type (n = 21) and I-type (n = 27) cells; unpaired control probe showed no switch. Plastic learning unfolded over minutes to >1.5 h.",
+          "rationale": "Shows crisp, reversible context-gated dynamical switching between two stored internal predictive states (score 2: metastable/state-gated switching, not a continuous physical phase transition).",
+          "score": 2
+        }
+      },
+      "species_or_population": "Gnathonemus petersii (mormyrid weakly electric fish, 15-22 cm; LFP n = 37-40, Type 1 n = 9, Type 2 n = 26, E-type n = 21, I-type n = 27)",
+      "what_disappeared_or_appeared": "When receptive-field reafference was turned off during Probe trials, ELL output neurons expressed an internal predictive 'negative image' of the paired reafference—and toggling a single remote body-state cue caused the exact same EOD motor command to immediately flip the prediction to the opposite polarity, while an unpaired control cue produced no prediction."
+    }
+  ]
+}

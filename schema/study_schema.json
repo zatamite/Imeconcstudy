@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.imeconcstudy/schema/study_schema.json",
+  "title": "Consciousness & Emergence of Self Study Schema (v2.0)",
+  "description": "Strict JSON Schema (Draft 2020-12) for the 4-Axis Multimodal Evaluation Rubric, 3 Triangulation Domains, and adversarial 3-agent outputs.",
+  "$defs": {
+    "domain": {
+      "type": "string",
+      "enum": [
+        "developmental",
+        "pharmacological_clinical",
+        "minimal_biological"
+      ]
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "anatomical_substrate",
+        "effective_topology",
+        "dynamical_regime"
+      ]
+    },
+    "evidence_basis": {
+      "type": "string",
+      "enum": [
+        "direct_measurement",
+        "inferred_from_paradigm",
+        "not_measured"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "threat_level": {
+      "type": "string",
+      "enum": [
+        "fatal_to_claim",
+        "requires_narrowing",
+        "boundary_condition",
+        "methodological_artifact"
+      ]
+    },
+    "citation": {
+      "type": "object",
+      "required": ["authors", "year", "title", "identifier", "source_db"],
+      "additionalProperties": false,
+      "properties": {
+        "authors": { "type": "string", "minLength": 2 },
+        "year": { "type": "integer", "minimum": 1900, "maximum": 2035 },
+        "title": { "type": "string", "minLength": 5 },
+        "identifier": {
+          "type": "string",
+          "description": "DOI, PMID, PMCID, arXiv ID, or bioRxiv ID."
+        },
+        "source_db": {
+          "type": "string",
+          "description": "e.g., pubmed, openalex, europepmc, biorxiv, arxiv, crossref"
+        }
+      }
+    },
+    "rubric_axis_score": {
+      "type": "object",
+      "required": ["score", "evidence_basis", "metric", "quantitative_value", "rationale"],
+      "additionalProperties": false,
+      "properties": {
+        "score": {
+          "type": ["integer", "null"],
+          "enum": [0, 1, 2, 3, null],
+          "description": "Integer 0-3 per the 4-Axis Multimodal Evaluation Rubric, or null if not measured in the cited study."
+        },
+        "evidence_basis": { "$ref": "#/$defs/evidence_basis" },
+        "metric": { "type": "string" },
+        "quantitative_value": { "type": "string" },
+        "rationale": { "type": "string" }
+      }
+    },
+    "rubric_scores": {
+      "type": "object",
+      "required": [
+        "recurrence_feedback_density",
+        "global_integration_bottleneck",
+        "boundary_maintenance_me",
+        "transition_signature"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "recurrence_feedback_density": { "$ref": "#/$defs/rubric_axis_score" },
+        "global_integration_bottleneck": { "$ref": "#/$defs/rubric_axis_score" },
+        "boundary_maintenance_me": { "$ref": "#/$defs/rubric_axis_score" },
+        "transition_signature": { "$ref": "#/$defs/rubric_axis_score" }
+      }
+    },
+    "mechanism_entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "round",
+        "case_name",
+        "domain",
+        "level",
+        "species_or_population",
+        "paradigm",
+        "citation",
+        "rubric",
+        "key_evidence_metric",
+        "what_disappeared_or_appeared",
+        "claim_about_unified_awareness",
+        "falsification_condition",
+        "cross_reference_ids",
+        "confidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^M[0-9]{3,}$" },
+        "round": { "type": "integer", "minimum": 1 },
+        "case_name": { "type": "string", "minLength": 3 },
+        "domain": { "$ref": "#/$defs/domain" },
+        "level": { "$ref": "#/$defs/level" },
+        "species_or_population": { "type": "string" },
+        "paradigm": { "type": "string" },
+        "citation": { "$ref": "#/$defs/citation" },
+        "rubric": { "$ref": "#/$defs/rubric_scores" },
+        "key_evidence_metric": { "type": "string" },
+        "what_disappeared_or_appeared": { "type": "string" },
+        "claim_about_unified_awareness": { "type": "string" },
+        "falsification_condition": { "type": "string" },
+        "cross_reference_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "confidence": { "$ref": "#/$defs/confidence" }
+      }
+    },
+    "counterexample_entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "round",
+        "target_mechanism_ids",
+        "target_claim",
+        "counterexample_name",
+        "domain",
+        "citation",
+        "what_it_breaks",
+        "rubric_decoupling",
+        "threat_level",
+        "recommended_revision"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^C[0-9]{3,}$" },
+        "round": { "type": "integer", "minimum": 1 },
+        "target_mechanism_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "target_claim": { "type": "string" },
+        "counterexample_name": { "type": "string" },
+        "domain": { "type": "string" },
+        "citation": { "$ref": "#/$defs/citation" },
+        "what_it_breaks": { "type": "string" },
+        "rubric_decoupling": {
+          "type": "object",
+          "required": [
+            "recurrence_feedback_density",
+            "global_integration_bottleneck",
+            "boundary_maintenance_me",
+            "transition_signature"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "recurrence_feedback_density": { "type": "string" },
+            "global_integration_bottleneck": { "type": "string" },
+            "boundary_maintenance_me": { "type": "string" },
+            "transition_signature": { "type": "string" }
+          }
+        },
+        "threat_level": { "$ref": "#/$defs/threat_level" },
+        "recommended_revision": { "type": "string" }
+      }
+    },
+    "discriminating_prediction": {
+      "type": "object",
+      "required": [
+        "prediction",
+        "favors_classical_if",
+        "favors_nonclassical_if",
+        "feasible_test"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "prediction": { "type": "string" },
+        "favors_classical_if": { "type": "string" },
+        "favors_nonclassical_if": { "type": "string" },
+        "feasible_test": { "type": "string" }
+      }
+    },
+    "synthesis_round": {
+      "type": "object",
+      "required": [
+        "round",
+        "surviving_candidate_invariant",
+        "structural_vs_dynamical_verdict",
+        "axis_decoupling_matrix_summary",
+        "classical_phase_transition_assessment",
+        "nonclassical_quantum_assessment",
+        "timescale_and_decoherence_constraints",
+        "discriminating_predictions",
+        "open_blind_spots",
+        "next_round_queries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "round": { "type": "integer", "minimum": 1 },
+        "surviving_candidate_invariant": { "type": "string" },
+        "structural_vs_dynamical_verdict": { "type": "string" },
+        "axis_decoupling_matrix_summary": { "type": "string" },
+        "classical_phase_transition_assessment": { "type": "string" },
+        "nonclassical_quantum_assessment": { "type": "string" },
+        "timescale_and_decoherence_constraints": { "type": "string" },
+        "discriminating_predictions": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/discriminating_prediction" }
+        },
+        "open_blind_spots": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "next_round_queries": {
+          "type": "object",
+          "required": ["cartographer_queries", "blind_spot_hunter_queries"],
+          "additionalProperties": false,
+          "properties": {
+            "cartographer_queries": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "blind_spot_hunter_queries": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "cartographer_output": {
+      "type": "object",
+      "required": ["round", "entries", "emerging_cross_domain_pattern", "gaps_noticed"],
+      "additionalProperties": false,
+      "properties": {
+        "round": { "type": "integer", "minimum": 1 },
+        "entries": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/mechanism_entry" }
+        },
+        "emerging_cross_domain_pattern": { "type": "string" },
+        "gaps_noticed": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "blind_spot_hunter_output": {
+      "type": "object",
+      "required": ["round", "counterexamples", "premise_audit_notes", "highest_risk_claim"],
+      "additionalProperties": false,
+      "properties": {
+        "round": { "type": "integer", "minimum": 1 },
+        "counterexamples": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/counterexample_entry" }
+        },
+        "premise_audit_notes": { "type": "string" },
+        "highest_risk_claim": { "type": "string" }
+      }
+    },
+    "synthesizer_output": {
+      "$ref": "#/$defs/synthesis_round"
+    }
+  }
+}

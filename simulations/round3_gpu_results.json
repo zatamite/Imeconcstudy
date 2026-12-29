@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "backend": "PyTorch CUDA",
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "elapsed_seconds": 19.49,
+    "ensemble_runs": 20,
+    "oscillators_N": 500,
+    "assertions_passed": true
+  },
+  "exp_a1_standard_kuramoto_warmstart": {
+    "warmstart_gap_at_K8": 0.0,
+    "hysteresis_loop_area": 0.0887,
+    "r_fwd_samples": {
+      "0.0": 0.0402,
+      "1.0256": 0.0579,
+      "2.0513": 0.1752,
+      "3.0769": 0.5973,
+      "4.1026": 0.7292,
+      "5.1282": 0.794,
+      "6.1538": 0.8369,
+      "8.0": 0.8843
+    },
+    "r_bwd_asc_samples": {
+      "0.0": 0.0391,
+      "1.0256": 0.0551,
+      "2.0513": 0.2829,
+      "3.0769": 0.6023,
+      "4.1026": 0.7283,
+      "5.1282": 0.7935,
+      "6.1538": 0.8374,
+      "8.0": 0.8843
+    }
+  },
+  "exp_a2_inertial_kuramoto_warmstart": {
+    "warmstart_gap_at_K8": 0.0068,
+    "hysteresis_loop_area": 1.6744,
+    "r_fwd_samples": {
+      "0.0": 0.0404,
+      "1.0256": 0.0437,
+      "2.0513": 0.0475,
+      "3.0769": 0.0474,
+      "4.1026": 0.1453,
+      "5.1282": 0.4206,
+      "6.1538": 0.6172,
+      "8.0": 0.6996
+    },
+    "r_bwd_asc_samples": {
+      "0.0": 0.0394,
+      "1.0256": 0.0449,
+      "2.0513": 0.1819,
+      "3.0769": 0.5725,
+      "4.1026": 0.6852,
+      "5.1282": 0.7049,
+      "6.1538": 0.7128,
+      "8.0": 0.7064
+    }
+  },
+  "exp_b_langevin_neural_inertia_nanfree": {
+    "note": "Warm-start induction->emergence over c in [-0.5, 2.5]. Zero NaNs verified across all ramp rates and noise levels.",
+    "sweeps": [
+      {
+        "n_traj": 2000,
+        "ramp_steps": 300,
+        "total_time_T": 15.0,
+        "noise_D": 0.08,
+        "double_well": true,
+        "ec50_induction": 2.0523,
+        "ec50_emergence": -0.0567,
+        "delta_ec50": 2.1091,
+        "hill_induction": 8.591,
+        "hill_emergence": 0.558
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 300,
+        "total_time_T": 15.0,
+        "noise_D": 0.08,
+        "double_well": false,
+        "ec50_induction": 1.1886,
+        "ec50_emergence": 0.8031,
+        "delta_ec50": 0.3855,
+        "hill_induction": 8.766,
+        "hill_emergence": 3.842
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 300,
+        "total_time_T": 15.0,
+        "noise_D": 0.2,
+        "double_well": true,
+        "ec50_induction": 1.7771,
+        "ec50_emergence": 0.2215,
+        "delta_ec50": 1.5555,
+        "hill_induction": 6.73,
+        "hill_emergence": 1.016
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 300,
+        "total_time_T": 15.0,
+        "noise_D": 0.2,
+        "double_well": false,
+        "ec50_induction": 1.1795,
+        "ec50_emergence": 0.8186,
+        "delta_ec50": 0.3609,
+        "hill_induction": 5.408,
+        "hill_emergence": 5.058
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 600,
+        "total_time_T": 30.0,
+        "noise_D": 0.08,
+        "double_well": true,
+        "ec50_induction": 1.7978,
+        "ec50_emergence": 0.193,
+        "delta_ec50": 1.6048,
+        "hill_induction": 17.23,
+        "hill_emergence": 2.081
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 600,
+        "total_time_T": 30.0,
+        "noise_D": 0.08,
+        "double_well": false,
+        "ec50_induction": 1.091,
+        "ec50_emergence": 0.9013,
+        "delta_ec50": 0.1897,
+        "hill_induction": 10.456,
+        "hill_emergence": 8.638
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 600,
+        "total_time_T": 30.0,
+        "noise_D": 0.2,
+        "double_well": true,
+        "ec50_induction": 1.4917,
+        "ec50_emergence": 0.5292,
+        "delta_ec50": 0.9624,
+        "hill_induction": 5.361,
+        "hill_emergence": 2.959
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 600,
+        "total_time_T": 30.0,
+        "noise_D": 0.2,
+        "double_well": false,
+        "ec50_induction": 1.0852,
+        "ec50_emergence": 0.8944,
+        "delta_ec50": 0.1909,
+        "hill_induction": 11.701,
+        "hill_emergence": 6.072
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1500,
+        "total_time_T": 75.0,
+        "noise_D": 0.08,
+        "double_well": true,
+        "ec50_induction": 1.5386,
+        "ec50_emergence": 0.4441,
+        "delta_ec50": 1.0946,
+        "hill_induction": 16.914,
+        "hill_emergence": 3.106
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1500,
+        "total_time_T": 75.0,
+        "noise_D": 0.08,
+        "double_well": false,
+        "ec50_induction": 1.0421,
+        "ec50_emergence": 0.9608,
+        "delta_ec50": 0.0813,
+        "hill_induction": 18.746,
+        "hill_emergence": 12.482
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1500,
+        "total_time_T": 75.0,
+        "noise_D": 0.2,
+        "double_well": true,
+        "ec50_induction": 1.2518,
+        "ec50_emergence": 0.7478,
+        "delta_ec50": 0.504,
+        "hill_induction": 7.506,
+        "hill_emergence": 8.968
+      },
+      {
+        "n_traj": 2000,
+        "ramp_steps": 1500,
+        "total_time_T": 75.0,
+        "noise_D": 0.2,
+        "double_well": false,
+        "ec50_induction": 1.0277,
+        "ec50_emergence": 0.9507,
+        "delta_ec50": 0.077,
+        "hill_induction": 19.512,
+        "hill_emergence": 12.35
+      }
+    ]
+  },
+  "exp_c_dfa_vs_01_chaos_divergence": {
+    "note": "Tests whether amplitude-envelope DFA exponent and Gottwald-Melbourne 0-1 chaos K_01 move in opposite directions on identical trajectories (resolving M012 IV DMT vs C017 5-MeO-DMT contradiction).",
+    "regimes": {
+      "1_near_periodic_low_noise": {
+        "dfa_envelope_mean": 1.397,
+        "dfa_envelope_std": 0.007,
+        "dfa_raw_mean": 0.126,
+        "k01_chaos_median_mean": 0.015,
+        "k01_chaos_std": 0.011
+      },
+      "2_damped_osc_pink_envelope_critical_like": {
+        "dfa_envelope_mean": 1.089,
+        "dfa_envelope_std": 0.036,
+        "dfa_raw_mean": 0.179,
+        "k01_chaos_median_mean": 0.751,
+        "k01_chaos_std": 0.146
+      },
+      "3_chaotic_logistic_modulated_osc": {
+        "dfa_envelope_mean": 0.5,
+        "dfa_envelope_std": 0.035,
+        "dfa_raw_mean": 0.131,
+        "k01_chaos_median_mean": 0.806,
+        "k01_chaos_std": 0.077
+      },
+      "4_linear_ar1_narrowband_a0.85": {
+        "dfa_envelope_mean": 0.733,
+        "dfa_envelope_std": 0.028,
+        "dfa_raw_mean": 0.373,
+        "k01_chaos_median_mean": 0.976,
+        "k01_chaos_std": 0.024
+      },
+      "5_linear_ar1_narrowband_a0.96": {
+        "dfa_envelope_mean": 0.954,
+        "dfa_envelope_std": 0.031,
+        "dfa_raw_mean": 0.339,
+        "k01_chaos_median_mean": 0.973,
+        "k01_chaos_std": 0.015
+      },
+      "6_white_noise_plus_carrier": {
+        "dfa_envelope_mean": 0.565,
+        "dfa_envelope_std": 0.033,
+        "dfa_raw_mean": 0.252,
+        "k01_chaos_median_mean": 0.979,
+        "k01_chaos_std": 0.019
+      }
+    }
+  }
+}

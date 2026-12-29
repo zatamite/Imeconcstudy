@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+data/_round_*_staging.json
+*.log
+*.tmp
+.env
+.env.*
+.DS_Store
+Thumbs.db
