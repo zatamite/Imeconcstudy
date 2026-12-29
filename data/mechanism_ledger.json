@@ -24,7 +24,7 @@
         "year": 2013
       },
       "claim_about_unified_awareness": "Thresholded nonlinear cortical ignition—an electrophysiological marker of conscious perceptual access—is already functional by 5 months of age and undergoes gradual developmental acceleration rather than abrupt de novo appearance.",
-      "confidence": "medium",
+      "confidence": "low",
       "cross_reference_ids": [
         "M002",
         "M003",
@@ -135,7 +135,7 @@
         "year": 2015
       },
       "claim_about_unified_awareness": "Behavioral responsiveness is dissociable from unified experience; what vanishes reliably whenever consciousness ceases ('lights out') is differentiated, globally propagating causal complexity—not anatomical wiring and not global activation amplitude per se.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M001",
         "M004",
@@ -191,7 +191,7 @@
         "year": 2022
       },
       "claim_about_unified_awareness": "Waking responsiveness operates near a macroscopic phase-transition / critical regime; propofol pushes the network across an order-disorder boundary where both asynchronous complexity (2 Hz) and hypersynchronous 10 Hz phase-locking lose statistical complexity.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M001",
         "M003",
@@ -641,7 +641,7 @@
         "year": 2026
       },
       "claim_about_unified_awareness": "Dissolution of the usual sense of self/ego under DMT correlates directly with moving cortical oscillations AWAY from near-critical pink-noise (1/f) dynamics into a subcritical, higher-entropy / lower-complexity white-noise-like regime—resolving the apparent contradiction between elevated psychedelic 'entropy' (M005/M011) and criticality-based complexity maximization (M004/C004).",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M004",
         "M005",
@@ -1047,7 +1047,7 @@
         "year": 2021
       },
       "claim_about_unified_awareness": "Causal perturbational complexity (PCIST) generalizes directly from humans to lissencephalic rodents (Rattus norvegicus): propofol and sevoflurane abolish complex cortico-cortical propagation via brief activity-dependent high-frequency suppression (neuronal silence / bistable down-states) even as initial excitation scales linearly, whereas ketamine retains late wake-like complexity despite total behavioral unresponsiveness.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M003",
         "M011",
@@ -1125,7 +1125,7 @@
           "evidence_basis": "direct_measurement",
           "metric": "Self-directed throat-scraping to mirror/photo marks and selective facial-identity aggression suppression on motionless composite photographs",
           "quantitative_value": "Mirror mark test (n = 10): throat scraping 2.85 +/- 0.40 SEM/h (mark + mirror) vs. 0.00 +/- 0.00 (unmarked mirror & marked no-mirror), chi2 = 20.00, df = 2, P < 0.0001; throat-observing posture 70.50 +/- 5.70 vs. 22.50 +/- 2.50 s/10 min (P = 0.002). Composite photos (n = 10, Exp 3): total aggression Friedman chi2(5) = 36.51, P < 0.0001, Kendall W = 0.730 (UU before MSR 20.2 +/- 4.6 vs. SS 1.4 +/- 0.3 [note: source prose contains a 'before MSR' typo where context describes post-MSR SS]; exact post-MSR SU/US means in Fig. 3 not_reported_in_text). Familiar vs. self vs. stranger composite (n = 8): chi2(2) = 16.00, P < 0.001, Kendall W = 1.000. Motionless marked self-photo (n = 8 mark-naive): 6/8 (75%) scraped throat vs. 0/8 unmarked self-photo and 0/8 marked familiar photo",
-          "rationale": "Directly tests a persistent internal self-image decoupled from online motor-visual contingency matching (scoring 3 per the experimental operationalization—distinct from local efference copy = 2 in M013/C020), while confidence stays 'medium' pending adversarial scrutiny of cleaner-wrasse self-model controversies, single-lab provenance, and small n = 8-10.",
+          "rationale": "Directly tests a persistent internal self-image decoupled from online motor-visual contingency matching (scoring 3 per the experimental operationalization—distinct from local efference copy = 2 in M013/C020), while confidence stays 'medium' pending adversarial scrutiny of cleaner-wrasse self-model controversies, single-lab provenance, and small n = 8-10. [Post-audit note (C040/C041): raw reported score 3/3 retained solely as Cartographer baseline claim; confidence downgraded to low after working-memory failure and MSR construct collapse.]",
           "score": 3
         },
         "global_integration_bottleneck": {
@@ -1222,7 +1222,7 @@
         "year": 2017
       },
       "claim_about_unified_awareness": "Implicit internal-vs-external bodily boundary tracking (interoceptive cardiac sensitivity) is already functional by 5 months of age—independently of voluntary motor-contingency loops (M009/C018) or CFS looming (M016/C031)—and links directly to frontal cortical heartbeat-evoked potentials (HEPs) modulated by observed negative emotion.",
-      "confidence": "medium",
+      "confidence": "low",
       "cross_reference_ids": [
         "M009",
         "M016",
@@ -1280,7 +1280,7 @@
         "year": 2016
       },
       "claim_about_unified_awareness": "Within the exact same pathological 3-4 Hz bilateral spike-wave discharge phenotype, behavioral loss vs. sparing of awareness depends on global physiological intensity across all three major large-scale networks (DMN, task-positive, sensorimotor-thalamic) and widespread EEG leads—already diverging at or even preceding electrographic seizure onset—falsifying purely duration-based or focal-lesion accounts.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M003",
         "M004",
@@ -1338,7 +1338,7 @@
         "year": 2023
       },
       "claim_about_unified_awareness": "Classic 5-HT2A psychedelic alteration (psilocybin 15 or 20 mg) cleanly dissociates spontaneous signal diversity from causal perturbational complexity: resting eyes-closed LZc rises and 10/11 11D-ASC dimensions (including Unity and Disembodiment) surge, yet source-level PCI, time-resolved PCI(t), and sensor-level PCI-ST remain unaltered—and neither complexity metric correlates with self-dissolution (|r| < 0.5), whereas TMS-evoked PM 10-25 Hz power does.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M003",
         "M005",
@@ -1398,7 +1398,7 @@
         "year": 2020
       },
       "claim_about_unified_awareness": "Directly refuting slice-only skepticism (C038) and clarifying upper-brainstem/diencephalic accounts (C027), causal 50 Hz electrical stimulation centered specifically in the central lateral thalamus (CL) wakes anesthetized macaques across two distinct anesthetics (propofol and isoflurane) while selectively restoring deep-layer cortex-CL recurrence and frontoparietal alpha/gamma coherence—including deep-FEF to superficial-LIP feedback.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M002",
         "M003",
@@ -1458,7 +1458,7 @@
         "year": 2023
       },
       "claim_about_unified_awareness": "Going far beyond hardwired single-interneuron corollary discharge (M013, C020) and avoiding mirror-test construct controversies (M020, C041), a non-mammalian teleost fish (Gnathonemus petersii) learns and instantaneously switches between multiple opposite-polarity internal predictive models ('negative images') of self-generated electrosensory reafference inside cerebellum-like hindbrain circuitry conditioned on remote body/environmental state.",
-      "confidence": "high",
+      "confidence": "medium",
       "cross_reference_ids": [
         "M013",
         "M020",
@@ -1755,7 +1755,7 @@
         "year": 2011
       },
       "claim_about_unified_awareness": "The canonical anti-correlation between extrinsic (task-positive) and intrinsic (DMN) cortical systems is NOT an immutable architectural invariant: within the same adept meditators (N=22 analyzed), Focused Attention (FA) *strengthens* extrinsic-intrinsic anti-correlation (r=-0.58 vs. fixation r=-0.41), whereas Non-Dual Awareness (NDA) *weakens* it (r=-0.22)—leaving within-system coupling and BOLD variance unchanged. Directly parallels C034's flexible workspace reorganization (vs. M017's fixed DMN-gateway claim) while exposing a major GSR confound caveat.",
-      "confidence": "medium",
+      "confidence": "low",
       "cross_reference_ids": [
         "M017",
         "C034",
